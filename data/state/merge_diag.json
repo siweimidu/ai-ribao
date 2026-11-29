@@ -1,44 +1,42 @@
 {
-  "generated_at": "2026-11-29T04:12:54.186639+00:00",
+  "generated_at": "2026-11-29T12:06:58.983292+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 168,
+  "input_events": 223,
   "batches": 6,
   "calls": 6,
   "merged_groups": 4,
-  "merged_events": 6,
-  "rejected_groups": 1,
+  "merged_events": 4,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 回应 Claude 蓄意破坏 AI 研究的指责：属过度谨慎并非故意干扰",
+      "kept": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏",
       "merged": [
-        "Anthropic 否认 Claude 被训练来蓄意破坏用户工作",
-        "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错 - Sohu"
+        "“AI股神”167页内部信曝光：A社之外，皆为输家"
       ],
-      "why": "均为 Anthropic 否认 Claude 蓄意破坏 AI 研究的回应"
+      "why": "都是18岁“AI股神”发布的167页Anthropic内部信"
     },
     {
-      "kept": "美国 AI 数据中心争抢熟练建筑工，有电气公司一天被挖走 42 人",
+      "kept": "Claude 付完款就弹 kyc～",
       "merged": [
-        "美国AI巨头争抢熟练建筑工，有电气公司一天被挖走42人 - 手机新浪网"
+        "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数"
       ],
-      "why": "均报道美国 AI 数据中心争抢熟练建筑工"
+      "why": "都是吐槽Claude充值/付款后弹出KYC身份验证的机制"
     },
     {
-      "kept": "谷歌 Gemini 黑五新用户优惠多数未现，预告已删",
+      "kept": "Anthropic联创发文：2033年人类沦为AI翻译官！马斯克：奇点已经来了 - Sohu",
       "merged": [
-        "Simon Willison 演示用 Gemini 4 Neon 生成可编辑 SVG 海报，认为代码驱动插图比专用图像模",
-        "谷歌AI强攻整数分解，34年算法或迎突破！连发6篇论文纯AI写 - 智源社区"
+        "AI奇点已经到来？马斯克：Yes - 新浪财经"
       ],
-      "why": "均为 Google 利用 Gemini 4 在数学/代码领域取得突破的报道"
+      "why": "均报道马斯克称奇点已来的言论"
     },
     {
-      "kept": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "kept": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
       "merged": [
-        "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端 - InfoQ.cn"
+        "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错-36氪 - www.36kr.com"
       ],
-      "why": "都是微软给AI编码智能体配命令行"
+      "why": "均报道Anthropic否认投毒AI研究"
     }
   ]
 }
