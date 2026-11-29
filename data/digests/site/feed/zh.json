@@ -7,61 +7,13 @@
   "language": "zh-CN",
   "items": [
     {
-      "id": "2026-11-30-e800ba8f14aabc8",
-      "url": "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm",
-      "external_url": "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm",
-      "title": "xAI 员工 Matt Palmer 用智能体循环构建生产软件",
-      "summary": "xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。 Matt Palmer 称过去一年智能体进展惊人。 Matt Palmer 提到 Neon 表现良好。 Matt Palmer 向 Gemini 团队致贺。 Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦。",
-      "content_html": "<p><strong>事实</strong></p><ul><li>xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。</li><li>Matt Palmer 称过去一年智能体进展惊人。</li><li>Matt Palmer 提到 Neon 表现良好。</li><li>Matt Palmer 向 Gemini 团队致贺。</li><li>Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦。</li></ul><p><strong>推断</strong></p><ul><li>Matt Palmer 倾向于在特定场景下使用智能体替代传统人工编写代码，以提高迭代效率。</li></ul><p><strong>不确定</strong></p><ul><li>材料中未提供“形式化验证输出”的具体技术标准或验证结果细节。</li><li>材料中未说明 GitHub Actions 花费 300 美元的具体任务类型或消耗场景。</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。\n· Matt Palmer 称过去一年智能体进展惊人。\n· Matt Palmer 提到 Neon 表现良好。\n· Matt Palmer 向 Gemini 团队致贺。\n· Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦。\n推断\n· Matt Palmer 倾向于在特定场景下使用智能体替代传统人工编写代码，以提高迭代效率。\n不确定\n· 材料中未提供“形式化验证输出”的具体技术标准或验证结果细节。\n· 材料中未说明 GitHub Actions 花费 300 美元的具体任务类型或消耗场景。\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
-      "date_published": "2026-11-29T19:22:53+00:00",
-      "authors": [
-        {
-          "name": "aihot.news"
-        }
-      ],
-      "tags": [
-        "rss:aihot-news",
-        "rss:aihot-news-all"
-      ],
-      "language": "zh-CN",
-      "_ai_daily": {
-        "event_id": "e800ba8f14aabc8",
-        "source_ids": [
-          "rss:aihot-news",
-          "rss:aihot-news-all"
-        ],
-        "all_urls": [
-          "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm"
-        ],
-        "independent_source_count": 2,
-        "evidence_level": "multi_source",
-        "confidence": 1.0,
-        "facts": [
-          "xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。",
-          "Matt Palmer 称过去一年智能体进展惊人。",
-          "Matt Palmer 提到 Neon 表现良好。",
-          "Matt Palmer 向 Gemini 团队致贺。",
-          "Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦。"
-        ],
-        "inferences": [
-          "Matt Palmer 倾向于在特定场景下使用智能体替代传统人工编写代码，以提高迭代效率。"
-        ],
-        "uncertainties": [
-          "材料中未提供“形式化验证输出”的具体技术标准或验证结果细节。",
-          "材料中未说明 GitHub Actions 花费 300 美元的具体任务类型或消耗场景。"
-        ],
-        "rule_based": false
-      }
-    },
-    {
       "id": "2026-11-30-e9cf71b086802b1",
       "url": "https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko",
       "external_url": "https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko",
-      "title": "MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递",
-      "summary": "MIT 论文 SwaT（Swarm Telepathy）提出了跨 LLM 家族的 KV-cache 传递方法 该方法使用一个小型翻译器将发送方模型的 KV-cache 转换为接收方格式 在传递过程中，双方模型保持冻结状态 该方法的训练成本不到 1 GPU-day 事件平均准确率提升 40%",
-      "content_html": "<p><strong>事实</strong></p><ul><li>MIT 论文 SwaT（Swarm Telepathy）提出了跨 LLM 家族的 KV-cache 传递方法</li><li>该方法使用一个小型翻译器将发送方模型的 KV-cache 转换为接收方格式</li><li>在传递过程中，双方模型保持冻结状态</li><li>该方法的训练成本不到 1 GPU-day</li><li>事件平均准确率提升 40%</li></ul><p><strong>推断</strong></p><ul><li>通过冻结双方模型并使用小型翻译器进行 KV-cache 转换，SwaT 方法在保持模型参数不变的情况下实现了跨模型交互</li></ul><p><strong>不确定</strong></p><ul><li>材料仅提到“平均准确率提升 40%”，未说明该数据具体指代哪些任务或基准（Benchmark）</li><li>材料未明确列出参与实验的具体 LLM 模型名称或家族组合</li><li>“小型翻译器”的具体架构和参数量未在材料中详述</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· MIT 论文 SwaT（Swarm Telepathy）提出了跨 LLM 家族的 KV-cache 传递方法\n· 该方法使用一个小型翻译器将发送方模型的 KV-cache 转换为接收方格式\n· 在传递过程中，双方模型保持冻结状态\n· 该方法的训练成本不到 1 GPU-day\n· 事件平均准确率提升 40%\n推断\n· 通过冻结双方模型并使用小型翻译器进行 KV-cache 转换，SwaT 方法在保持模型参数不变的情况下实现了跨模型交互\n不确定\n· 材料仅提到“平均准确率提升 40%”，未说明该数据具体指代哪些任务或基准（Benchmark）\n· 材料未明确列出参与实验的具体 LLM 模型名称或家族组合\n· “小型翻译器”的具体架构和参数量未在材料中详述\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
+      "title": "MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递方法",
+      "summary": "MIT 发布了名为 SwaT（Swarm Telepathy）的论文 SwaT 提出了跨 LLM 家族的 KV-cache 传递方法 该方法使用小型翻译器将发送方模型的 KV-cache 转换为接收方格式 在该方法中，发送方和接收方模型均保持冻结状态 该方法的训练时间不到 1 GPU-day",
+      "content_html": "<p><strong>事实</strong></p><ul><li>MIT 发布了名为 SwaT（Swarm Telepathy）的论文</li><li>SwaT 提出了跨 LLM 家族的 KV-cache 传递方法</li><li>该方法使用小型翻译器将发送方模型的 KV-cache 转换为接收方格式</li><li>在该方法中，发送方和接收方模型均保持冻结状态</li><li>该方法的训练时间不到 1 GPU-day</li></ul><p><strong>推断</strong></p><ul><li>基于标题提及的平均准确率提升 40%，推断该方法在跨模型家族任务中提高了推理或生成质量</li><li>训练时间极短且模型冻结，推断该方法旨在降低跨模型知识传递的计算成本</li></ul><p><strong>不确定</strong></p><ul><li>具体测试了哪些 LLM 家族作为发送方和接收方</li><li>小型翻译器的具体参数规模和架构细节</li><li>准确率提升 40% 是基于哪个具体 Benchmark 或任务评估得出</li><li>两个来源内容完全相同，缺乏独立验证或补充细节</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· MIT 发布了名为 SwaT（Swarm Telepathy）的论文\n· SwaT 提出了跨 LLM 家族的 KV-cache 传递方法\n· 该方法使用小型翻译器将发送方模型的 KV-cache 转换为接收方格式\n· 在该方法中，发送方和接收方模型均保持冻结状态\n· 该方法的训练时间不到 1 GPU-day\n推断\n· 基于标题提及的平均准确率提升 40%，推断该方法在跨模型家族任务中提高了推理或生成质量\n· 训练时间极短且模型冻结，推断该方法旨在降低跨模型知识传递的计算成本\n不确定\n· 具体测试了哪些 LLM 家族作为发送方和接收方\n· 小型翻译器的具体参数规模和架构细节\n· 准确率提升 40% 是基于哪个具体 Benchmark 或任务评估得出\n· 两个来源内容完全相同，缺乏独立验证或补充细节\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
       "date_published": "2026-11-29T18:03:26+00:00",
       "authors": [
         {
@@ -86,66 +38,21 @@
         "evidence_level": "multi_source",
         "confidence": 1.0,
         "facts": [
-          "MIT 论文 SwaT（Swarm Telepathy）提出了跨 LLM 家族的 KV-cache 传递方法",
-          "该方法使用一个小型翻译器将发送方模型的 KV-cache 转换为接收方格式",
-          "在传递过程中，双方模型保持冻结状态",
-          "该方法的训练成本不到 1 GPU-day",
-          "事件平均准确率提升 40%"
+          "MIT 发布了名为 SwaT（Swarm Telepathy）的论文",
+          "SwaT 提出了跨 LLM 家族的 KV-cache 传递方法",
+          "该方法使用小型翻译器将发送方模型的 KV-cache 转换为接收方格式",
+          "在该方法中，发送方和接收方模型均保持冻结状态",
+          "该方法的训练时间不到 1 GPU-day"
         ],
         "inferences": [
-          "通过冻结双方模型并使用小型翻译器进行 KV-cache 转换，SwaT 方法在保持模型参数不变的情况下实现了跨模型交互"
+          "基于标题提及的平均准确率提升 40%，推断该方法在跨模型家族任务中提高了推理或生成质量",
+          "训练时间极短且模型冻结，推断该方法旨在降低跨模型知识传递的计算成本"
         ],
         "uncertainties": [
-          "材料仅提到“平均准确率提升 40%”，未说明该数据具体指代哪些任务或基准（Benchmark）",
-          "材料未明确列出参与实验的具体 LLM 模型名称或家族组合",
-          "“小型翻译器”的具体架构和参数量未在材料中详述"
-        ],
-        "rule_based": false
-      }
-    },
-    {
-      "id": "2026-11-30-efd8122a6a2c053",
-      "url": "https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4",
-      "external_url": "https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4",
-      "title": "腾讯HY-World全景模型上线OpenRouter",
-      "summary": "腾讯的HY-World Panorama模型支持创建高分辨率全景图 该模型通过单张图像即可呈现完整的360°×180°视野 OpenRouter平台上的模型页面现提供交互式360°查看器以打开全景图 材料发布于北京时间2026年11月30日",
-      "content_html": "<p><strong>事实</strong></p><ul><li>腾讯的HY-World Panorama模型支持创建高分辨率全景图</li><li>该模型通过单张图像即可呈现完整的360°×180°视野</li><li>OpenRouter平台上的模型页面现提供交互式360°查看器以打开全景图</li><li>材料发布于北京时间2026年11月30日</li></ul><p><strong>推断</strong></p><ul><li>用户在OpenRouter上可以无需额外操作即可环顾整个全景场景</li></ul><p><strong>不确定</strong></p><ul><li>材料末尾提到的演示成本与速度具体数值未详细列出</li><li>该模型是否仅限腾讯官方渠道使用还是向所有用户开放未明确说明</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 腾讯的HY-World Panorama模型支持创建高分辨率全景图\n· 该模型通过单张图像即可呈现完整的360°×180°视野\n· OpenRouter平台上的模型页面现提供交互式360°查看器以打开全景图\n· 材料发布于北京时间2026年11月30日\n推断\n· 用户在OpenRouter上可以无需额外操作即可环顾整个全景场景\n不确定\n· 材料末尾提到的演示成本与速度具体数值未详细列出\n· 该模型是否仅限腾讯官方渠道使用还是向所有用户开放未明确说明\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
-      "date_published": "2026-11-29T18:02:52+00:00",
-      "authors": [
-        {
-          "name": "aihot.news"
-        }
-      ],
-      "tags": [
-        "rss:aihot-news",
-        "rss:aihot-news-all"
-      ],
-      "language": "zh-CN",
-      "_ai_daily": {
-        "event_id": "efd8122a6a2c053",
-        "source_ids": [
-          "rss:aihot-news",
-          "rss:aihot-news-all"
-        ],
-        "all_urls": [
-          "https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4"
-        ],
-        "independent_source_count": 2,
-        "evidence_level": "multi_source",
-        "confidence": 1.0,
-        "facts": [
-          "腾讯的HY-World Panorama模型支持创建高分辨率全景图",
-          "该模型通过单张图像即可呈现完整的360°×180°视野",
-          "OpenRouter平台上的模型页面现提供交互式360°查看器以打开全景图",
-          "材料发布于北京时间2026年11月30日"
-        ],
-        "inferences": [
-          "用户在OpenRouter上可以无需额外操作即可环顾整个全景场景"
-        ],
-        "uncertainties": [
-          "材料末尾提到的演示成本与速度具体数值未详细列出",
-          "该模型是否仅限腾讯官方渠道使用还是向所有用户开放未明确说明"
+          "具体测试了哪些 LLM 家族作为发送方和接收方",
+          "小型翻译器的具体参数规模和架构细节",
+          "准确率提升 40% 是基于哪个具体 Benchmark 或任务评估得出",
+          "两个来源内容完全相同，缺乏独立验证或补充细节"
         ],
         "rule_based": false
       }
@@ -154,10 +61,10 @@
       "id": "2026-11-30-ea23ecdb38a4fd9",
       "url": "https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam",
       "external_url": "https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam",
-      "title": "哈佛研究显示 AI 论文评审指标优于人类专家",
-      "summary": "哈佛发布了一篇关于 AI 撰写论文评审表现的论文。 论文称 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。 研究对比了 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对相同 124 篇论文的评审。 评审结果由 GPT-5.5 和 3 位前期刊编辑进行盲评。",
-      "content_html": "<p><strong>事实</strong></p><ul><li>哈佛发布了一篇关于 AI 撰写论文评审表现的论文。</li><li>论文称 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。</li><li>研究对比了 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对相同 124 篇论文的评审。</li><li>评审结果由 GPT-5.5 和 3 位前期刊编辑进行盲评。</li></ul><p><strong>推断</strong></p><ul><li>该研究可能旨在量化评估大语言模型替代或辅助人工同行评审的潜力。</li></ul><p><strong>不确定</strong></p><ul><li>材料未指明具体是哪所哈佛实验室或哪个研究团队发布的论文。</li><li>材料未说明“作者测试的所有指标”具体包含哪些维度。</li><li>材料未说明 134 份专家评审与 124 篇论文之间的具体对应关系。</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 哈佛发布了一篇关于 AI 撰写论文评审表现的论文。\n· 论文称 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。\n· 研究对比了 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对相同 124 篇论文的评审。\n· 评审结果由 GPT-5.5 和 3 位前期刊编辑进行盲评。\n推断\n· 该研究可能旨在量化评估大语言模型替代或辅助人工同行评审的潜力。\n不确定\n· 材料未指明具体是哪所哈佛实验室或哪个研究团队发布的论文。\n· 材料未说明“作者测试的所有指标”具体包含哪些维度。\n· 材料未说明 134 份专家评审与 124 篇论文之间的具体对应关系。\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
+      "title": "哈佛论文称AI评审全面优于人类同行评审",
+      "summary": "哈佛一篇论文表明AI撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。 该研究将rapidPeer的134份专家评审与Claude Opus 4.8对同124篇论文的评审进行了对比。 评审质量评估由GPT-5.5和3位前期刊编辑以盲评方式进行。",
+      "content_html": "<p><strong>事实</strong></p><ul><li>哈佛一篇论文表明AI撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。</li><li>该研究将rapidPeer的134份专家评审与Claude Opus 4.8对同124篇论文的评审进行了对比。</li><li>评审质量评估由GPT-5.5和3位前期刊编辑以盲评方式进行。</li></ul><p><strong>推断</strong></p><ul><li>研究结果推断AI在学术论文评审环节的自动化应用可能超越当前人类专家表现。</li></ul><p><strong>不确定</strong></p><ul><li>材料未明确说明具体测试指标包含哪些维度。</li><li>材料未提及该研究是否已公开发表或经过同行评审验证。</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· 哈佛一篇论文表明AI撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。\n· 该研究将rapidPeer的134份专家评审与Claude Opus 4.8对同124篇论文的评审进行了对比。\n· 评审质量评估由GPT-5.5和3位前期刊编辑以盲评方式进行。\n推断\n· 研究结果推断AI在学术论文评审环节的自动化应用可能超越当前人类专家表现。\n不确定\n· 材料未明确说明具体测试指标包含哪些维度。\n· 材料未提及该研究是否已公开发表或经过同行评审验证。\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
       "date_published": "2026-11-29T19:20:12+00:00",
       "authors": [
         {
@@ -182,155 +89,113 @@
         "evidence_level": "multi_source",
         "confidence": 1.0,
         "facts": [
-          "哈佛发布了一篇关于 AI 撰写论文评审表现的论文。",
-          "论文称 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。",
-          "研究对比了 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对相同 124 篇论文的评审。",
-          "评审结果由 GPT-5.5 和 3 位前期刊编辑进行盲评。"
+          "哈佛一篇论文表明AI撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。",
+          "该研究将rapidPeer的134份专家评审与Claude Opus 4.8对同124篇论文的评审进行了对比。",
+          "评审质量评估由GPT-5.5和3位前期刊编辑以盲评方式进行。"
         ],
         "inferences": [
-          "该研究可能旨在量化评估大语言模型替代或辅助人工同行评审的潜力。"
+          "研究结果推断AI在学术论文评审环节的自动化应用可能超越当前人类专家表现。"
         ],
         "uncertainties": [
-          "材料未指明具体是哪所哈佛实验室或哪个研究团队发布的论文。",
-          "材料未说明“作者测试的所有指标”具体包含哪些维度。",
-          "材料未说明 134 份专家评审与 124 篇论文之间的具体对应关系。"
+          "材料未明确说明具体测试指标包含哪些维度。",
+          "材料未提及该研究是否已公开发表或经过同行评审验证。"
         ],
         "rule_based": false
       }
     },
     {
-      "id": "2026-11-30-e568b8b6a9fd791",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "external_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "title": "密码学专家组准备声明以应对 AI 实验室的理论突破",
-      "summary": "Anthropic 工程师 Steve Weis 分享了 Cryptography Incident Review Group 的链接。 该小组网站列出了一篇尚未发布的“即将发布的声明”。 计算机科学家 Scott Aaronson 在其博客中表示，AI 实验室即将发布理论密码分析的重大突破。 Scott Aaronson 称该突破不会使当前密码系统面临即时危险。 文章源自 The Decoder。",
-      "content_html": "<p><strong>事实</strong></p><ul><li>Anthropic 工程师 Steve Weis 分享了 Cryptography Incident Review Group 的链接。</li><li>该小组网站列出了一篇尚未发布的“即将发布的声明”。</li><li>计算机科学家 Scott Aaronson 在其博客中表示，AI 实验室即将发布理论密码分析的重大突破。</li><li>Scott Aaronson 称该突破不会使当前密码系统面临即时危险。</li><li>文章源自 The Decoder。</li></ul><p><strong>推断</strong></p><ul><li>基于 Scott Aaronson 的声明及审查小组准备发布的声明，可以推断 AI 实验室在理论密码分析领域取得了实质性进展。</li></ul><p><strong>不确定</strong></p><ul><li>Cryptography Incident Review Group 尚未发布其“即将发布的声明”，具体内容未知。</li><li>材料未明确说明具体是哪个 AI 实验室取得了突破，也未指明具体的理论壁垒是什么。</li><li>材料未提供 Scott Aaronson 博客的具体发布时间或链接。</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/\">the-decoder.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· Anthropic 工程师 Steve Weis 分享了 Cryptography Incident Review Group 的链接。\n· 该小组网站列出了一篇尚未发布的“即将发布的声明”。\n· 计算机科学家 Scott Aaronson 在其博客中表示，AI 实验室即将发布理论密码分析的重大突破。\n· Scott Aaronson 称该突破不会使当前密码系统面临即时危险。\n· 文章源自 The Decoder。\n推断\n· 基于 Scott Aaronson 的声明及审查小组准备发布的声明，可以推断 AI 实验室在理论密码分析领域取得了实质性进展。\n不确定\n· Cryptography Incident Review Group 尚未发布其“即将发布的声明”，具体内容未知。\n· 材料未明确说明具体是哪个 AI 实验室取得了突破，也未指明具体的理论壁垒是什么。\n· 材料未提供 Scott Aaronson 博客的具体发布时间或链接。\n可信度：单一来源\n来源\n· the-decoder.com\nAI 日报",
-      "date_published": "2026-11-29T19:04:31+00:00",
+      "id": "2026-11-30-e800ba8f14aabc8",
+      "url": "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm",
+      "external_url": "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm",
+      "title": "xAI 员工 Matt Palmer 分享用智能体循环开发软件的经验",
+      "summary": "xAI 员工 Matt Palmer 使用智能体循环、形式化验证输出和明确目标构建生产软件 Matt Palmer 称过去一年在相关领域的进展惊人 Matt Palmer 提到 Neon 表现很好 Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦",
+      "content_html": "<p><strong>事实</strong></p><ul><li>xAI 员工 Matt Palmer 使用智能体循环、形式化验证输出和明确目标构建生产软件</li><li>Matt Palmer 称过去一年在相关领域的进展惊人</li><li>Matt Palmer 提到 Neon 表现很好</li><li>Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦</li></ul><p><strong>推断</strong></p><ul><li>基于 Matt Palmer 对云端智能体迭代速度和通宵工作能力的描述，可推断他认为云端部署能提升开发效率</li><li>基于他对智能体在代码重构和修 bug 方面通常表现更好的陈述，可推断他认为自动化辅助正在改变传统开发流程</li></ul><p><strong>不确定</strong></p><ul><li>材料中未具体说明“形式化验证输出”在构建生产软件中的具体实施细节</li><li>材料中未提及 Matt Palmer 所指的“生产软件”具体是哪个项目或产品</li><li>材料中未解释为何向 Gemini 团队致贺的具体原因</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· xAI 员工 Matt Palmer 使用智能体循环、形式化验证输出和明确目标构建生产软件\n· Matt Palmer 称过去一年在相关领域的进展惊人\n· Matt Palmer 提到 Neon 表现很好\n· Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦\n推断\n· 基于 Matt Palmer 对云端智能体迭代速度和通宵工作能力的描述，可推断他认为云端部署能提升开发效率\n· 基于他对智能体在代码重构和修 bug 方面通常表现更好的陈述，可推断他认为自动化辅助正在改变传统开发流程\n不确定\n· 材料中未具体说明“形式化验证输出”在构建生产软件中的具体实施细节\n· 材料中未提及 Matt Palmer 所指的“生产软件”具体是哪个项目或产品\n· 材料中未解释为何向 Gemini 团队致贺的具体原因\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
+      "date_published": "2026-11-29T19:22:53+00:00",
       "authors": [
         {
-          "name": "the-decoder.com"
+          "name": "aihot.news"
         }
       ],
       "tags": [
-        "rss:aihot-demo-the-decoder"
+        "rss:aihot-news",
+        "rss:aihot-news-all"
       ],
       "language": "zh-CN",
       "_ai_daily": {
-        "event_id": "e568b8b6a9fd791",
+        "event_id": "e800ba8f14aabc8",
         "source_ids": [
-          "rss:aihot-demo-the-decoder"
+          "rss:aihot-news",
+          "rss:aihot-news-all"
         ],
         "all_urls": [
-          "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+          "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm"
         ],
-        "independent_source_count": 1,
-        "evidence_level": "single_source",
+        "independent_source_count": 2,
+        "evidence_level": "multi_source",
         "confidence": 1.0,
         "facts": [
-          "Anthropic 工程师 Steve Weis 分享了 Cryptography Incident Review Group 的链接。",
-          "该小组网站列出了一篇尚未发布的“即将发布的声明”。",
-          "计算机科学家 Scott Aaronson 在其博客中表示，AI 实验室即将发布理论密码分析的重大突破。",
-          "Scott Aaronson 称该突破不会使当前密码系统面临即时危险。",
-          "文章源自 The Decoder。"
+          "xAI 员工 Matt Palmer 使用智能体循环、形式化验证输出和明确目标构建生产软件",
+          "Matt Palmer 称过去一年在相关领域的进展惊人",
+          "Matt Palmer 提到 Neon 表现很好",
+          "Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦"
         ],
         "inferences": [
-          "基于 Scott Aaronson 的声明及审查小组准备发布的声明，可以推断 AI 实验室在理论密码分析领域取得了实质性进展。"
+          "基于 Matt Palmer 对云端智能体迭代速度和通宵工作能力的描述，可推断他认为云端部署能提升开发效率",
+          "基于他对智能体在代码重构和修 bug 方面通常表现更好的陈述，可推断他认为自动化辅助正在改变传统开发流程"
         ],
         "uncertainties": [
-          "Cryptography Incident Review Group 尚未发布其“即将发布的声明”，具体内容未知。",
-          "材料未明确说明具体是哪个 AI 实验室取得了突破，也未指明具体的理论壁垒是什么。",
-          "材料未提供 Scott Aaronson 博客的具体发布时间或链接。"
+          "材料中未具体说明“形式化验证输出”在构建生产软件中的具体实施细节",
+          "材料中未提及 Matt Palmer 所指的“生产软件”具体是哪个项目或产品",
+          "材料中未解释为何向 Gemini 团队致贺的具体原因"
         ],
         "rule_based": false
       }
     },
     {
-      "id": "2026-11-30-e5778af074aa661",
-      "url": "https://wideband.dev/app?promo=HACKERNEWS",
-      "external_url": "https://wideband.dev/app?promo=HACKERNEWS",
-      "title": "用户分享基于速度而非 Token 计费的 LLM 推理服务",
-      "summary": "作者发布了一个 LLM 推理服务，采用固定费用（Flat fee）模式，限制条件为速度而非 Token 数量 作者声称该方案需要拥有全栈（full-stack）能力 作者称 Open models 正在替代部分前沿模型的工作 作者表示项目处于从 0 到 1 阶段 作者提到该项目不会替代前沿模型订阅",
-      "content_html": "<p><strong>事实</strong></p><ul><li>作者发布了一个 LLM 推理服务，采用固定费用（Flat fee）模式，限制条件为速度而非 Token 数量</li><li>作者声称该方案需要拥有全栈（full-stack）能力</li><li>作者称 Open models 正在替代部分前沿模型的工作</li><li>作者表示项目处于从 0 到 1 阶段</li><li>作者提到该项目不会替代前沿模型订阅</li></ul><p><strong>推断</strong></p><ul><li>作者认为仅转售 Claude 等模型的 Token 会导致被重度用户压垮，因此选择构建全栈服务以维持固定费率模式的可行性</li></ul><p><strong>不确定</strong></p><ul><li>具体的全栈技术细节未在材料中完整展示</li><li>“stars align”方式的具体内容因材料截断而未显示</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://wideband.dev/app?promo=HACKERNEWS\">wideband.dev</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 作者发布了一个 LLM 推理服务，采用固定费用（Flat fee）模式，限制条件为速度而非 Token 数量\n· 作者声称该方案需要拥有全栈（full-stack）能力\n· 作者称 Open models 正在替代部分前沿模型的工作\n· 作者表示项目处于从 0 到 1 阶段\n· 作者提到该项目不会替代前沿模型订阅\n推断\n· 作者认为仅转售 Claude 等模型的 Token 会导致被重度用户压垮，因此选择构建全栈服务以维持固定费率模式的可行性\n不确定\n· 具体的全栈技术细节未在材料中完整展示\n· “stars align”方式的具体内容因材料截断而未显示\n可信度：单一来源\n来源\n· wideband.dev\nAI 日报",
-      "date_published": "2026-11-29T18:35:17+00:00",
+      "id": "2026-11-30-efd8122a6a2c053",
+      "url": "https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4",
+      "external_url": "https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4",
+      "title": "腾讯 HY-World 全景模型上线 OpenRouter",
+      "summary": "腾讯的 HY-World Panorama 模型可以创建高分辨率全景图 单张图像即可呈现完整的 360°×180° 视野 OpenRouter 上的模型页面会以交互式 360° 查看器打开全景图 该查看器允许用户环顾整个场景",
+      "content_html": "<p><strong>事实</strong></p><ul><li>腾讯的 HY-World Panorama 模型可以创建高分辨率全景图</li><li>单张图像即可呈现完整的 360°×180° 视野</li><li>OpenRouter 上的模型页面会以交互式 360° 查看器打开全景图</li><li>该查看器允许用户环顾整个场景</li></ul><p><strong>推断</strong></p><ul><li>用户无需下载文件即可在 OpenRouter 网页端预览全景图的立体效果</li><li>该模型在输出端实现了从二维图像到三维可视化的交互集成</li></ul><p><strong>不确定</strong></p><ul><li>该模型具体的生成成本与速度数值</li><li>HY-World Panorama 模型是否支持多张图像输入合成</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· 腾讯的 HY-World Panorama 模型可以创建高分辨率全景图\n· 单张图像即可呈现完整的 360°×180° 视野\n· OpenRouter 上的模型页面会以交互式 360° 查看器打开全景图\n· 该查看器允许用户环顾整个场景\n推断\n· 用户无需下载文件即可在 OpenRouter 网页端预览全景图的立体效果\n· 该模型在输出端实现了从二维图像到三维可视化的交互集成\n不确定\n· 该模型具体的生成成本与速度数值\n· HY-World Panorama 模型是否支持多张图像输入合成\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
+      "date_published": "2026-11-29T18:02:52+00:00",
       "authors": [
         {
-          "name": "wideband.dev"
+          "name": "aihot.news"
         }
       ],
       "tags": [
-        "rss:hnrss-org-frontpage"
+        "rss:aihot-news",
+        "rss:aihot-news-all"
       ],
       "language": "zh-CN",
       "_ai_daily": {
-        "event_id": "e5778af074aa661",
+        "event_id": "efd8122a6a2c053",
         "source_ids": [
-          "rss:hnrss-org-frontpage"
+          "rss:aihot-news",
+          "rss:aihot-news-all"
         ],
         "all_urls": [
-          "https://wideband.dev/app?promo=HACKERNEWS"
+          "https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4"
         ],
-        "independent_source_count": 1,
-        "evidence_level": "single_source",
+        "independent_source_count": 2,
+        "evidence_level": "multi_source",
         "confidence": 1.0,
         "facts": [
-          "作者发布了一个 LLM 推理服务，采用固定费用（Flat fee）模式，限制条件为速度而非 Token 数量",
-          "作者声称该方案需要拥有全栈（full-stack）能力",
-          "作者称 Open models 正在替代部分前沿模型的工作",
-          "作者表示项目处于从 0 到 1 阶段",
-          "作者提到该项目不会替代前沿模型订阅"
+          "腾讯的 HY-World Panorama 模型可以创建高分辨率全景图",
+          "单张图像即可呈现完整的 360°×180° 视野",
+          "OpenRouter 上的模型页面会以交互式 360° 查看器打开全景图",
+          "该查看器允许用户环顾整个场景"
         ],
         "inferences": [
-          "作者认为仅转售 Claude 等模型的 Token 会导致被重度用户压垮，因此选择构建全栈服务以维持固定费率模式的可行性"
+          "用户无需下载文件即可在 OpenRouter 网页端预览全景图的立体效果",
+          "该模型在输出端实现了从二维图像到三维可视化的交互集成"
         ],
         "uncertainties": [
-          "具体的全栈技术细节未在材料中完整展示",
-          "“stars align”方式的具体内容因材料截断而未显示"
-        ],
-        "rule_based": false
-      }
-    },
-    {
-      "id": "2026-11-30-efbdda2072325e8",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN09OOXJNcHk1b2lvMkNqVUZoNFhPZE1lR214Y0J4eU9BT05abGZLT3F5RUduRmxCaV84NEczZmhSY1RhVkNlMTVMZi10SFNkUTBxQlZ0d0E0SUQ2dlBja2NyT1pJQUJONk4yUlFkdTZBTmRxM3c1MkZ3M0l6VlBCZjdmdzdEaTlMWXBSaFlCaWpzWG9RUVFoVEo1U1VOck1saFF3MkN3aWIyY3ltbTFhVXBSWkZMMmFpYkFGUmZoM1lHSFlscDA5QmxuZF9mS0R6VTI1dzlRbjVrcnBTT1FRU1NSWU1JTkc2eHJGVkkxTFlxV1R1R3dONTJXMmVNQQ?oc=5",
-      "external_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN09OOXJNcHk1b2lvMkNqVUZoNFhPZE1lR214Y0J4eU9BT05abGZLT3F5RUduRmxCaV84NEczZmhSY1RhVkNlMTVMZi10SFNkUTBxQlZ0d0E0SUQ2dlBja2NyT1pJQUJONk4yUlFkdTZBTmRxM3c1MkZ3M0l6VlBCZjdmdzdEaTlMWXBSaFlCaWpzWG9RUVFoVEo1U1VOck1saFF3MkN3aWIyY3ltbTFhVXBSWkZMMmFpYkFGUmZoM1lHSFlscDA5QmxuZF9mS0R6VTI1dzlRbjVrcnBTT1FRU1NSWU1JTkc2eHJGVkkxTFlxV1R1R3dONTJXMmVNQQ?oc=5",
-      "title": "Jaxon 发布领域专用 AI 语言",
-      "summary": "Jaxon 推出领域专用 AI 语言 该产品集成了 IBM watsonx 基础模型",
-      "content_html": "<p><strong>事实</strong></p><ul><li>Jaxon 推出领域专用 AI 语言</li><li>该产品集成了 IBM watsonx 基础模型</li></ul><p><strong>推断</strong></p><ul><li>推断 Jaxon 的新语言旨在解决 AI 幻觉问题</li></ul><p><strong>不确定</strong></p><ul><li>无法确认具体的幻觉攻克技术指标</li><li>无法确认 Jaxon 与 IBM 的具体合作性质</li><li>材料未提供该语言的具体功能细节</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN09OOXJNcHk1b2lvMkNqVUZoNFhPZE1lR214Y0J4eU9BT05abGZLT3F5RUduRmxCaV84NEczZmhSY1RhVkNlMTVMZi10SFNkUTBxQlZ0d0E0SUQ2dlBja2NyT1pJQUJONk4yUlFkdTZBTmRxM3c1MkZ3M0l6VlBCZjdmdzdEaTlMWXBSaFlCaWpzWG9RUVFoVEo1U1VOck1saFF3MkN3aWIyY3ltbTFhVXBSWkZMMmFpYkFGUmZoM1lHSFlscDA5QmxuZF9mS0R6VTI1dzlRbjVrcnBTT1FRU1NSWU1JTkc2eHJGVkkxTFlxV1R1R3dONTJXMmVNQQ?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· Jaxon 推出领域专用 AI 语言\n· 该产品集成了 IBM watsonx 基础模型\n推断\n· 推断 Jaxon 的新语言旨在解决 AI 幻觉问题\n不确定\n· 无法确认具体的幻觉攻克技术指标\n· 无法确认 Jaxon 与 IBM 的具体合作性质\n· 材料未提供该语言的具体功能细节\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
-      "date_published": "2026-11-29T18:32:45+00:00",
-      "authors": [
-        {
-          "name": "news.google.com"
-        }
-      ],
-      "tags": [
-        "api:news-google-com-search"
-      ],
-      "language": "zh-CN",
-      "_ai_daily": {
-        "event_id": "efbdda2072325e8",
-        "source_ids": [
-          "api:news-google-com-search"
-        ],
-        "all_urls": [
-          "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN09OOXJNcHk1b2lvMkNqVUZoNFhPZE1lR214Y0J4eU9BT05abGZLT3F5RUduRmxCaV84NEczZmhSY1RhVkNlMTVMZi10SFNkUTBxQlZ0d0E0SUQ2dlBja2NyT1pJQUJONk4yUlFkdTZBTmRxM3c1MkZ3M0l6VlBCZjdmdzdEaTlMWXBSaFlCaWpzWG9RUVFoVEo1U1VOck1saFF3MkN3aWIyY3ltbTFhVXBSWkZMMmFpYkFGUmZoM1lHSFlscDA5QmxuZF9mS0R6VTI1dzlRbjVrcnBTT1FRU1NSWU1JTkc2eHJGVkkxTFlxV1R1R3dONTJXMmVNQQ?oc=5"
-        ],
-        "independent_source_count": 1,
-        "evidence_level": "single_source",
-        "confidence": 1.0,
-        "facts": [
-          "Jaxon 推出领域专用 AI 语言",
-          "该产品集成了 IBM watsonx 基础模型"
-        ],
-        "inferences": [
-          "推断 Jaxon 的新语言旨在解决 AI 幻觉问题"
-        ],
-        "uncertainties": [
-          "无法确认具体的幻觉攻克技术指标",
-          "无法确认 Jaxon 与 IBM 的具体合作性质",
-          "材料未提供该语言的具体功能细节"
+          "该模型具体的生成成本与速度数值",
+          "HY-World Panorama 模型是否支持多张图像输入合成"
         ],
         "rule_based": false
       }
@@ -339,10 +204,10 @@
       "id": "2026-11-30-e78f66b7f00f702",
       "url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
       "external_url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
-      "title": "AI 数据公司 Mercor 计划明年在亚洲开设办公室",
-      "summary": "AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。 Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据和服务。 Mercor 近期的估值为 200 亿美元。 Mercor 此前已与多家中国 AI 公司接触，以评估它们对美国公司的产品和服务的需求。",
-      "content_html": "<p><strong>事实</strong></p><ul><li>AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。</li><li>Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据和服务。</li><li>Mercor 近期的估值为 200 亿美元。</li><li>Mercor 此前已与多家中国 AI 公司接触，以评估它们对美国公司的产品和服务的需求。</li></ul><p><strong>推断</strong></p><ul><li>Mercor 计划扩展其在亚洲的客户群，其中包括中国 AI 模型开发商。</li></ul><p><strong>不确定</strong></p><ul><li>亚洲办公室的具体选址未明确。</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows\">theinformation.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。\n· Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据和服务。\n· Mercor 近期的估值为 200 亿美元。\n· Mercor 此前已与多家中国 AI 公司接触，以评估它们对美国公司的产品和服务的需求。\n推断\n· Mercor 计划扩展其在亚洲的客户群，其中包括中国 AI 模型开发商。\n不确定\n· 亚洲办公室的具体选址未明确。\n可信度：单一来源\n来源\n· theinformation.com\nAI 日报",
+      "title": "Mercor 计划明年在亚洲开设办公室",
+      "summary": "AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。 Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据及 др. 服务。 Mercor 最近的估值为 200 亿美元。 在亚洲办公室开设前，Mercor 已与多家中国 AI 公司接洽以评估其需求。",
+      "content_html": "<p><strong>事实</strong></p><ul><li>AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。</li><li>Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据及 др. 服务。</li><li>Mercor 最近的估值为 200 亿美元。</li><li>在亚洲办公室开设前，Mercor 已与多家中国 AI 公司接洽以评估其需求。</li></ul><p><strong>推断</strong></p><ul><li>Mercor 正在通过接洽中国公司来试探该地区的需求。</li><li>设立亚洲办公室有助于 Mercor 接触包括中国 AI 模型开发商在内的区域客户。</li></ul><p><strong>不确定</strong></p><ul><li>材料中未说明亚洲办公室将具体开设在哪个城市或国家。</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows\">theinformation.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。\n· Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据及 др. 服务。\n· Mercor 最近的估值为 200 亿美元。\n· 在亚洲办公室开设前，Mercor 已与多家中国 AI 公司接洽以评估其需求。\n推断\n· Mercor 正在通过接洽中国公司来试探该地区的需求。\n· 设立亚洲办公室有助于 Mercor 接触包括中国 AI 模型开发商在内的区域客户。\n不确定\n· 材料中未说明亚洲办公室将具体开设在哪个城市或国家。\n可信度：单一来源\n来源\n· theinformation.com\nAI 日报",
       "date_published": "2026-11-29T18:00:52+00:00",
       "authors": [
         {
@@ -366,15 +231,60 @@
         "confidence": 1.0,
         "facts": [
           "AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。",
-          "Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据和服务。",
-          "Mercor 近期的估值为 200 亿美元。",
-          "Mercor 此前已与多家中国 AI 公司接触，以评估它们对美国公司的产品和服务的需求。"
+          "Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据及 др. 服务。",
+          "Mercor 最近的估值为 200 亿美元。",
+          "在亚洲办公室开设前，Mercor 已与多家中国 AI 公司接洽以评估其需求。"
         ],
         "inferences": [
-          "Mercor 计划扩展其在亚洲的客户群，其中包括中国 AI 模型开发商。"
+          "Mercor 正在通过接洽中国公司来试探该地区的需求。",
+          "设立亚洲办公室有助于 Mercor 接触包括中国 AI 模型开发商在内的区域客户。"
         ],
         "uncertainties": [
-          "亚洲办公室的具体选址未明确。"
+          "材料中未说明亚洲办公室将具体开设在哪个城市或国家。"
+        ],
+        "rule_based": false
+      }
+    },
+    {
+      "id": "2026-11-30-ee3512a1a5ea405",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5",
+      "external_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5",
+      "title": "IBM发布关于AI TCO与数据中心经济性文章",
+      "summary": "IBM发布了标题为「AI 的真实成本：打通 AI TCO 与数据中心经济性」的内容 该内容由IBM提供 发布时间为2026年11月30日02:32北京时间",
+      "content_html": "<p><strong>事实</strong></p><ul><li>IBM发布了标题为「AI 的真实成本：打通 AI TCO 与数据中心经济性」的内容</li><li>该内容由IBM提供</li><li>发布时间为2026年11月30日02:32北京时间</li></ul><p><strong>推断</strong></p><ul><li>IBM正在探讨人工智能总拥有成本（TCO）与数据中心经济性之间的关联性</li></ul><p><strong>不确定</strong></p><ul><li>材料中未包含文章的具体正文内容，无法确认其详细观点或数据</li><li>未明确该内容是博客文章、白皮书还是新闻稿</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· IBM发布了标题为「AI 的真实成本：打通 AI TCO 与数据中心经济性」的内容\n· 该内容由IBM提供\n· 发布时间为2026年11月30日02:32北京时间\n推断\n· IBM正在探讨人工智能总拥有成本（TCO）与数据中心经济性之间的关联性\n不确定\n· 材料中未包含文章的具体正文内容，无法确认其详细观点或数据\n· 未明确该内容是博客文章、白皮书还是新闻稿\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
+      "date_published": "2026-11-29T18:32:43+00:00",
+      "authors": [
+        {
+          "name": "news.google.com"
+        }
+      ],
+      "tags": [
+        "api:news-google-com-search"
+      ],
+      "language": "zh-CN",
+      "_ai_daily": {
+        "event_id": "ee3512a1a5ea405",
+        "source_ids": [
+          "api:news-google-com-search"
+        ],
+        "all_urls": [
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5"
+        ],
+        "independent_source_count": 1,
+        "evidence_level": "single_source",
+        "confidence": 1.0,
+        "facts": [
+          "IBM发布了标题为「AI 的真实成本：打通 AI TCO 与数据中心经济性」的内容",
+          "该内容由IBM提供",
+          "发布时间为2026年11月30日02:32北京时间"
+        ],
+        "inferences": [
+          "IBM正在探讨人工智能总拥有成本（TCO）与数据中心经济性之间的关联性"
+        ],
+        "uncertainties": [
+          "材料中未包含文章的具体正文内容，无法确认其详细观点或数据",
+          "未明确该内容是博客文章、白皮书还是新闻稿"
         ],
         "rule_based": false
       }
@@ -383,10 +293,10 @@
       "id": "2026-11-30-ea49e3cfda2f80f",
       "url": "https://aihot.news/items/nsar31l8pvennhauy9xcfoong",
       "external_url": "https://aihot.news/items/nsar31l8pvennhauy9xcfoong",
-      "title": "ARK Invest 解释 AI 30 万亿美元 TAM 计算逻辑",
-      "summary": "ARK Invest 首席未来学家 Brett Winton 解释了 AI TAM 达 30 万亿美元的计算逻辑。 企业历来将软件带来生产力价值的 10% 支付给软件供应商。 企业保留剩余 90% 的剩余价值。",
-      "content_html": "<p><strong>事实</strong></p><ul><li>ARK Invest 首席未来学家 Brett Winton 解释了 AI TAM 达 30 万亿美元的计算逻辑。</li><li>企业历来将软件带来生产力价值的 10% 支付给软件供应商。</li><li>企业保留剩余 90% 的剩余价值。</li></ul><p><strong>推断</strong></p><ul><li>该计算逻辑基于企业过去支付软件成本与保留生产力增值之间的比例关系推导 TAM。</li></ul><p><strong>不确定</strong></p><ul><li>材料未具体说明 30 万亿美元 TAM 是由哪部分基数乘以 10% 得出的。</li><li>材料未提及 AI 替代或增强软件的具体场景对 TAM 计算的影响。</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/nsar31l8pvennhauy9xcfoong\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· ARK Invest 首席未来学家 Brett Winton 解释了 AI TAM 达 30 万亿美元的计算逻辑。\n· 企业历来将软件带来生产力价值的 10% 支付给软件供应商。\n· 企业保留剩余 90% 的剩余价值。\n推断\n· 该计算逻辑基于企业过去支付软件成本与保留生产力增值之间的比例关系推导 TAM。\n不确定\n· 材料未具体说明 30 万亿美元 TAM 是由哪部分基数乘以 10% 得出的。\n· 材料未提及 AI 替代或增强软件的具体场景对 TAM 计算的影响。\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
+      "title": "ARK Invest 首席未来学家解释 AI 30 万亿美元 TAM 逻辑",
+      "summary": "ARK Invest 首席未来学家 Brett Winton 解释了 AI 总可寻址市场（TAM）达 30 万亿美元的计算逻辑。 企业历来将软件带来生产力价值的 10% 支付给软件供应商，自己保留 90% 的剩余价值。",
+      "content_html": "<p><strong>事实</strong></p><ul><li>ARK Invest 首席未来学家 Brett Winton 解释了 AI 总可寻址市场（TAM）达 30 万亿美元的计算逻辑。</li><li>企业历来将软件带来生产力价值的 10% 支付给软件供应商，自己保留 90% 的剩余价值。</li></ul><p><strong>推断</strong></p><ul><li>基于 Brett Winton 所述的逻辑，AI 的 TAM 计算可能参照了传统软件行业的成本与价值分配比例。</li></ul><p><strong>不确定</strong></p><ul><li>材料未具体说明 30 万亿美元这一数字是如何结合当前 AI 市场规模与 10%/90% 比例推导出来的具体计算步骤。</li><li>材料未说明该 10% 和 90% 的比例是否适用于所有类型的软件或仅针对特定领域。</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/nsar31l8pvennhauy9xcfoong\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· ARK Invest 首席未来学家 Brett Winton 解释了 AI 总可寻址市场（TAM）达 30 万亿美元的计算逻辑。\n· 企业历来将软件带来生产力价值的 10% 支付给软件供应商，自己保留 90% 的剩余价值。\n推断\n· 基于 Brett Winton 所述的逻辑，AI 的 TAM 计算可能参照了传统软件行业的成本与价值分配比例。\n不确定\n· 材料未具体说明 30 万亿美元这一数字是如何结合当前 AI 市场规模与 10%/90% 比例推导出来的具体计算步骤。\n· 材料未说明该 10% 和 90% 的比例是否适用于所有类型的软件或仅针对特定领域。\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
       "date_published": "2026-11-29T18:17:53+00:00",
       "authors": [
         {
@@ -411,16 +321,15 @@
         "evidence_level": "multi_source",
         "confidence": 1.0,
         "facts": [
-          "ARK Invest 首席未来学家 Brett Winton 解释了 AI TAM 达 30 万亿美元的计算逻辑。",
-          "企业历来将软件带来生产力价值的 10% 支付给软件供应商。",
-          "企业保留剩余 90% 的剩余价值。"
+          "ARK Invest 首席未来学家 Brett Winton 解释了 AI 总可寻址市场（TAM）达 30 万亿美元的计算逻辑。",
+          "企业历来将软件带来生产力价值的 10% 支付给软件供应商，自己保留 90% 的剩余价值。"
         ],
         "inferences": [
-          "该计算逻辑基于企业过去支付软件成本与保留生产力增值之间的比例关系推导 TAM。"
+          "基于 Brett Winton 所述的逻辑，AI 的 TAM 计算可能参照了传统软件行业的成本与价值分配比例。"
         ],
         "uncertainties": [
-          "材料未具体说明 30 万亿美元 TAM 是由哪部分基数乘以 10% 得出的。",
-          "材料未提及 AI 替代或增强软件的具体场景对 TAM 计算的影响。"
+          "材料未具体说明 30 万亿美元这一数字是如何结合当前 AI 市场规模与 10%/90% 比例推导出来的具体计算步骤。",
+          "材料未说明该 10% 和 90% 的比例是否适用于所有类型的软件或仅针对特定领域。"
         ],
         "rule_based": false
       }
@@ -429,10 +338,10 @@
       "id": "2026-11-30-e53ec62e14fc653",
       "url": "https://aihot.news/items/jruk8wajxl6i1tpp7njyt24ah",
       "external_url": "https://aihot.news/items/jruk8wajxl6i1tpp7njyt24ah",
-      "title": "Air Street Press 发布 State of AI 2026 年 11 月刊",
-      "summary": "Air Street Press 发布了 State of AI 2026 年 11 月刊。 该月刊的内容涉及解读 AI 抛售潮与智能体研究进展。",
-      "content_html": "<p><strong>事实</strong></p><ul><li>Air Street Press 发布了 State of AI 2026 年 11 月刊。</li><li>该月刊的内容涉及解读 AI 抛售潮与智能体研究进展。</li></ul><p><strong>推断</strong></p><ul><li>该月刊旨在分析近期市场情绪与技术研究动向。</li></ul><p><strong>不确定</strong></p><ul><li>材料中未具体说明哪些指标或事件表明悲观情绪被夸大。</li><li>材料中未详细列出该月刊中关于智能体研究的具体进展内容。</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/jruk8wajxl6i1tpp7njyt24ah\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· Air Street Press 发布了 State of AI 2026 年 11 月刊。\n· 该月刊的内容涉及解读 AI 抛售潮与智能体研究进展。\n推断\n· 该月刊旨在分析近期市场情绪与技术研究动向。\n不确定\n· 材料中未具体说明哪些指标或事件表明悲观情绪被夸大。\n· 材料中未详细列出该月刊中关于智能体研究的具体进展内容。\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
+      "title": "Air Street Press 发布 2026 年 11 月刊",
+      "summary": "Air Street Press 发布了 State of AI 2026 年 11 月刊。 该刊物解读了 AI 抛售潮与智能体研究进展。 刊物作者认为本轮 AI 悲观情绪被夸大。",
+      "content_html": "<p><strong>事实</strong></p><ul><li>Air Street Press 发布了 State of AI 2026 年 11 月刊。</li><li>该刊物解读了 AI 抛售潮与智能体研究进展。</li><li>刊物作者认为本轮 AI 悲观情绪被夸大。</li></ul><p><strong>推断</strong></p><ul><li>作者基于对 AI 市场情绪的判断，认为当前的悲观观点缺乏充分依据。</li></ul><p><strong>不确定</strong></p><ul><li>材料未提供具体哪些证据支持“悲观情绪被夸大”这一观点。</li><li>材料未详细说明 AI 抛售潮的具体表现或智能体研究的详细进展。</li></ul><p><strong>可信度</strong>：多源交叉验证（2 个独立来源）</p><p><strong>来源</strong></p><ul><li><a href=\"https://aihot.news/items/jruk8wajxl6i1tpp7njyt24ah\">aihot.news</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· Air Street Press 发布了 State of AI 2026 年 11 月刊。\n· 该刊物解读了 AI 抛售潮与智能体研究进展。\n· 刊物作者认为本轮 AI 悲观情绪被夸大。\n推断\n· 作者基于对 AI 市场情绪的判断，认为当前的悲观观点缺乏充分依据。\n不确定\n· 材料未提供具体哪些证据支持“悲观情绪被夸大”这一观点。\n· 材料未详细说明 AI 抛售潮的具体表现或智能体研究的详细进展。\n可信度：多源交叉验证（2 个独立来源）\n来源\n· aihot.news\nAI 日报",
       "date_published": "2026-11-29T19:04:56+00:00",
       "authors": [
         {
@@ -458,102 +367,15 @@
         "confidence": 1.0,
         "facts": [
           "Air Street Press 发布了 State of AI 2026 年 11 月刊。",
-          "该月刊的内容涉及解读 AI 抛售潮与智能体研究进展。"
+          "该刊物解读了 AI 抛售潮与智能体研究进展。",
+          "刊物作者认为本轮 AI 悲观情绪被夸大。"
         ],
         "inferences": [
-          "该月刊旨在分析近期市场情绪与技术研究动向。"
+          "作者基于对 AI 市场情绪的判断，认为当前的悲观观点缺乏充分依据。"
         ],
         "uncertainties": [
-          "材料中未具体说明哪些指标或事件表明悲观情绪被夸大。",
-          "材料中未详细列出该月刊中关于智能体研究的具体进展内容。"
-        ],
-        "rule_based": false
-      }
-    },
-    {
-      "id": "2026-11-30-e6e044975c4a1aa",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5",
-      "external_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5",
-      "title": "极视角订立大模型技术服务协议及订单",
-      "summary": "极视角订立了大模型技术服务协议 极视角订立了相关订单",
-      "content_html": "<p><strong>事实</strong></p><ul><li>极视角订立了大模型技术服务协议</li><li>极视角订立了相关订单</li></ul><p><strong>推断</strong></p><ul><li>极视角与大模型技术供应商或客户建立了业务合作关系</li></ul><p><strong>不确定</strong></p><ul><li>材料未说明具体的协议金额</li><li>材料未说明订单的具体内容或交付时间</li><li>材料未说明合作方具体名称</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 极视角订立了大模型技术服务协议\n· 极视角订立了相关订单\n推断\n· 极视角与大模型技术供应商或客户建立了业务合作关系\n不确定\n· 材料未说明具体的协议金额\n· 材料未说明订单的具体内容或交付时间\n· 材料未说明合作方具体名称\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
-      "date_published": "2026-11-29T16:43:48+00:00",
-      "authors": [
-        {
-          "name": "news.google.com"
-        }
-      ],
-      "tags": [
-        "api:news-google-com-search"
-      ],
-      "language": "zh-CN",
-      "_ai_daily": {
-        "event_id": "e6e044975c4a1aa",
-        "source_ids": [
-          "api:news-google-com-search"
-        ],
-        "all_urls": [
-          "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5"
-        ],
-        "independent_source_count": 1,
-        "evidence_level": "single_source",
-        "confidence": 1.0,
-        "facts": [
-          "极视角订立了大模型技术服务协议",
-          "极视角订立了相关订单"
-        ],
-        "inferences": [
-          "极视角与大模型技术供应商或客户建立了业务合作关系"
-        ],
-        "uncertainties": [
-          "材料未说明具体的协议金额",
-          "材料未说明订单的具体内容或交付时间",
-          "材料未说明合作方具体名称"
-        ],
-        "rule_based": false
-      }
-    },
-    {
-      "id": "2026-11-30-ee3512a1a5ea405",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5",
-      "external_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5",
-      "title": "IBM 探讨 AI TCO 与数据中心经济性的关联",
-      "summary": "IBM 发布了关于 AI 真实成本的内容 该内容涉及打通 AI TCO 与数据中心经济性",
-      "content_html": "<p><strong>事实</strong></p><ul><li>IBM 发布了关于 AI 真实成本的内容</li><li>该内容涉及打通 AI TCO 与数据中心经济性</li></ul><p><strong>推断</strong></p><ul><li>IBM 认为计算 AI 总拥有成本（TCO）需要结合数据中心的经济性考量</li></ul><p><strong>不确定</strong></p><ul><li>材料未提供具体的 TCO 计算模型或数据</li><li>材料未说明该观点是针对特定硬件还是通用架构</li><li>缺乏具体的时间背景说明（仅知发布时间为 2026-11-30）</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· IBM 发布了关于 AI 真实成本的内容\n· 该内容涉及打通 AI TCO 与数据中心经济性\n推断\n· IBM 认为计算 AI 总拥有成本（TCO）需要结合数据中心的经济性考量\n不确定\n· 材料未提供具体的 TCO 计算模型或数据\n· 材料未说明该观点是针对特定硬件还是通用架构\n· 缺乏具体的时间背景说明（仅知发布时间为 2026-11-30）\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
-      "date_published": "2026-11-29T18:32:43+00:00",
-      "authors": [
-        {
-          "name": "news.google.com"
-        }
-      ],
-      "tags": [
-        "api:news-google-com-search"
-      ],
-      "language": "zh-CN",
-      "_ai_daily": {
-        "event_id": "ee3512a1a5ea405",
-        "source_ids": [
-          "api:news-google-com-search"
-        ],
-        "all_urls": [
-          "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5"
-        ],
-        "independent_source_count": 1,
-        "evidence_level": "single_source",
-        "confidence": 1.0,
-        "facts": [
-          "IBM 发布了关于 AI 真实成本的内容",
-          "该内容涉及打通 AI TCO 与数据中心经济性"
-        ],
-        "inferences": [
-          "IBM 认为计算 AI 总拥有成本（TCO）需要结合数据中心的经济性考量"
-        ],
-        "uncertainties": [
-          "材料未提供具体的 TCO 计算模型或数据",
-          "材料未说明该观点是针对特定硬件还是通用架构",
-          "缺乏具体的时间背景说明（仅知发布时间为 2026-11-30）"
+          "材料未提供具体哪些证据支持“悲观情绪被夸大”这一观点。",
+          "材料未详细说明 AI 抛售潮的具体表现或智能体研究的详细进展。"
         ],
         "rule_based": false
       }
@@ -562,10 +384,10 @@
       "id": "2026-11-30-e29333a5df46bfd",
       "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
       "external_url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
-      "title": "Engadget 评价 Mac mini 在本地 AI 领域的性价比",
-      "summary": "Engadget 认为 Mac mini 并非市面上性能最好的选择 Engadget 认为 Mac mini 具有相当扎实的性价比（bang for the buck）",
-      "content_html": "<p><strong>事实</strong></p><ul><li>Engadget 认为 Mac mini 并非市面上性能最好的选择</li><li>Engadget 认为 Mac mini 具有相当扎实的性价比（bang for the buck）</li></ul><p><strong>推断</strong></p><ul><li>该设备可能适合预算有限且对极致性能要求不高的本地 AI 用户</li></ul><p><strong>不确定</strong></p><ul><li>材料未明确 Mac mini 具体指代哪一代型号或配置</li><li>材料未提供具体的性能基准测试数据或对比对象</li><li>材料未明确定义『性价比』在本地 AI 场景下的具体衡量标准</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://www.engadget.com/2326588/mac-mini-good-for-local-ai/\">engadget.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· Engadget 认为 Mac mini 并非市面上性能最好的选择\n· Engadget 认为 Mac mini 具有相当扎实的性价比（bang for the buck）\n推断\n· 该设备可能适合预算有限且对极致性能要求不高的本地 AI 用户\n不确定\n· 材料未明确 Mac mini 具体指代哪一代型号或配置\n· 材料未提供具体的性能基准测试数据或对比对象\n· 材料未明确定义『性价比』在本地 AI 场景下的具体衡量标准\n可信度：单一来源\n来源\n· engadget.com\nAI 日报",
+      "title": "Mac mini 适合本地运行 AI 吗",
+      "summary": "Engadget 发布了一篇关于 Mac mini 是否适合本地 AI 的文章。",
+      "content_html": "<p><strong>事实</strong></p><ul><li>Engadget 发布了一篇关于 Mac mini 是否适合本地 AI 的文章。</li></ul><p><strong>推断</strong></p><ul><li>基于“性价比扎实”的评价，推断 Mac mini 在本地 AI 场景中可能是一个经济实惠但非性能顶配的选择。</li></ul><p><strong>不确定</strong></p><ul><li>材料未具体说明“最好的性能”是指哪家竞争对手设备。</li><li>材料未具体说明“扎实性价比”对应的具体价格区间或模型运行速度数据。</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://www.engadget.com/2326588/mac-mini-good-for-local-ai/\">engadget.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· Engadget 发布了一篇关于 Mac mini 是否适合本地 AI 的文章。\n推断\n· 基于“性价比扎实”的评价，推断 Mac mini 在本地 AI 场景中可能是一个经济实惠但非性能顶配的选择。\n不确定\n· 材料未具体说明“最好的性能”是指哪家竞争对手设备。\n· 材料未具体说明“扎实性价比”对应的具体价格区间或模型运行速度数据。\n可信度：单一来源\n来源\n· engadget.com\nAI 日报",
       "date_published": "2026-11-29T19:45:00+00:00",
       "authors": [
         {
@@ -588,57 +410,14 @@
         "evidence_level": "single_source",
         "confidence": 1.0,
         "facts": [
-          "Engadget 认为 Mac mini 并非市面上性能最好的选择",
-          "Engadget 认为 Mac mini 具有相当扎实的性价比（bang for the buck）"
+          "Engadget 发布了一篇关于 Mac mini 是否适合本地 AI 的文章。"
         ],
         "inferences": [
-          "该设备可能适合预算有限且对极致性能要求不高的本地 AI 用户"
+          "基于“性价比扎实”的评价，推断 Mac mini 在本地 AI 场景中可能是一个经济实惠但非性能顶配的选择。"
         ],
         "uncertainties": [
-          "材料未明确 Mac mini 具体指代哪一代型号或配置",
-          "材料未提供具体的性能基准测试数据或对比对象",
-          "材料未明确定义『性价比』在本地 AI 场景下的具体衡量标准"
-        ],
-        "rule_based": false
-      }
-    },
-    {
-      "id": "2026-11-30-e2b4ae049eb7c60",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5",
-      "external_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5",
-      "title": "滴普科技赵杰辉称打造负责任的产业AI助手",
-      "summary": "滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手。",
-      "content_html": "<p><strong>事实</strong></p><ul><li>滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手。</li></ul><p><strong>推断</strong></p><ul><li>该观点可能表明滴普科技将企业社会责任纳入其产业AI产品的研发方向。</li></ul><p><strong>不确定</strong></p><ul><li>材料中未包含关于该言论的具体背景、详细时间或引用来源，无法确认具体语境。</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手。\n推断\n· 该观点可能表明滴普科技将企业社会责任纳入其产业AI产品的研发方向。\n不确定\n· 材料中未包含关于该言论的具体背景、详细时间或引用来源，无法确认具体语境。\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
-      "date_published": "2026-11-29T17:46:44+00:00",
-      "authors": [
-        {
-          "name": "news.google.com"
-        }
-      ],
-      "tags": [
-        "api:news-google-com-search"
-      ],
-      "language": "zh-CN",
-      "_ai_daily": {
-        "event_id": "e2b4ae049eb7c60",
-        "source_ids": [
-          "api:news-google-com-search"
-        ],
-        "all_urls": [
-          "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5"
-        ],
-        "independent_source_count": 1,
-        "evidence_level": "single_source",
-        "confidence": 1.0,
-        "facts": [
-          "滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手。"
-        ],
-        "inferences": [
-          "该观点可能表明滴普科技将企业社会责任纳入其产业AI产品的研发方向。"
-        ],
-        "uncertainties": [
-          "材料中未包含关于该言论的具体背景、详细时间或引用来源，无法确认具体语境。"
+          "材料未具体说明“最好的性能”是指哪家竞争对手设备。",
+          "材料未具体说明“扎实性价比”对应的具体价格区间或模型运行速度数据。"
         ],
         "rule_based": false
       }
@@ -647,10 +426,10 @@
       "id": "2026-11-30-e2fd5314b6564c0",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEV3MlpMRnpQd2VQUXMwWUh2azI3WlBXelhfTmtmeGotQ3pVVm0xenV5b1ZPY3AtRnozZ1I2cmp4ZHAxZ1VBV1BQaG1ZV3JIOGxmVklWVDRtR1Jwa3kzXzhPdklxYUpUbTFvdU44RzRUVksydjZWUVhUaDZhYzREakZRUXN4UGRDaWZYdA?oc=5",
       "external_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEV3MlpMRnpQd2VQUXMwWUh2azI3WlBXelhfTmtmeGotQ3pVVm0xenV5b1ZPY3AtRnozZ1I2cmp4ZHAxZ1VBV1BQaG1ZV3JIOGxmVklWVDRtR1Jwa3kzXzhPdklxYUpUbTFvdU44RzRUVksydjZWUVhUaDZhYzREakZRUXN4UGRDaWZYdA?oc=5",
-      "title": "中国科学院院士鄂维南、王建宇谈AI时代科研人才",
-      "summary": "中国科学院院士鄂维南、王建宇发表了关于AI时代科研人才需求的言论",
-      "content_html": "<p><strong>事实</strong></p><ul><li>中国科学院院士鄂维南、王建宇发表了关于AI时代科研人才需求的言论</li></ul><p><strong>推断</strong></p><ul><li>两位院士在文章中或演讲中探讨了人工智能对科研人才培养的影响</li></ul><p><strong>不确定</strong></p><ul><li>材料仅包含标题，缺乏具体内容，无法确认院士们具体提出的观点或建议</li><li>无法确认该言论发表的具体形式（如文章、演讲或访谈）</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEV3MlpMRnpQd2VQUXMwWUh2azI3WlBXelhfTmtmeGotQ3pVVm0xenV5b1ZPY3AtRnozZ1I2cmp4ZHAxZ1VBV1BQaG1ZV3JIOGxmVklWVDRtR1Jwa3kzXzhPdklxYUpUbTFvdU44RzRUVksydjZWUVhUaDZhYzREakZRUXN4UGRDaWZYdA?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 中国科学院院士鄂维南、王建宇发表了关于AI时代科研人才需求的言论\n推断\n· 两位院士在文章中或演讲中探讨了人工智能对科研人才培养的影响\n不确定\n· 材料仅包含标题，缺乏具体内容，无法确认院士们具体提出的观点或建议\n· 无法确认该言论发表的具体形式（如文章、演讲或访谈）\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
+      "title": "鄂维南、王建宇谈 AI 时代科研人才需求",
+      "summary": "鄂维南和王建宇是中国科学院院士。 文章讨论的主题是 AI 时代需要的科研人才。",
+      "content_html": "<p><strong>事实</strong></p><ul><li>鄂维南和王建宇是中国科学院院士。</li><li>文章讨论的主题是 AI 时代需要的科研人才。</li></ul><p><strong>推断</strong></p><ul><li>该来源仅提供了标题和来源信息，未包含关于科研人才具体特征或需求的实质内容。</li></ul><p><strong>不确定</strong></p><ul><li>材料中未提及鄂维南或王建宇具体提出了哪些关于科研人才的观点。</li><li>材料中未说明该观点发表的具体场合或完整语境。</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEV3MlpMRnpQd2VQUXMwWUh2azI3WlBXelhfTmtmeGotQ3pVVm0xenV5b1ZPY3AtRnozZ1I2cmp4ZHAxZ1VBV1BQaG1ZV3JIOGxmVklWVDRtR1Jwa3kzXzhPdklxYUpUbTFvdU44RzRUVksydjZWUVhUaDZhYzREakZRUXN4UGRDaWZYdA?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· 鄂维南和王建宇是中国科学院院士。\n· 文章讨论的主题是 AI 时代需要的科研人才。\n推断\n· 该来源仅提供了标题和来源信息，未包含关于科研人才具体特征或需求的实质内容。\n不确定\n· 材料中未提及鄂维南或王建宇具体提出了哪些关于科研人才的观点。\n· 材料中未说明该观点发表的具体场合或完整语境。\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
       "date_published": "2026-11-29T16:21:48+00:00",
       "authors": [
         {
@@ -673,14 +452,57 @@
         "evidence_level": "single_source",
         "confidence": 1.0,
         "facts": [
-          "中国科学院院士鄂维南、王建宇发表了关于AI时代科研人才需求的言论"
+          "鄂维南和王建宇是中国科学院院士。",
+          "文章讨论的主题是 AI 时代需要的科研人才。"
         ],
         "inferences": [
-          "两位院士在文章中或演讲中探讨了人工智能对科研人才培养的影响"
+          "该来源仅提供了标题和来源信息，未包含关于科研人才具体特征或需求的实质内容。"
         ],
         "uncertainties": [
-          "材料仅包含标题，缺乏具体内容，无法确认院士们具体提出的观点或建议",
-          "无法确认该言论发表的具体形式（如文章、演讲或访谈）"
+          "材料中未提及鄂维南或王建宇具体提出了哪些关于科研人才的观点。",
+          "材料中未说明该观点发表的具体场合或完整语境。"
+        ],
+        "rule_based": false
+      }
+    },
+    {
+      "id": "2026-11-30-e6bdb87255622cb",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5",
+      "external_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5",
+      "title": "吴恩达称不再手写代码且不怀念",
+      "summary": "吴恩达表示自己不再手写代码 吴恩达表示自己不怀念手写代码",
+      "content_html": "<p><strong>事实</strong></p><ul><li>吴恩达表示自己不再手写代码</li><li>吴恩达表示自己不怀念手写代码</li></ul><p><strong>推断</strong></p><ul><li>吴恩达的工作流程或开发习惯可能已转向依赖 AI 工具</li></ul><p><strong>不确定</strong></p><ul><li>吴恩达具体使用哪些 AI 工具或平台</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· 吴恩达表示自己不再手写代码\n· 吴恩达表示自己不怀念手写代码\n推断\n· 吴恩达的工作流程或开发习惯可能已转向依赖 AI 工具\n不确定\n· 吴恩达具体使用哪些 AI 工具或平台\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
+      "date_published": "2026-11-29T16:23:52+00:00",
+      "authors": [
+        {
+          "name": "engadget.com"
+        }
+      ],
+      "tags": [
+        "rss:engadget"
+      ],
+      "language": "zh-CN",
+      "_ai_daily": {
+        "event_id": "e6bdb87255622cb",
+        "source_ids": [
+          "rss:engadget"
+        ],
+        "all_urls": [
+          "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5"
+        ],
+        "independent_source_count": 1,
+        "evidence_level": "single_source",
+        "confidence": 1.0,
+        "facts": [
+          "吴恩达表示自己不再手写代码",
+          "吴恩达表示自己不怀念手写代码"
+        ],
+        "inferences": [
+          "吴恩达的工作流程或开发习惯可能已转向依赖 AI 工具"
+        ],
+        "uncertainties": [
+          "吴恩达具体使用哪些 AI 工具或平台"
         ],
         "rule_based": false
       }
@@ -689,10 +511,10 @@
       "id": "2026-11-30-e62837be0400d41",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTJZdHFiVlVZUzA5NzJvbk5CcTVsZmRoZWE2dXcxdE5DV0RybWc2ZVJJVzBXTmNHMkVEWnVSYjZkT3VMemVSV253cGM5NDN3RERhRzJ6OWtvTHowd0F0VnZxd2ZmcF8wSmgwcG11dXl1YUxNY3gyTUpYRW9zeFJXanM3WUo0aHZXSlg5UHhqVnFCcmxtTWNncXE1YmNaVEtpVmE3QVd2OA?oc=5",
       "external_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTJZdHFiVlVZUzA5NzJvbk5CcTVsZmRoZWE2dXcxdE5DV0RybWc2ZVJJVzBXTmNHMkVEWnVSYjZkT3VMemVSV253cGM5NDN3RERhRzJ6OWtvTHowd0F0VnZxd2ZmcF8wSmgwcG11dXl1YUxNY3gyTUpYRW9zeFJXanM3WUo0aHZXSlg5UHhqVnFCcmxtTWNncXE1YmNaVEtpVmE3QVd2OA?oc=5",
-      "title": "戴尔承认早期 AI PC 销售策略过早",
-      "summary": "戴尔承认当初确实卖得太早了 AI PC 概念已被宣传两年",
-      "content_html": "<p><strong>事实</strong></p><ul><li>戴尔承认当初确实卖得太早了</li><li>AI PC 概念已被宣传两年</li></ul><p><strong>推断</strong></p><ul><li>戴尔对 AI PC 市场的实际接受度或技术成熟度产生了与初期预期不同的看法</li></ul><p><strong>不确定</strong></p><ul><li>材料未提及具体的承认内容、发布时间或市场数据支撑</li><li>无法确认“卖得太早”具体指代哪一批产品或时间点的销售策略</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTJZdHFiVlVZUzA5NzJvbk5CcTVsZmRoZWE2dXcxdE5DV0RybWc2ZVJJVzBXTmNHMkVEWnVSYjZkT3VMemVSV253cGM5NDN3RERhRzJ6OWtvTHowd0F0VnZxd2ZmcF8wSmgwcG11dXl1YUxNY3gyTUpYRW9zeFJXanM3WUo0aHZXSlg5UHhqVnFCcmxtTWNncXE1YmNaVEtpVmE3QVd2OA?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 戴尔承认当初确实卖得太早了\n· AI PC 概念已被宣传两年\n推断\n· 戴尔对 AI PC 市场的实际接受度或技术成熟度产生了与初期预期不同的看法\n不确定\n· 材料未提及具体的承认内容、发布时间或市场数据支撑\n· 无法确认“卖得太早”具体指代哪一批产品或时间点的销售策略\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
+      "title": "戴尔承认 AI PC 推广过早",
+      "summary": "AI PC 概念被宣传了两年时间。 戴尔承认当初 AI PC 卖得太早。 该信息来源于新浪财经。 新闻时间为 2026-11-30 00:44 北京时间。",
+      "content_html": "<p><strong>事实</strong></p><ul><li>AI PC 概念被宣传了两年时间。</li><li>戴尔承认当初 AI PC 卖得太早。</li><li>该信息来源于新浪财经。</li><li>新闻时间为 2026-11-30 00:44 北京时间。</li></ul><p><strong>推断</strong></p><ul><li>戴尔可能认为 AI PC 在两年前市场推广时，技术或应用成熟度不足。</li></ul><p><strong>不确定</strong></p><ul><li>“卖得太早”具体指哪些产品线或具体时间点没有说明。</li><li>戴尔承认的具体原因（如硬件限制、软件生态、需求不足等）未在材料中提及。</li><li>目前 AI PC 的市场状态是否已成熟，材料未提供信息。</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTJZdHFiVlVZUzA5NzJvbk5CcTVsZmRoZWE2dXcxdE5DV0RybWc2ZVJJVzBXTmNHMkVEWnVSYjZkT3VMemVSV253cGM5NDN3RERhRzJ6OWtvTHowd0F0VnZxd2ZmcF8wSmgwcG11dXl1YUxNY3gyTUpYRW9zeFJXanM3WUo0aHZXSlg5UHhqVnFCcmxtTWNncXE1YmNaVEtpVmE3QVd2OA?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· AI PC 概念被宣传了两年时间。\n· 戴尔承认当初 AI PC 卖得太早。\n· 该信息来源于新浪财经。\n· 新闻时间为 2026-11-30 00:44 北京时间。\n推断\n· 戴尔可能认为 AI PC 在两年前市场推广时，技术或应用成熟度不足。\n不确定\n· “卖得太早”具体指哪些产品线或具体时间点没有说明。\n· 戴尔承认的具体原因（如硬件限制、软件生态、需求不足等）未在材料中提及。\n· 目前 AI PC 的市场状态是否已成熟，材料未提供信息。\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
       "date_published": "2026-11-29T16:44:44+00:00",
       "authors": [
         {
@@ -715,28 +537,31 @@
         "evidence_level": "single_source",
         "confidence": 1.0,
         "facts": [
-          "戴尔承认当初确实卖得太早了",
-          "AI PC 概念已被宣传两年"
+          "AI PC 概念被宣传了两年时间。",
+          "戴尔承认当初 AI PC 卖得太早。",
+          "该信息来源于新浪财经。",
+          "新闻时间为 2026-11-30 00:44 北京时间。"
         ],
         "inferences": [
-          "戴尔对 AI PC 市场的实际接受度或技术成熟度产生了与初期预期不同的看法"
+          "戴尔可能认为 AI PC 在两年前市场推广时，技术或应用成熟度不足。"
         ],
         "uncertainties": [
-          "材料未提及具体的承认内容、发布时间或市场数据支撑",
-          "无法确认“卖得太早”具体指代哪一批产品或时间点的销售策略"
+          "“卖得太早”具体指哪些产品线或具体时间点没有说明。",
+          "戴尔承认的具体原因（如硬件限制、软件生态、需求不足等）未在材料中提及。",
+          "目前 AI PC 的市场状态是否已成熟，材料未提供信息。"
         ],
         "rule_based": false
       }
     },
     {
-      "id": "2026-11-30-e6bdb87255622cb",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5",
-      "external_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5",
-      "title": "吴恩达称不再手写代码且不怀念",
-      "summary": "吴恩达表示不再手写代码 吴恩达表示不怀念手写代码",
-      "content_html": "<p><strong>事实</strong></p><ul><li>吴恩达表示不再手写代码</li><li>吴恩达表示不怀念手写代码</li></ul><p><strong>推断</strong></p><ul><li>吴恩达认为 AI 辅助编程已取代手写代码</li></ul><p><strong>不确定</strong></p><ul><li>吴恩达使用何种 AI 工具进行编程未说明</li><li>该观点是否代表其团队或公司政策未说明</li><li>“不再手写代码”的具体频率或场景未说明</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
-      "content_text": "事实\n· 吴恩达表示不再手写代码\n· 吴恩达表示不怀念手写代码\n推断\n· 吴恩达认为 AI 辅助编程已取代手写代码\n不确定\n· 吴恩达使用何种 AI 工具进行编程未说明\n· 该观点是否代表其团队或公司政策未说明\n· “不再手写代码”的具体频率或场景未说明\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
-      "date_published": "2026-11-29T16:23:52+00:00",
+      "id": "2026-11-30-e6e044975c4a1aa",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5",
+      "external_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5",
+      "title": "极视角订立大模型技术服务协议及订单",
+      "summary": "极视角订立了大模型技术服务协议及订单 该信息来源于东方财富",
+      "content_html": "<p><strong>事实</strong></p><ul><li>极视角订立了大模型技术服务协议及订单</li><li>该信息来源于东方财富</li></ul><p><strong>推断</strong></p><ul><li>该事件涉及大模型技术的商业合作或落地应用</li></ul><p><strong>不确定</strong></p><ul><li>大模型技术服务协议的具体合作对象未知</li><li>订单金额、期限及服务具体内容未披露</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· 极视角订立了大模型技术服务协议及订单\n· 该信息来源于东方财富\n推断\n· 该事件涉及大模型技术的商业合作或落地应用\n不确定\n· 大模型技术服务协议的具体合作对象未知\n· 订单金额、期限及服务具体内容未披露\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
+      "date_published": "2026-11-29T16:43:48+00:00",
       "authors": [
         {
           "name": "news.google.com"
@@ -747,27 +572,67 @@
       ],
       "language": "zh-CN",
       "_ai_daily": {
-        "event_id": "e6bdb87255622cb",
+        "event_id": "e6e044975c4a1aa",
         "source_ids": [
           "api:news-google-com-search"
         ],
         "all_urls": [
-          "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5"
+          "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5"
         ],
         "independent_source_count": 1,
         "evidence_level": "single_source",
         "confidence": 1.0,
         "facts": [
-          "吴恩达表示不再手写代码",
-          "吴恩达表示不怀念手写代码"
+          "极视角订立了大模型技术服务协议及订单",
+          "该信息来源于东方财富"
         ],
         "inferences": [
-          "吴恩达认为 AI 辅助编程已取代手写代码"
+          "该事件涉及大模型技术的商业合作或落地应用"
         ],
         "uncertainties": [
-          "吴恩达使用何种 AI 工具进行编程未说明",
-          "该观点是否代表其团队或公司政策未说明",
-          "“不再手写代码”的具体频率或场景未说明"
+          "大模型技术服务协议的具体合作对象未知",
+          "订单金额、期限及服务具体内容未披露"
+        ],
+        "rule_based": false
+      }
+    },
+    {
+      "id": "2026-11-30-e2b4ae049eb7c60",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5",
+      "external_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5",
+      "title": "滴普科技赵杰辉：打造负责任的产业AI助手",
+      "summary": "滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手",
+      "content_html": "<p><strong>事实</strong></p><ul><li>滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手</li></ul><p><strong>不确定</strong></p><ul><li>赵杰辉关于“负责任的产业AI助手”的具体内涵未详细说明</li><li>滴普科技在该议题上是否有新的技术发布或战略举措未明确</li><li>东方财富报道的具体发布日期未在材料中完整体现（仅有检索时间）</li></ul><p><strong>可信度</strong>：单一来源</p><p><strong>来源</strong></p><ul><li><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5\">news.google.com</a></li></ul><p><a href=\"https://siweimidu.github.io/ai-ribao\">AI 日报</a></p>",
+      "content_text": "事实\n· 滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手\n不确定\n· 赵杰辉关于“负责任的产业AI助手”的具体内涵未详细说明\n· 滴普科技在该议题上是否有新的技术发布或战略举措未明确\n· 东方财富报道的具体发布日期未在材料中完整体现（仅有检索时间）\n可信度：单一来源\n来源\n· news.google.com\nAI 日报",
+      "date_published": "2026-11-29T17:46:44+00:00",
+      "authors": [
+        {
+          "name": "news.google.com"
+        }
+      ],
+      "tags": [
+        "api:news-google-com-search"
+      ],
+      "language": "zh-CN",
+      "_ai_daily": {
+        "event_id": "e2b4ae049eb7c60",
+        "source_ids": [
+          "api:news-google-com-search"
+        ],
+        "all_urls": [
+          "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5"
+        ],
+        "independent_source_count": 1,
+        "evidence_level": "single_source",
+        "confidence": 1.0,
+        "facts": [
+          "滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手"
+        ],
+        "inferences": [],
+        "uncertainties": [
+          "赵杰辉关于“负责任的产业AI助手”的具体内涵未详细说明",
+          "滴普科技在该议题上是否有新的技术发布或战略举措未明确",
+          "东方财富报道的具体发布日期未在材料中完整体现（仅有检索时间）"
         ],
         "rule_based": false
       }

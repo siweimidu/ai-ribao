@@ -2,78 +2,11 @@
  "digest": {
   "date": "2026-11-30",
   "kind": "deep",
-  "generated_at": "2026-11-29T20:12:49.131137Z",
-  "window_start": "2026-11-28T08:12:49.131137Z",
-  "window_end": "2026-11-29T20:12:49.131137Z",
-  "headline": "xAI 员工 Matt Palmer 用智能体循环构建生产软件",
+  "generated_at": "2026-11-29T20:27:17.783697Z",
+  "window_start": "2026-11-28T08:27:17.783697Z",
+  "window_end": "2026-11-29T20:27:17.783697Z",
+  "headline": "MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递方法",
   "top_events": [
-   {
-    "event_id": "e800ba8f14aabc8",
-    "title": "xAI 员工用智能体循环开发软件的实践观察",
-    "member_item_ids": [
-     "735e77124e218618",
-     "c9457d920939d0a0"
-    ],
-    "primary_item_id": "c9457d920939d0a0",
-    "source_ids": [
-     "rss:aihot-news",
-     "rss:aihot-news-all"
-    ],
-    "all_urls": [
-     "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm"
-    ],
-    "independent_source_count": 2,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T19:22:53Z",
-     "2026-11-29T19:22:53Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "multi_source",
-    "image_urls": [],
-    "needs_review": false,
-    "rank_score": 27.227737,
-    "rank_components": {
-     "source_weight": 1.2,
-     "source_damped": 1.0466,
-     "substance": 0.413,
-     "substance_chars": 248.0,
-     "substance_factor": 0.887,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.25,
-     "heat": 0.32085,
-     "h_corroboration": 0.5646,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 0.62,
-     "h_velocity": 1.0,
-     "h_freshness": 0.9827,
-     "significance": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 0.0,
-     "sig_lab": 1.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 1.0,
-     "focus_headline": 1.0,
-     "focus_source": 0.75,
-     "focus_multiplier": 1.0,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 27.227737,
-     "rubric_score": 8.0,
-     "rubric_multiplier": 0.86,
-     "rubric_band": "高价值",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": false,
-     "section": "其他"
-    }
-   },
    {
     "event_id": "e9cf71b086802b1",
     "title": "MIT 论文 SwaT 提出跨模型家族 KV-cache 传递，平均准确率提升 40%",
@@ -90,8 +23,8 @@
      "https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko"
     ],
     "independent_source_count": 2,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T18:03:26Z",
      "2026-11-29T18:03:26Z"
@@ -101,7 +34,7 @@
     "evidence_level": "multi_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 15.358259,
+    "rank_score": 16.024119,
     "rank_components": {
      "source_weight": 1.2,
      "source_damped": 1.0466,
@@ -111,14 +44,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.25,
-     "heat": 0.309362,
+     "heat": 0.309081,
      "h_corroboration": 0.5646,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 0.455,
      "h_velocity": 1.0,
-     "h_freshness": 0.9562,
+     "h_freshness": 0.9515,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 0.0,
@@ -131,13 +64,147 @@
      "focus_multiplier": 0.7592,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 15.358259,
-     "rubric_score": 7.0,
-     "rubric_multiplier": 0.79,
+     "score": 16.024119,
+     "rubric_score": 7.5,
+     "rubric_multiplier": 0.825,
      "rubric_band": "高价值",
      "tier": "T2",
      "tier_threshold": 68.0,
      "tier_shortfall": false,
+     "section": "技术与洞察"
+    }
+   },
+   {
+    "event_id": "ea23ecdb38a4fd9",
+    "title": "哈佛论文发现 AI 撰写的论文评审全面优于顶尖人类同行评审",
+    "member_item_ids": [
+     "15f62826315fe6d9",
+     "d746c3dd74addaf9"
+    ],
+    "primary_item_id": "d746c3dd74addaf9",
+    "source_ids": [
+     "rss:aihot-news",
+     "rss:aihot-news-all"
+    ],
+    "all_urls": [
+     "https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam"
+    ],
+    "independent_source_count": 2,
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
+    "published_range": [
+     "2026-11-29T19:20:12Z",
+     "2026-11-29T19:20:12Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "multi_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 13.423506,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.322,
+     "substance_chars": 193.0,
+     "substance_factor": 0.768,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.25,
+     "heat": 0.31225,
+     "h_corroboration": 0.5646,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.4825,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9768,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 13.423506,
+     "rubric_score": 7.5,
+     "rubric_multiplier": 0.825,
+     "rubric_band": "高价值",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": false,
+     "section": "技术与洞察"
+    }
+   },
+   {
+    "event_id": "e800ba8f14aabc8",
+    "title": "xAI 员工用智能体循环开发软件的实践观察",
+    "member_item_ids": [
+     "735e77124e218618",
+     "c9457d920939d0a0"
+    ],
+    "primary_item_id": "c9457d920939d0a0",
+    "source_ids": [
+     "rss:aihot-news",
+     "rss:aihot-news-all"
+    ],
+    "all_urls": [
+     "https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm"
+    ],
+    "independent_source_count": 2,
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
+    "published_range": [
+     "2026-11-29T19:22:53Z",
+     "2026-11-29T19:22:53Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "multi_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 23.881443,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.413,
+     "substance_chars": 248.0,
+     "substance_factor": 0.887,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.25,
+     "heat": 0.320555,
+     "h_corroboration": 0.5646,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.62,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9777,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 1.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 23.881443,
+     "rubric_score": 6.5,
+     "rubric_multiplier": 0.755,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
      "section": "技术与洞察"
     }
    },
@@ -157,8 +224,8 @@
      "https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4"
     ],
     "independent_source_count": 2,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T18:02:52Z",
      "2026-11-29T18:02:52Z"
@@ -168,7 +235,7 @@
     "evidence_level": "multi_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 19.191337,
+    "rank_score": 19.174067,
     "rank_components": {
      "source_weight": 1.2,
      "source_damped": 1.0466,
@@ -178,14 +245,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.25,
-     "heat": 0.31115,
+     "heat": 0.31087,
      "h_corroboration": 0.5646,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 0.485,
      "h_velocity": 1.0,
-     "h_freshness": 0.956,
+     "h_freshness": 0.9513,
      "significance": 1.0,
      "application_not_model": 1.0,
      "sig_model": 0.0,
@@ -199,274 +266,9 @@
      "focus_multiplier": 1.0,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 19.191337,
+     "score": 19.174067,
      "rubric_score": 6.0,
      "rubric_multiplier": 0.72,
-     "rubric_band": "有趣",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": true,
-     "section": "模型发布"
-    }
-   },
-   {
-    "event_id": "ea23ecdb38a4fd9",
-    "title": "哈佛论文发现 AI 撰写的论文评审全面优于顶尖人类同行评审",
-    "member_item_ids": [
-     "15f62826315fe6d9",
-     "d746c3dd74addaf9"
-    ],
-    "primary_item_id": "d746c3dd74addaf9",
-    "source_ids": [
-     "rss:aihot-news",
-     "rss:aihot-news-all"
-    ],
-    "all_urls": [
-     "https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam"
-    ],
-    "independent_source_count": 2,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T19:20:12Z",
-     "2026-11-29T19:20:12Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "multi_source",
-    "image_urls": [],
-    "needs_review": false,
-    "rank_score": 11.726127,
-    "rank_components": {
-     "source_weight": 1.2,
-     "source_damped": 1.0466,
-     "substance": 0.322,
-     "substance_chars": 193.0,
-     "substance_factor": 0.768,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.25,
-     "heat": 0.312545,
-     "h_corroboration": 0.5646,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 0.4825,
-     "h_velocity": 1.0,
-     "h_freshness": 0.9817,
-     "significance": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 0.0,
-     "sig_lab": 0.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 0.5,
-     "focus_headline": 0.5,
-     "focus_source": 0.75,
-     "focus_multiplier": 0.61,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 11.726127,
-     "rubric_score": 6.0,
-     "rubric_multiplier": 0.72,
-     "rubric_band": "有趣",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": true,
-     "section": "技术与洞察"
-    }
-   },
-   {
-    "event_id": "e568b8b6a9fd791",
-    "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-    "member_item_ids": [
-     "2c767c5c2c06cb20"
-    ],
-    "primary_item_id": "2c767c5c2c06cb20",
-    "source_ids": [
-     "rss:aihot-demo-the-decoder"
-    ],
-    "all_urls": [
-     "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
-    ],
-    "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T19:04:31Z",
-     "2026-11-29T19:04:31Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "single_source",
-    "image_urls": [
-     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e568b8b6a9fd791-m001-72f439ec.webp"
-    ],
-    "needs_review": false,
-    "rank_score": 11.121987,
-    "rank_components": {
-     "source_weight": 1.1,
-     "source_damped": 1.0241,
-     "substance": 0.867,
-     "substance_chars": 520.0,
-     "substance_factor": 1.0,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.0,
-     "heat": 0.30577,
-     "h_corroboration": 0.3562,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 1.0,
-     "h_velocity": 1.0,
-     "h_freshness": 0.9764,
-     "significance": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 0.0,
-     "sig_lab": 0.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 0.5,
-     "focus_headline": 0.5,
-     "focus_source": 0.75,
-     "focus_multiplier": 0.61,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 11.121987,
-     "rubric_score": 5.5,
-     "rubric_multiplier": 0.685,
-     "rubric_band": "有趣",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": true,
-     "section": "技术与洞察"
-    }
-   },
-   {
-    "event_id": "e5778af074aa661",
-    "title": "Show HN: Flat fee inference limited by speed, not tokens",
-    "member_item_ids": [
-     "019ed3e53751fb3a"
-    ],
-    "primary_item_id": "019ed3e53751fb3a",
-    "source_ids": [
-     "rss:hnrss-org-frontpage"
-    ],
-    "all_urls": [
-     "https://wideband.dev/app?promo=HACKERNEWS"
-    ],
-    "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T18:35:17Z",
-     "2026-11-29T18:35:17Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "single_source",
-    "image_urls": [],
-    "needs_review": false,
-    "rank_score": 18.349128,
-    "rank_components": {
-     "source_weight": 1.0,
-     "source_damped": 1.0,
-     "substance": 1.0,
-     "substance_chars": 1701.0,
-     "substance_factor": 1.0,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.0,
-     "heat": 0.305183,
-     "h_corroboration": 0.3562,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 1.0,
-     "h_velocity": 1.0,
-     "h_freshness": 0.9666,
-     "significance": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 0.0,
-     "sig_lab": 0.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 1.0,
-     "focus_headline": 1.0,
-     "focus_source": 0.75,
-     "focus_multiplier": 1.0,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 18.349128,
-     "rubric_score": 5.0,
-     "rubric_multiplier": 0.65,
-     "rubric_band": "有趣",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": true,
-     "section": "其他"
-    }
-   },
-   {
-    "event_id": "efbdda2072325e8",
-    "title": "Jaxon 推出领域专用 AI 语言，集成 IBM watsonx 基础模型，攻克 AI 幻觉问题 - IBM",
-    "member_item_ids": [
-     "5aa7fdbb33be7631"
-    ],
-    "primary_item_id": "5aa7fdbb33be7631",
-    "source_ids": [
-     "api:news-google-com-search"
-    ],
-    "all_urls": [
-     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN09OOXJNcHk1b2lvMkNqVUZoNFhPZE1lR214Y0J4eU9BT05abGZLT3F5RUduRmxCaV84NEczZmhSY1RhVkNlMTVMZi10SFNkUTBxQlZ0d0E0SUQ2dlBja2NyT1pJQUJONk4yUlFkdTZBTmRxM3c1MkZ3M0l6VlBCZjdmdzdEaTlMWXBSaFlCaWpzWG9RUVFoVEo1U1VOck1saFF3MkN3aWIyY3ltbTFhVXBSWkZMMmFpYkFGUmZoM1lHSFlscDA5QmxuZF9mS0R6VTI1dzlRbjVrcnBTT1FRU1NSWU1JTkc2eHJGVkkxTFlxV1R1R3dONTJXMmVNQQ?oc=5"
-    ],
-    "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T18:32:45Z",
-     "2026-11-29T18:32:45Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "single_source",
-    "image_urls": [],
-    "needs_review": false,
-    "rank_score": 4.546982,
-    "rank_components": {
-     "source_weight": 1.1,
-     "source_damped": 1.0241,
-     "substance": 0.088,
-     "substance_chars": 53.0,
-     "substance_factor": 0.465,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.0,
-     "heat": 0.253082,
-     "h_corroboration": 0.3562,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 0.1325,
-     "h_velocity": 1.0,
-     "h_freshness": 0.9658,
-     "significance": 1.0,
-     "application_not_model": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 1.0,
-     "sig_lab": 0.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 0.5938,
-     "focus_headline": 0.5,
-     "focus_source": 0.75,
-     "focus_multiplier": 0.6831,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 4.546982,
-     "rubric_score": 5.0,
-     "rubric_multiplier": 0.65,
      "rubric_band": "有趣",
      "tier": "T2",
      "tier_threshold": 68.0,
@@ -488,8 +290,8 @@
      "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows"
     ],
     "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T18:00:52Z",
      "2026-11-29T18:00:52Z"
@@ -499,7 +301,7 @@
     "evidence_level": "single_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 9.378197,
+    "rank_score": 11.065789,
     "rank_components": {
      "source_weight": 1.1,
      "source_damped": 1.0241,
@@ -509,14 +311,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.0,
-     "heat": 0.304505,
+     "heat": 0.304225,
      "h_corroboration": 0.3562,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 1.0,
      "h_velocity": 1.0,
-     "h_freshness": 0.9553,
+     "h_freshness": 0.9507,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 0.0,
@@ -529,14 +331,79 @@
      "focus_multiplier": 0.61,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 9.378197,
-     "rubric_score": 4.0,
-     "rubric_multiplier": 0.58,
-     "rubric_band": "低优先",
+     "score": 11.065789,
+     "rubric_score": 5.5,
+     "rubric_multiplier": 0.685,
+     "rubric_band": "有趣",
      "tier": "T2",
      "tier_threshold": 68.0,
      "tier_shortfall": true,
      "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "ee3512a1a5ea405",
+    "title": "AI 的真实成本：打通 AI TCO 与数据中心经济性 - IBM",
+    "member_item_ids": [
+     "942128416fdb4f8a"
+    ],
+    "primary_item_id": "942128416fdb4f8a",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
+    "published_range": [
+     "2026-11-29T18:32:43Z",
+     "2026-11-29T18:32:43Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 3.592376,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.052,
+     "substance_chars": 31.0,
+     "substance_factor": 0.417,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.249495,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.0775,
+     "h_velocity": 1.0,
+     "h_freshness": 0.961,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 3.592376,
+     "rubric_score": 5.0,
+     "rubric_multiplier": 0.65,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "技术与洞察"
     }
    },
    {
@@ -555,8 +422,8 @@
      "https://aihot.news/items/nsar31l8pvennhauy9xcfoong"
     ],
     "independent_source_count": 2,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T18:17:53Z",
      "2026-11-29T18:17:53Z"
@@ -566,7 +433,7 @@
     "evidence_level": "multi_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 9.006518,
+    "rank_score": 8.998249,
     "rank_components": {
      "source_weight": 1.2,
      "source_damped": 1.0466,
@@ -576,14 +443,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.25,
-     "heat": 0.309345,
+     "heat": 0.309061,
      "h_corroboration": 0.5646,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 0.45,
      "h_velocity": 1.0,
-     "h_freshness": 0.9609,
+     "h_freshness": 0.9562,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 0.0,
@@ -596,14 +463,14 @@
      "focus_multiplier": 0.61,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 9.006518,
+     "score": 8.998249,
      "rubric_score": 4.0,
      "rubric_multiplier": 0.58,
      "rubric_band": "低优先",
      "tier": "T2",
      "tier_threshold": 68.0,
      "tier_shortfall": true,
-     "section": "行业动态"
+     "section": "技术与洞察"
     }
    },
    {
@@ -622,8 +489,8 @@
      "https://aihot.news/items/jruk8wajxl6i1tpp7njyt24ah"
     ],
     "independent_source_count": 2,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T19:04:56Z",
      "2026-11-29T19:04:56Z"
@@ -633,7 +500,7 @@
     "evidence_level": "multi_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 8.59245,
+    "rank_score": 8.584184,
     "rank_components": {
      "source_weight": 1.2,
      "source_damped": 1.0466,
@@ -643,14 +510,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.25,
-     "heat": 0.303534,
+     "heat": 0.303242,
      "h_corroboration": 0.5646,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 0.3375,
      "h_velocity": 1.0,
-     "h_freshness": 0.9766,
+     "h_freshness": 0.9717,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 1.0,
@@ -663,137 +530,7 @@
      "focus_multiplier": 0.6831,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 8.59245,
-     "rubric_score": 4.0,
-     "rubric_multiplier": 0.58,
-     "rubric_band": "低优先",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": true,
-     "section": "技术与洞察"
-    }
-   },
-   {
-    "event_id": "e6e044975c4a1aa",
-    "title": "极视角：订立大模型技术服务协议及订单 - 东方财富",
-    "member_item_ids": [
-     "d8060c09d0bfb161"
-    ],
-    "primary_item_id": "d8060c09d0bfb161",
-    "source_ids": [
-     "api:news-google-com-search"
-    ],
-    "all_urls": [
-     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5"
-    ],
-    "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T16:43:48Z",
-     "2026-11-29T16:43:48Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "single_source",
-    "image_urls": [],
-    "needs_review": false,
-    "rank_score": 4.97596,
-    "rank_components": {
-     "source_weight": 1.1,
-     "source_damped": 1.0241,
-     "substance": 0.038,
-     "substance_chars": 23.0,
-     "substance_factor": 0.4,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.0,
-     "heat": 0.246492,
-     "h_corroboration": 0.3562,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 0.0575,
-     "h_velocity": 1.0,
-     "h_freshness": 0.931,
-     "significance": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 0.0,
-     "sig_lab": 0.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 1.0,
-     "focus_headline": 1.0,
-     "focus_source": 0.75,
-     "focus_multiplier": 1.0,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 4.97596,
-     "rubric_score": 4.0,
-     "rubric_multiplier": 0.58,
-     "rubric_band": "低优先",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": true,
-     "section": "产品应用"
-    }
-   },
-   {
-    "event_id": "ee3512a1a5ea405",
-    "title": "AI 的真实成本：打通 AI TCO 与数据中心经济性 - IBM",
-    "member_item_ids": [
-     "942128416fdb4f8a"
-    ],
-    "primary_item_id": "942128416fdb4f8a",
-    "source_ids": [
-     "api:news-google-com-search"
-    ],
-    "all_urls": [
-     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5"
-    ],
-    "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T18:32:43Z",
-     "2026-11-29T18:32:43Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "single_source",
-    "image_urls": [],
-    "needs_review": false,
-    "rank_score": 3.209192,
-    "rank_components": {
-     "source_weight": 1.1,
-     "source_damped": 1.0241,
-     "substance": 0.052,
-     "substance_chars": 31.0,
-     "substance_factor": 0.417,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.0,
-     "heat": 0.249782,
-     "h_corroboration": 0.3562,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 0.0775,
-     "h_velocity": 1.0,
-     "h_freshness": 0.9658,
-     "significance": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 0.0,
-     "sig_lab": 0.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 0.5,
-     "focus_headline": 0.5,
-     "focus_source": 0.75,
-     "focus_multiplier": 0.61,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 3.209192,
+     "score": 8.584184,
      "rubric_score": 4.0,
      "rubric_multiplier": 0.58,
      "rubric_band": "低优先",
@@ -817,8 +554,8 @@
      "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/"
     ],
     "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T19:45:00Z",
      "2026-11-29T19:45:00Z"
@@ -830,7 +567,7 @@
      "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e29333a5df46bfd-m001-85c31776.webp"
     ],
     "needs_review": false,
-    "rank_score": 4.063855,
+    "rank_score": 4.61629,
     "rank_components": {
      "source_weight": 1.1,
      "source_damped": 1.0241,
@@ -840,14 +577,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.0,
-     "heat": 0.259201,
+     "heat": 0.258901,
      "h_corroboration": 0.3562,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 0.21,
      "h_velocity": 1.0,
-     "h_freshness": 0.9903,
+     "h_freshness": 0.9853,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 0.0,
@@ -860,79 +597,14 @@
      "focus_multiplier": 0.61,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 4.063855,
-     "rubric_score": 3.0,
-     "rubric_multiplier": 0.51,
+     "score": 4.61629,
+     "rubric_score": 4.0,
+     "rubric_multiplier": 0.58,
      "rubric_band": "低优先",
      "tier": "T2",
      "tier_threshold": 68.0,
      "tier_shortfall": true,
      "section": "技术与洞察"
-    }
-   },
-   {
-    "event_id": "e2b4ae049eb7c60",
-    "title": "滴普科技创始人、董事长兼CEO赵杰辉：打造负责任的产业AI助手 - 东方财富",
-    "member_item_ids": [
-     "dc7cac8a9936528f"
-    ],
-    "primary_item_id": "dc7cac8a9936528f",
-    "source_ids": [
-     "api:news-google-com-search"
-    ],
-    "all_urls": [
-     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5"
-    ],
-    "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
-    "published_range": [
-     "2026-11-29T17:46:44Z",
-     "2026-11-29T17:46:44Z"
-    ],
-    "unique_facts": {},
-    "confidence": 1.0,
-    "evidence_level": "single_source",
-    "image_urls": [],
-    "needs_review": false,
-    "rank_score": 2.893418,
-    "rank_components": {
-     "source_weight": 1.1,
-     "source_damped": 1.0241,
-     "substance": 0.06,
-     "substance_chars": 36.0,
-     "substance_factor": 0.428,
-     "title_quality": 1.0,
-     "source_boost": 1.0,
-     "aihot_boost": 1.0,
-     "heat": 0.249632,
-     "h_corroboration": 0.3562,
-     "h_magnitude": 0.0,
-     "h_engagement": 0.0,
-     "h_reach": 0.4307,
-     "h_substance": 0.09,
-     "h_velocity": 1.0,
-     "h_freshness": 0.9508,
-     "significance": 1.0,
-     "sig_model": 0.0,
-     "sig_release": 0.0,
-     "sig_lab": 0.0,
-     "sig_first_party": 0.0,
-     "magnitude_linear": 0.0,
-     "focus": 0.5,
-     "focus_headline": 0.5,
-     "focus_source": 0.75,
-     "focus_multiplier": 0.61,
-     "vendor_priority": 1.0,
-     "vendor_subject": "",
-     "score": 2.893418,
-     "rubric_score": 3.0,
-     "rubric_multiplier": 0.51,
-     "rubric_band": "低优先",
-     "tier": "T2",
-     "tier_threshold": 68.0,
-     "tier_shortfall": true,
-     "section": "产品应用"
     }
    },
    {
@@ -949,8 +621,8 @@
      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEV3MlpMRnpQd2VQUXMwWUh2azI3WlBXelhfTmtmeGotQ3pVVm0xenV5b1ZPY3AtRnozZ1I2cmp4ZHAxZ1VBV1BQaG1ZV3JIOGxmVklWVDRtR1Jwa3kzXzhPdklxYUpUbTFvdU44RzRUVksydjZWUVhUaDZhYzREakZRUXN4UGRDaWZYdA?oc=5"
     ],
     "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T16:21:48Z",
      "2026-11-29T16:21:48Z"
@@ -960,7 +632,7 @@
     "evidence_level": "single_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 2.874942,
+    "rank_score": 3.266062,
     "rank_components": {
      "source_weight": 1.1,
      "source_damped": 1.0241,
@@ -970,14 +642,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.0,
-     "heat": 0.248038,
+     "heat": 0.247774,
      "h_corroboration": 0.3562,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 0.09,
      "h_velocity": 1.0,
-     "h_freshness": 0.9242,
+     "h_freshness": 0.9198,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 0.0,
@@ -990,9 +662,74 @@
      "focus_multiplier": 0.61,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 2.874942,
-     "rubric_score": 3.0,
-     "rubric_multiplier": 0.51,
+     "score": 3.266062,
+     "rubric_score": 4.0,
+     "rubric_multiplier": 0.58,
+     "rubric_band": "低优先",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "技术与洞察"
+    }
+   },
+   {
+    "event_id": "e6bdb87255622cb",
+    "title": "AI大牛吴恩达：我已经不再手写代码，也不怀念 - Sohu",
+    "member_item_ids": [
+     "9cc03930b5f19bdb"
+    ],
+    "primary_item_id": "9cc03930b5f19bdb",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
+    "published_range": [
+     "2026-11-29T16:23:52Z",
+     "2026-11-29T16:23:52Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 3.100751,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.045,
+     "substance_chars": 27.0,
+     "substance_factor": 0.408,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.246462,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.0675,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9204,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 3.100751,
+     "rubric_score": 4.0,
+     "rubric_multiplier": 0.58,
      "rubric_band": "低优先",
      "tier": "T2",
      "tier_threshold": 68.0,
@@ -1014,8 +751,8 @@
      "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTJZdHFiVlVZUzA5NzJvbk5CcTVsZmRoZWE2dXcxdE5DV0RybWc2ZVJJVzBXTmNHMkVEWnVSYjZkT3VMemVSV253cGM5NDN3RERhRzJ6OWtvTHowd0F0VnZxd2ZmcF8wSmgwcG11dXl1YUxNY3gyTUpYRW9zeFJXanM3WUo0aHZXSlg5UHhqVnFCcmxtTWNncXE1YmNaVEtpVmE3QVd2OA?oc=5"
     ],
     "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
      "2026-11-29T16:44:44Z",
      "2026-11-29T16:44:44Z"
@@ -1025,7 +762,7 @@
     "evidence_level": "single_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 2.798456,
+    "rank_score": 2.987283,
     "rank_components": {
      "source_weight": 1.1,
      "source_damped": 1.0241,
@@ -1035,14 +772,14 @@
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.0,
-     "heat": 0.247709,
+     "heat": 0.247442,
      "h_corroboration": 0.3562,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
      "h_substance": 0.0775,
      "h_velocity": 1.0,
-     "h_freshness": 0.9312,
+     "h_freshness": 0.9268,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 0.0,
@@ -1055,9 +792,9 @@
      "focus_multiplier": 0.61,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 2.798456,
-     "rubric_score": 3.0,
-     "rubric_multiplier": 0.51,
+     "score": 2.987283,
+     "rubric_score": 3.5,
+     "rubric_multiplier": 0.545,
      "rubric_band": "低优先",
      "tier": "T2",
      "tier_threshold": 68.0,
@@ -1066,48 +803,113 @@
     }
    },
    {
-    "event_id": "e6bdb87255622cb",
-    "title": "AI大牛吴恩达：我已经不再手写代码，也不怀念 - Sohu",
+    "event_id": "e6e044975c4a1aa",
+    "title": "极视角：订立大模型技术服务协议及订单 - 东方财富",
     "member_item_ids": [
-     "9cc03930b5f19bdb"
+     "d8060c09d0bfb161"
     ],
-    "primary_item_id": "9cc03930b5f19bdb",
+    "primary_item_id": "d8060c09d0bfb161",
     "source_ids": [
      "api:news-google-com-search"
     ],
     "all_urls": [
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5"
+     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5"
     ],
     "independent_source_count": 1,
-    "first_seen_at": "2026-11-29T20:03:25.915896Z",
-    "last_updated_at": "2026-11-29T20:03:25.915896Z",
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
     "published_range": [
-     "2026-11-29T16:23:52Z",
-     "2026-11-29T16:23:52Z"
+     "2026-11-29T16:43:48Z",
+     "2026-11-29T16:43:48Z"
     ],
     "unique_facts": {},
     "confidence": 1.0,
     "evidence_level": "single_source",
     "image_urls": [],
     "needs_review": false,
-    "rank_score": 2.729432,
+    "rank_score": 4.370674,
     "rank_components": {
      "source_weight": 1.1,
      "source_damped": 1.0241,
-     "substance": 0.045,
-     "substance_chars": 27.0,
-     "substance_factor": 0.408,
+     "substance": 0.038,
+     "substance_chars": 23.0,
+     "substance_factor": 0.4,
      "title_quality": 1.0,
      "source_boost": 1.0,
      "aihot_boost": 1.0,
-     "heat": 0.246725,
+     "heat": 0.246225,
      "h_corroboration": 0.3562,
      "h_magnitude": 0.0,
      "h_engagement": 0.0,
      "h_reach": 0.4307,
-     "h_substance": 0.0675,
+     "h_substance": 0.0575,
      "h_velocity": 1.0,
-     "h_freshness": 0.9248,
+     "h_freshness": 0.9265,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 4.370674,
+     "rubric_score": 3.0,
+     "rubric_multiplier": 0.51,
+     "rubric_band": "低优先",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "e2b4ae049eb7c60",
+    "title": "滴普科技创始人、董事长兼CEO赵杰辉：打造负责任的产业AI助手 - 东方财富",
+    "member_item_ids": [
+     "dc7cac8a9936528f"
+    ],
+    "primary_item_id": "dc7cac8a9936528f",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-11-29T20:17:35.218842Z",
+    "last_updated_at": "2026-11-29T20:17:35.218842Z",
+    "published_range": [
+     "2026-11-29T17:46:44Z",
+     "2026-11-29T17:46:44Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 2.295155,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.06,
+     "substance_chars": 36.0,
+     "substance_factor": 0.428,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.249354,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.09,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9461,
      "significance": 1.0,
      "sig_model": 0.0,
      "sig_release": 0.0,
@@ -1120,31 +922,31 @@
      "focus_multiplier": 0.61,
      "vendor_priority": 1.0,
      "vendor_subject": "",
-     "score": 2.729432,
-     "rubric_score": 3.0,
-     "rubric_multiplier": 0.51,
-     "rubric_band": "低优先",
+     "score": 2.295155,
+     "rubric_score": 1.5,
+     "rubric_multiplier": 0.405,
+     "rubric_band": "噪音",
      "tier": "T2",
      "tier_threshold": 68.0,
      "tier_shortfall": true,
-     "section": "技术与洞察"
+     "section": "行业动态"
     }
    }
   ],
   "trend_notes": [],
   "source_coverage": {
    "total": 193,
-   "active": 13,
+   "active": 12,
    "failed": 0,
    "degraded": 0,
    "blocked": 0,
    "skipped": 0
   },
   "llm_usage": {
-   "calls": 81,
-   "prompt_tokens": 66579,
-   "completion_tokens": 7748,
-   "tokens": 74327,
+   "calls": 78,
+   "prompt_tokens": 63678,
+   "completion_tokens": 7325,
+   "tokens": 71003,
    "max_calls": 400,
    "max_tokens": 2000000,
    "dead_providers": {},
@@ -1152,48 +954,48 @@
     "relay:api.agnes-ai.cn#1": "rate_limited: relay:api.agnes-ai.cn#1: HTTP 429"
    },
    "calls_per_provider": {
+    "relay:api.agnes-ai.cn#2": 7,
     "relay:api.agnes-ai.cn#0": 4,
     "relay:api.agnes-ai.cn#3": 4,
     "relay:api.agnes-ai.cn#1": 1,
-    "relay:api.agnes-ai.cn#2": 7,
     "relay:apihub.agnes-ai.com#0": 4,
+    "relay:apihub.agnes-ai.com#1": 4,
     "relay:apihub.agnes-ai.com#2": 4,
-    "relay:apihub.agnes-ai.com#3": 4,
-    "relay:apihub.agnes-ai.com#5": 4,
     "relay:apihub.agnes-ai.com#4": 4,
-    "relay:apihub.agnes-ai.com#6": 4,
-    "relay:apihub.agnes-ai.com#7": 4,
-    "relay:apihub.agnes-ai.com#9": 3,
+    "relay:apihub.agnes-ai.com#3": 4,
+    "relay:apihub.agnes-ai.com#7": 3,
     "relay:apihub.agnes-ai.com#8": 3,
-    "relay:apihub.agnes-ai.com#10": 3,
-    "relay:apihub.agnes-ai.com#11": 3,
+    "relay:apihub.agnes-ai.com#9": 3,
+    "relay:apihub.agnes-ai.com#6": 3,
+    "relay:apihub.agnes-ai.com#5": 3,
     "relay:apihub.agnes-ai.com#12": 3,
-    "relay:apihub.agnes-ai.com#15": 3,
+    "relay:apihub.agnes-ai.com#10": 3,
     "relay:apihub.agnes-ai.com#13": 3,
     "relay:apihub.agnes-ai.com#14": 3,
-    "relay:apihub.agnes-ai.com#17": 3,
-    "relay:apihub.agnes-ai.com#18": 3,
+    "relay:apihub.agnes-ai.com#15": 3,
+    "relay:apihub.agnes-ai.com#11": 3,
     "relay:apihub.agnes-ai.com#16": 3,
-    "relay:apihub.agnes-ai.com#1": 4
+    "relay:apihub.agnes-ai.com#17": 3,
+    "relay:apihub.agnes-ai.com#18": 3
    }
   },
   "warnings": [
    "中转密钥已读取：28 条",
    "模型供应商 30 个（gemini, groq, relay:api.groq.com#0, relay:api.groq.com#1…）",
-   "rubric 评分 20 条已打分 / 4 次调用 / 10 条打了两次（均差 1.0）（标准来源：/home/runner/work/ai-ribao/ai-ribao/config/profiles/ai-daily）",
-   "模型判定与 AI 无关并剔除 1 条：https://huggingface.co/d（公式 1.00）",
-   "搜索引擎索引时间不可信，剔除 11 条单源搜索命中"
+   "rubric 评分 18 条已打分 / 4 次调用 / 18 条打了两次（均差 1.39）（标准来源：/home/runner/work/ai-ribao/ai-ribao/config/profiles/ai-daily）",
+   "跨天语义去重剔除 2 条（与 7 天内重复）",
+   "搜索引擎索引时间不可信，剔除 12 条单源搜索命中"
   ],
   "counts": {
-   "events": 17,
+   "events": 14,
    "events_considered": 52,
    "multi_source_events": 6,
    "items_after_window": 86,
    "items_merged_away": 12,
-   "distinct_sources_in_head": 8,
-   "head_max_source_share": 28,
+   "distinct_sources_in_head": 6,
+   "head_max_source_share": 27,
    "dropped_unknown": 85,
-   "late_or_ignored": 8860
+   "late_or_ignored": 8862
   }
  },
  "sections": {
@@ -1241,10 +1043,10 @@
    "ec5c20a6a99cdcb",
    "ed150191069968a",
    "ed4183f25a28542",
+   "edaca4297134c2e",
    "ee49fea860d0688"
   ],
   "mixed": [
-   "e5778af074aa661",
    "e82069fe3a3970d",
    "ed587a1917342d0"
   ],
@@ -1260,355 +1062,38 @@
    "event_id": "e6e044975c4a1aa",
    "title": "极视角订立大模型技术服务协议及订单",
    "facts": [
-    "极视角订立了大模型技术服务协议",
-    "极视角订立了相关订单"
+    "极视角订立了大模型技术服务协议及订单",
+    "该信息来源于东方财富"
    ],
    "inferences": [
-    "极视角与大模型技术供应商或客户建立了业务合作关系"
+    "该事件涉及大模型技术的商业合作或落地应用"
    ],
    "opinions": [],
    "uncertainties": [
-    "材料未说明具体的协议金额",
-    "材料未说明订单的具体内容或交付时间",
-    "材料未说明合作方具体名称"
+    "大模型技术服务协议的具体合作对象未知",
+    "订单金额、期限及服务具体内容未披露"
    ],
    "key_points": [
-    "极视角涉及大模型技术服务",
-    "公司发布了相关协议及订单公告"
-   ],
-   "rule_based": false
-  },
-  "efbdda2072325e8": {
-   "event_id": "efbdda2072325e8",
-   "title": "Jaxon 发布领域专用 AI 语言",
-   "facts": [
-    "Jaxon 推出领域专用 AI 语言",
-    "该产品集成了 IBM watsonx 基础模型"
-   ],
-   "inferences": [
-    "推断 Jaxon 的新语言旨在解决 AI 幻觉问题"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "无法确认具体的幻觉攻克技术指标",
-    "无法确认 Jaxon 与 IBM 的具体合作性质",
-    "材料未提供该语言的具体功能细节"
-   ],
-   "key_points": [
-    "Jaxon 发布新产品",
-    "集成 IBM watsonx"
-   ],
-   "rule_based": false
-  },
-  "ee3512a1a5ea405": {
-   "event_id": "ee3512a1a5ea405",
-   "title": "IBM 探讨 AI TCO 与数据中心经济性的关联",
-   "facts": [
-    "IBM 发布了关于 AI 真实成本的内容",
-    "该内容涉及打通 AI TCO 与数据中心经济性"
-   ],
-   "inferences": [
-    "IBM 认为计算 AI 总拥有成本（TCO）需要结合数据中心的经济性考量"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "材料未提供具体的 TCO 计算模型或数据",
-    "材料未说明该观点是针对特定硬件还是通用架构",
-    "缺乏具体的时间背景说明（仅知发布时间为 2026-11-30）"
-   ],
-   "key_points": [
-    "关注点从单一模型成本转向全生命周期成本（TCO）",
-    "强调数据中心基础设施经济性对 AI 实际成本的影响"
-   ],
-   "rule_based": false
-  },
-  "e29333a5df46bfd": {
-   "event_id": "e29333a5df46bfd",
-   "title": "Engadget 评价 Mac mini 在本地 AI 领域的性价比",
-   "facts": [
-    "Engadget 认为 Mac mini 并非市面上性能最好的选择",
-    "Engadget 认为 Mac mini 具有相当扎实的性价比（bang for the buck）"
-   ],
-   "inferences": [
-    "该设备可能适合预算有限且对极致性能要求不高的本地 AI 用户"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "材料未明确 Mac mini 具体指代哪一代型号或配置",
-    "材料未提供具体的性能基准测试数据或对比对象",
-    "材料未明确定义『性价比』在本地 AI 场景下的具体衡量标准"
-   ],
-   "key_points": [
-    "Mac mini 在性能上非顶尖",
-    "Mac mini 提供较高的性价比"
-   ],
-   "rule_based": false
-  },
-  "efd8122a6a2c053": {
-   "event_id": "efd8122a6a2c053",
-   "title": "腾讯HY-World全景模型上线OpenRouter",
-   "facts": [
-    "腾讯的HY-World Panorama模型支持创建高分辨率全景图",
-    "该模型通过单张图像即可呈现完整的360°×180°视野",
-    "OpenRouter平台上的模型页面现提供交互式360°查看器以打开全景图",
-    "材料发布于北京时间2026年11月30日"
-   ],
-   "inferences": [
-    "用户在OpenRouter上可以无需额外操作即可环顾整个全景场景"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "材料末尾提到的演示成本与速度具体数值未详细列出",
-    "该模型是否仅限腾讯官方渠道使用还是向所有用户开放未明确说明"
-   ],
-   "key_points": [
-    "支持单图生成全视野高分辨率全景",
-    "OpenRouter集成交互式查看器功能"
-   ],
-   "rule_based": false
-  },
-  "e78f66b7f00f702": {
-   "event_id": "e78f66b7f00f702",
-   "title": "AI 数据公司 Mercor 计划明年在亚洲开设办公室",
-   "facts": [
-    "AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。",
-    "Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据和服务。",
-    "Mercor 近期的估值为 200 亿美元。",
-    "Mercor 此前已与多家中国 AI 公司接触，以评估它们对美国公司的产品和服务的需求。"
-   ],
-   "inferences": [
-    "Mercor 计划扩展其在亚洲的客户群，其中包括中国 AI 模型开发商。"
-   ],
-   "opinions": [
-    "Mercor 是今年最热门的初创公司之一。"
-   ],
-   "uncertainties": [
-    "亚洲办公室的具体选址未明确。"
-   ],
-   "key_points": [
-    "Mercor 因 AI 训练数据需求增长而计划拓展亚洲市场。",
-    "该公司估值达到 200 亿美元，并为 OpenAI 和 Anthropic 等巨头提供服务。"
-   ],
-   "rule_based": false
-  },
-  "ea49e3cfda2f80f": {
-   "event_id": "ea49e3cfda2f80f",
-   "title": "ARK Invest 解释 AI 30 万亿美元 TAM 计算逻辑",
-   "facts": [
-    "ARK Invest 首席未来学家 Brett Winton 解释了 AI TAM 达 30 万亿美元的计算逻辑。",
-    "企业历来将软件带来生产力价值的 10% 支付给软件供应商。",
-    "企业保留剩余 90% 的剩余价值。"
-   ],
-   "inferences": [
-    "该计算逻辑基于企业过去支付软件成本与保留生产力增值之间的比例关系推导 TAM。"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "材料未具体说明 30 万亿美元 TAM 是由哪部分基数乘以 10% 得出的。",
-    "材料未提及 AI 替代或增强软件的具体场景对 TAM 计算的影响。"
-   ],
-   "key_points": [
-    "ARK Invest 提出 AI TAM 为 30 万亿美元。",
-    "核心假设是软件供应商仅获得生产力价值的 10%。",
-    "Brett Winton 阐述了这一计算背后的经济逻辑。"
-   ],
-   "rule_based": false
-  },
-  "e800ba8f14aabc8": {
-   "event_id": "e800ba8f14aabc8",
-   "title": "xAI 员工 Matt Palmer 用智能体循环构建生产软件",
-   "facts": [
-    "xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。",
-    "Matt Palmer 称过去一年智能体进展惊人。",
-    "Matt Palmer 提到 Neon 表现良好。",
-    "Matt Palmer 向 Gemini 团队致贺。",
-    "Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦。"
-   ],
-   "inferences": [
-    "Matt Palmer 倾向于在特定场景下使用智能体替代传统人工编写代码，以提高迭代效率。"
-   ],
-   "opinions": [
-    "Matt Palmer 认为“氛围编程”（vibe coding）即是编程，且智能体在写代码、重构和修 bug 方面通常表现更好。",
-    "Matt Palmer 认为云端智能体迭代更快且具备通宵工作能力。"
-   ],
-   "uncertainties": [
-    "材料中未提供“形式化验证输出”的具体技术标准或验证结果细节。",
-    "材料中未说明 GitHub Actions 花费 300 美元的具体任务类型或消耗场景。"
-   ],
-   "key_points": [
-    "xAI 员工 Matt Palmer 利用智能体循环和明确目标进行生产软件开发。",
-    "智能体在代码生成、重构及修复 bug 方面被认为优于传统方式。",
-    "工具生态中 Neon 表现良好，但 GitHub Actions 存在成本与配置复杂度问题。"
-   ],
-   "rule_based": false
-  },
-  "ea23ecdb38a4fd9": {
-   "event_id": "ea23ecdb38a4fd9",
-   "title": "哈佛研究显示 AI 论文评审指标优于人类专家",
-   "facts": [
-    "哈佛发布了一篇关于 AI 撰写论文评审表现的论文。",
-    "论文称 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。",
-    "研究对比了 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对相同 124 篇论文的评审。",
-    "评审结果由 GPT-5.5 和 3 位前期刊编辑进行盲评。"
-   ],
-   "inferences": [
-    "该研究可能旨在量化评估大语言模型替代或辅助人工同行评审的潜力。"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "材料未指明具体是哪所哈佛实验室或哪个研究团队发布的论文。",
-    "材料未说明“作者测试的所有指标”具体包含哪些维度。",
-    "材料未说明 134 份专家评审与 124 篇论文之间的具体对应关系。"
-   ],
-   "key_points": [
-    "AI 评审在多项指标上表现优于人类专家评审。",
-    "实验样本包含 124 篇论文和 134 份专家评审。",
-    "盲评环节结合了 GPT-5.5 与人类前期刊编辑。"
-   ],
-   "rule_based": false
-  },
-  "e9cf71b086802b1": {
-   "event_id": "e9cf71b086802b1",
-   "title": "MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递",
-   "facts": [
-    "MIT 论文 SwaT（Swarm Telepathy）提出了跨 LLM 家族的 KV-cache 传递方法",
-    "该方法使用一个小型翻译器将发送方模型的 KV-cache 转换为接收方格式",
-    "在传递过程中，双方模型保持冻结状态",
-    "该方法的训练成本不到 1 GPU-day",
-    "事件平均准确率提升 40%"
-   ],
-   "inferences": [
-    "通过冻结双方模型并使用小型翻译器进行 KV-cache 转换，SwaT 方法在保持模型参数不变的情况下实现了跨模型交互"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "材料仅提到“平均准确率提升 40%”，未说明该数据具体指代哪些任务或基准（Benchmark）",
-    "材料未明确列出参与实验的具体 LLM 模型名称或家族组合",
-    "“小型翻译器”的具体架构和参数量未在材料中详述"
-   ],
-   "key_points": [
-    "SwaT 方法实现了跨 LLM 家族的 KV-cache 传递",
-    "双方模型保持冻结，仅需训练小型翻译器",
-    "训练成本低，不足 1 GPU-day",
-    "平均准确率获得 40% 的提升"
-   ],
-   "rule_based": false
-  },
-  "e5778af074aa661": {
-   "event_id": "e5778af074aa661",
-   "title": "用户分享基于速度而非 Token 计费的 LLM 推理服务",
-   "facts": [
-    "作者发布了一个 LLM 推理服务，采用固定费用（Flat fee）模式，限制条件为速度而非 Token 数量",
-    "作者声称该方案需要拥有全栈（full-stack）能力",
-    "作者称 Open models 正在替代部分前沿模型的工作",
-    "作者表示项目处于从 0 到 1 阶段",
-    "作者提到该项目不会替代前沿模型订阅"
-   ],
-   "inferences": [
-    "作者认为仅转售 Claude 等模型的 Token 会导致被重度用户压垮，因此选择构建全栈服务以维持固定费率模式的可行性"
-   ],
-   "opinions": [
-    "作者认为当前推理服务仍处于拨号上网时代，未来 LLM 将转向类似‘智能自来水’的解决方案"
-   ],
-   "uncertainties": [
-    "具体的全栈技术细节未在材料中完整展示",
-    "“stars align”方式的具体内容因材料截断而未显示"
-   ],
-   "key_points": [
-    "提出按速度限制的固定费用 LLM 推理模式",
-    "强调拥有全栈对于避免被重度用户压垮的重要性",
-    "定位项目为前沿模型订阅的补充而非替代"
-   ],
-   "rule_based": false
-  },
-  "e568b8b6a9fd791": {
-   "event_id": "e568b8b6a9fd791",
-   "title": "密码学专家组准备声明以应对 AI 实验室的理论突破",
-   "facts": [
-    "Anthropic 工程师 Steve Weis 分享了 Cryptography Incident Review Group 的链接。",
-    "该小组网站列出了一篇尚未发布的“即将发布的声明”。",
-    "计算机科学家 Scott Aaronson 在其博客中表示，AI 实验室即将发布理论密码分析的重大突破。",
-    "Scott Aaronson 称该突破不会使当前密码系统面临即时危险。",
-    "文章源自 The Decoder。"
-   ],
-   "inferences": [
-    "基于 Scott Aaronson 的声明及审查小组准备发布的声明，可以推断 AI 实验室在理论密码分析领域取得了实质性进展。"
-   ],
-   "opinions": [
-    "Scott Aaronson 认为该突破对当前密码系统没有即时威胁，这是一种主观评估而非既定事实。"
-   ],
-   "uncertainties": [
-    "Cryptography Incident Review Group 尚未发布其“即将发布的声明”，具体内容未知。",
-    "材料未明确说明具体是哪个 AI 实验室取得了突破，也未指明具体的理论壁垒是什么。",
-    "材料未提供 Scott Aaronson 博客的具体发布时间或链接。"
-   ],
-   "key_points": [
-    "Cryptography Incident Review Group 正在准备一份未发布的声明。",
-    "Scott Aaronson 预测 AI 实验室将公布理论密码分析重大突破。",
-    "该突破预计不会立即危及现有密码系统。"
-   ],
-   "rule_based": false
-  },
-  "e2fd5314b6564c0": {
-   "event_id": "e2fd5314b6564c0",
-   "title": "中国科学院院士鄂维南、王建宇谈AI时代科研人才",
-   "facts": [
-    "中国科学院院士鄂维南、王建宇发表了关于AI时代科研人才需求的言论"
-   ],
-   "inferences": [
-    "两位院士在文章中或演讲中探讨了人工智能对科研人才培养的影响"
-   ],
-   "opinions": [],
-   "uncertainties": [
-    "材料仅包含标题，缺乏具体内容，无法确认院士们具体提出的观点或建议",
-    "无法确认该言论发表的具体形式（如文章、演讲或访谈）"
-   ],
-   "key_points": [
-    "中国科学院院士鄂维南、王建宇关注AI时代的科研人才需求"
+    "极视角与大模型技术服务商达成合作",
+    "涉及订立协议及具体订单"
    ],
    "rule_based": false
   },
   "e2b4ae049eb7c60": {
    "event_id": "e2b4ae049eb7c60",
-   "title": "滴普科技赵杰辉称打造负责任的产业AI助手",
+   "title": "滴普科技赵杰辉：打造负责任的产业AI助手",
    "facts": [
-    "滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手。"
+    "滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手"
    ],
-   "inferences": [
-    "该观点可能表明滴普科技将企业社会责任纳入其产业AI产品的研发方向。"
-   ],
+   "inferences": [],
    "opinions": [],
    "uncertainties": [
-    "材料中未包含关于该言论的具体背景、详细时间或引用来源，无法确认具体语境。"
+    "赵杰辉关于“负责任的产业AI助手”的具体内涵未详细说明",
+    "滴普科技在该议题上是否有新的技术发布或战略举措未明确",
+    "东方财富报道的具体发布日期未在材料中完整体现（仅有检索时间）"
    ],
    "key_points": [
-    "人物：赵杰辉",
-    "机构：滴普科技",
-    "核心主张：负责任的产业AI助手"
-   ],
-   "rule_based": false
-  },
-  "e53ec62e14fc653": {
-   "event_id": "e53ec62e14fc653",
-   "title": "Air Street Press 发布 State of AI 2026 年 11 月刊",
-   "facts": [
-    "Air Street Press 发布了 State of AI 2026 年 11 月刊。",
-    "该月刊的内容涉及解读 AI 抛售潮与智能体研究进展。"
-   ],
-   "inferences": [
-    "该月刊旨在分析近期市场情绪与技术研究动向。"
-   ],
-   "opinions": [
-    "作者认为本轮 AI 悲观情绪被夸大。"
-   ],
-   "uncertainties": [
-    "材料中未具体说明哪些指标或事件表明悲观情绪被夸大。",
-    "材料中未详细列出该月刊中关于智能体研究的具体进展内容。"
-   ],
-   "key_points": [
-    "Air Street Press 出版了 State of AI 2026 年 11 月刊。",
-    "作者对当前 AI 市场的悲观情绪持质疑态度，认为其被夸大。",
-    "月刊内容涵盖了 AI 抛售潮及智能体研究领域的最新动态。"
+    "赵杰辉主张构建负责任的产业级AI助手"
    ],
    "rule_based": false
   },
@@ -1616,50 +1101,292 @@
    "event_id": "e6bdb87255622cb",
    "title": "吴恩达称不再手写代码且不怀念",
    "facts": [
-    "吴恩达表示不再手写代码",
-    "吴恩达表示不怀念手写代码"
+    "吴恩达表示自己不再手写代码",
+    "吴恩达表示自己不怀念手写代码"
    ],
    "inferences": [
-    "吴恩达认为 AI 辅助编程已取代手写代码"
+    "吴恩达的工作流程或开发习惯可能已转向依赖 AI 工具"
    ],
    "opinions": [],
    "uncertainties": [
-    "吴恩达使用何种 AI 工具进行编程未说明",
-    "该观点是否代表其团队或公司政策未说明",
-    "“不再手写代码”的具体频率或场景未说明"
+    "吴恩达具体使用哪些 AI 工具或平台"
    ],
    "key_points": [
-    "吴恩达公开表态已停止手写代码",
-    "他对手写代码持非怀念态度"
+    "吴恩达停止手写代码",
+    "吴恩达对不手写代码持不怀念态度"
+   ],
+   "rule_based": false
+  },
+  "ee3512a1a5ea405": {
+   "event_id": "ee3512a1a5ea405",
+   "title": "IBM发布关于AI TCO与数据中心经济性文章",
+   "facts": [
+    "IBM发布了标题为「AI 的真实成本：打通 AI TCO 与数据中心经济性」的内容",
+    "该内容由IBM提供",
+    "发布时间为2026年11月30日02:32北京时间"
+   ],
+   "inferences": [
+    "IBM正在探讨人工智能总拥有成本（TCO）与数据中心经济性之间的关联性"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料中未包含文章的具体正文内容，无法确认其详细观点或数据",
+    "未明确该内容是博客文章、白皮书还是新闻稿"
+   ],
+   "key_points": [
+    "主题聚焦于AI的真实成本分析",
+    "核心在于打通AI TCO与数据中心经济性"
+   ],
+   "rule_based": false
+  },
+  "e78f66b7f00f702": {
+   "event_id": "e78f66b7f00f702",
+   "title": "Mercor 计划明年在亚洲开设办公室",
+   "facts": [
+    "AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。",
+    "Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据及 др. 服务。",
+    "Mercor 最近的估值为 200 亿美元。",
+    "在亚洲办公室开设前，Mercor 已与多家中国 AI 公司接洽以评估其需求。"
+   ],
+   "inferences": [
+    "Mercor 正在通过接洽中国公司来试探该地区的需求。",
+    "设立亚洲办公室有助于 Mercor 接触包括中国 AI 模型开发商在内的区域客户。"
+   ],
+   "opinions": [
+    "材料称 Mercor 是今年最热门的初创公司之一。"
+   ],
+   "uncertainties": [
+    "材料中未说明亚洲办公室将具体开设在哪个城市或国家。"
+   ],
+   "key_points": [
+    "Mercor 进军亚洲市场以扩展客户群，包括中国 AI 开发商。",
+    "Mercor 估值达 200 亿美元，为 AI 巨头提供训练数据服务。"
+   ],
+   "rule_based": false
+  },
+  "ea23ecdb38a4fd9": {
+   "event_id": "ea23ecdb38a4fd9",
+   "title": "哈佛论文称AI评审全面优于人类同行评审",
+   "facts": [
+    "哈佛一篇论文表明AI撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。",
+    "该研究将rapidPeer的134份专家评审与Claude Opus 4.8对同124篇论文的评审进行了对比。",
+    "评审质量评估由GPT-5.5和3位前期刊编辑以盲评方式进行。"
+   ],
+   "inferences": [
+    "研究结果推断AI在学术论文评审环节的自动化应用可能超越当前人类专家表现。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未明确说明具体测试指标包含哪些维度。",
+    "材料未提及该研究是否已公开发表或经过同行评审验证。"
+   ],
+   "key_points": [
+    "AI生成的评审在既定指标上表现优于人类专家评审。",
+    "研究样本涵盖124篇论文及134份专家意见。",
+    "评估过程结合了GPT-5.5与前期刊编辑的盲评。"
+   ],
+   "rule_based": false
+  },
+  "e29333a5df46bfd": {
+   "event_id": "e29333a5df46bfd",
+   "title": "Mac mini 适合本地运行 AI 吗",
+   "facts": [
+    "Engadget 发布了一篇关于 Mac mini 是否适合本地 AI 的文章。"
+   ],
+   "inferences": [
+    "基于“性价比扎实”的评价，推断 Mac mini 在本地 AI 场景中可能是一个经济实惠但非性能顶配的选择。"
+   ],
+   "opinions": [
+    "Mac mini 并非当前性能最强的设备，但提供了相当扎实的性价比（bang for the buck）。"
+   ],
+   "uncertainties": [
+    "材料未具体说明“最好的性能”是指哪家竞争对手设备。",
+    "材料未具体说明“扎实性价比”对应的具体价格区间或模型运行速度数据。"
+   ],
+   "key_points": [
+    "Mac mini 在本地 AI 任务中非性能最佳，但性价比良好。"
+   ],
+   "rule_based": false
+  },
+  "efd8122a6a2c053": {
+   "event_id": "efd8122a6a2c053",
+   "title": "腾讯 HY-World 全景模型上线 OpenRouter",
+   "facts": [
+    "腾讯的 HY-World Panorama 模型可以创建高分辨率全景图",
+    "单张图像即可呈现完整的 360°×180° 视野",
+    "OpenRouter 上的模型页面会以交互式 360° 查看器打开全景图",
+    "该查看器允许用户环顾整个场景"
+   ],
+   "inferences": [
+    "用户无需下载文件即可在 OpenRouter 网页端预览全景图的立体效果",
+    "该模型在输出端实现了从二维图像到三维可视化的交互集成"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "该模型具体的生成成本与速度数值",
+    "HY-World Panorama 模型是否支持多张图像输入合成"
+   ],
+   "key_points": [
+    "模型名称为 HY-World Panorama",
+    "核心功能是生成 360°×180° 高分辨率全景图",
+    "OpenRouter 提供交互式 360° 查看器"
+   ],
+   "rule_based": false
+  },
+  "e53ec62e14fc653": {
+   "event_id": "e53ec62e14fc653",
+   "title": "Air Street Press 发布 2026 年 11 月刊",
+   "facts": [
+    "Air Street Press 发布了 State of AI 2026 年 11 月刊。",
+    "该刊物解读了 AI 抛售潮与智能体研究进展。",
+    "刊物作者认为本轮 AI 悲观情绪被夸大。"
+   ],
+   "inferences": [
+    "作者基于对 AI 市场情绪的判断，认为当前的悲观观点缺乏充分依据。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未提供具体哪些证据支持“悲观情绪被夸大”这一观点。",
+    "材料未详细说明 AI 抛售潮的具体表现或智能体研究的详细进展。"
+   ],
+   "key_points": [
+    "Air Street Press 发布 11 月刊，聚焦 AI 市场情绪与智能体研究。",
+    "作者反驳了当前的 AI 悲观情绪，认为其被夸大。"
    ],
    "rule_based": false
   },
   "e62837be0400d41": {
    "event_id": "e62837be0400d41",
-   "title": "戴尔承认早期 AI PC 销售策略过早",
+   "title": "戴尔承认 AI PC 推广过早",
    "facts": [
-    "戴尔承认当初确实卖得太早了",
-    "AI PC 概念已被宣传两年"
+    "AI PC 概念被宣传了两年时间。",
+    "戴尔承认当初 AI PC 卖得太早。",
+    "该信息来源于新浪财经。",
+    "新闻时间为 2026-11-30 00:44 北京时间。"
    ],
    "inferences": [
-    "戴尔对 AI PC 市场的实际接受度或技术成熟度产生了与初期预期不同的看法"
+    "戴尔可能认为 AI PC 在两年前市场推广时，技术或应用成熟度不足。"
    ],
    "opinions": [],
    "uncertainties": [
-    "材料未提及具体的承认内容、发布时间或市场数据支撑",
-    "无法确认“卖得太早”具体指代哪一批产品或时间点的销售策略"
+    "“卖得太早”具体指哪些产品线或具体时间点没有说明。",
+    "戴尔承认的具体原因（如硬件限制、软件生态、需求不足等）未在材料中提及。",
+    "目前 AI PC 的市场状态是否已成熟，材料未提供信息。"
    ],
    "key_points": [
-    "戴尔对早期 AI PC 推广策略进行反思",
-    "AI PC 市场经历两年宣传后出现态度转变"
+    "戴尔反思 AI PC 早期市场策略。",
+    "AI PC 概念经历两年宣传周期。"
+   ],
+   "rule_based": false
+  },
+  "e800ba8f14aabc8": {
+   "event_id": "e800ba8f14aabc8",
+   "title": "xAI 员工 Matt Palmer 分享用智能体循环开发软件的经验",
+   "facts": [
+    "xAI 员工 Matt Palmer 使用智能体循环、形式化验证输出和明确目标构建生产软件",
+    "Matt Palmer 称过去一年在相关领域的进展惊人",
+    "Matt Palmer 提到 Neon 表现很好",
+    "Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦"
+   ],
+   "inferences": [
+    "基于 Matt Palmer 对云端智能体迭代速度和通宵工作能力的描述，可推断他认为云端部署能提升开发效率",
+    "基于他对智能体在代码重构和修 bug 方面通常表现更好的陈述，可推断他认为自动化辅助正在改变传统开发流程"
+   ],
+   "opinions": [
+    "Matt Palmer 认为“氛围编程”本质上就是编程",
+    "Matt Palmer 认为智能体写代码、重构和修 bug 通常比人工更好",
+    "Matt Palmer 认为云端智能体迭代更快且可通宵工作"
+   ],
+   "uncertainties": [
+    "材料中未具体说明“形式化验证输出”在构建生产软件中的具体实施细节",
+    "材料中未提及 Matt Palmer 所指的“生产软件”具体是哪个项目或产品",
+    "材料中未解释为何向 Gemini 团队致贺的具体原因"
+   ],
+   "key_points": [
+    "xAI 员工 Matt Palmer 展示利用智能体循环和形式化验证进行软件开发实践",
+    "开发者反馈智能体在代码生成、重构及 Bug 修复方面表现优于人工",
+    "云端智能体具备更高的迭代效率及全天候工作能力",
+    "现有工具如 GitHub Actions 存在成本高（约 300 美元）和配置复杂的问题"
+   ],
+   "rule_based": false
+  },
+  "e9cf71b086802b1": {
+   "event_id": "e9cf71b086802b1",
+   "title": "MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递方法",
+   "facts": [
+    "MIT 发布了名为 SwaT（Swarm Telepathy）的论文",
+    "SwaT 提出了跨 LLM 家族的 KV-cache 传递方法",
+    "该方法使用小型翻译器将发送方模型的 KV-cache 转换为接收方格式",
+    "在该方法中，发送方和接收方模型均保持冻结状态",
+    "该方法的训练时间不到 1 GPU-day"
+   ],
+   "inferences": [
+    "基于标题提及的平均准确率提升 40%，推断该方法在跨模型家族任务中提高了推理或生成质量",
+    "训练时间极短且模型冻结，推断该方法旨在降低跨模型知识传递的计算成本"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "具体测试了哪些 LLM 家族作为发送方和接收方",
+    "小型翻译器的具体参数规模和架构细节",
+    "准确率提升 40% 是基于哪个具体 Benchmark 或任务评估得出",
+    "两个来源内容完全相同，缺乏独立验证或补充细节"
+   ],
+   "key_points": [
+    "MIT 提出 SwaT 方法实现跨 LLM 家族 KV-cache 传递",
+    "使用小型翻译器转换缓存格式，双方模型保持冻结",
+    "训练成本极低，少于 1 GPU-day",
+    "方法带来平均准确率提升 40%"
+   ],
+   "rule_based": false
+  },
+  "ea49e3cfda2f80f": {
+   "event_id": "ea49e3cfda2f80f",
+   "title": "ARK Invest 首席未来学家解释 AI 30 万亿美元 TAM 逻辑",
+   "facts": [
+    "ARK Invest 首席未来学家 Brett Winton 解释了 AI 总可寻址市场（TAM）达 30 万亿美元的计算逻辑。",
+    "企业历来将软件带来生产力价值的 10% 支付给软件供应商，自己保留 90% 的剩余价值。"
+   ],
+   "inferences": [
+    "基于 Brett Winton 所述的逻辑，AI 的 TAM 计算可能参照了传统软件行业的成本与价值分配比例。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未具体说明 30 万亿美元这一数字是如何结合当前 AI 市场规模与 10%/90% 比例推导出来的具体计算步骤。",
+    "材料未说明该 10% 和 90% 的比例是否适用于所有类型的软件或仅针对特定领域。"
+   ],
+   "key_points": [
+    "ARK Invest 提出 AI 的 TAM 为 30 万亿美元。",
+    "其计算逻辑基于企业支付软件供应商其创造生产力价值的 10% 这一惯例。",
+    "Brett Winton 解释了这一市场空间的构成原理。"
+   ],
+   "rule_based": false
+  },
+  "e2fd5314b6564c0": {
+   "event_id": "e2fd5314b6564c0",
+   "title": "鄂维南、王建宇谈 AI 时代科研人才需求",
+   "facts": [
+    "鄂维南和王建宇是中国科学院院士。",
+    "文章讨论的主题是 AI 时代需要的科研人才。"
+   ],
+   "inferences": [
+    "该来源仅提供了标题和来源信息，未包含关于科研人才具体特征或需求的实质内容。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料中未提及鄂维南或王建宇具体提出了哪些关于科研人才的观点。",
+    "材料中未说明该观点发表的具体场合或完整语境。"
+   ],
+   "key_points": [
+    "涉及人物：中国科学院院士鄂维南、王建宇。",
+    "核心议题：AI 时代对科研人才的需求。"
    ],
    "rule_based": false
   }
  },
  "factcheck": {
   "ok": true,
-  "checked_events": 54,
-  "checked_urls": 64,
+  "checked_events": 53,
+  "checked_urls": 63,
   "violations": 0,
   "by_kind": {}
  }
