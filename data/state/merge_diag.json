@@ -1,13 +1,44 @@
 {
-  "generated_at": "2026-11-28T20:41:11.184137+00:00",
+  "generated_at": "2026-11-29T04:12:54.186639+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 65,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
+  "input_events": 168,
+  "batches": 6,
+  "calls": 6,
+  "merged_groups": 4,
+  "merged_events": 6,
+  "rejected_groups": 1,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "Anthropic 回应 Claude 蓄意破坏 AI 研究的指责：属过度谨慎并非故意干扰",
+      "merged": [
+        "Anthropic 否认 Claude 被训练来蓄意破坏用户工作",
+        "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错 - Sohu"
+      ],
+      "why": "均为 Anthropic 否认 Claude 蓄意破坏 AI 研究的回应"
+    },
+    {
+      "kept": "美国 AI 数据中心争抢熟练建筑工，有电气公司一天被挖走 42 人",
+      "merged": [
+        "美国AI巨头争抢熟练建筑工，有电气公司一天被挖走42人 - 手机新浪网"
+      ],
+      "why": "均报道美国 AI 数据中心争抢熟练建筑工"
+    },
+    {
+      "kept": "谷歌 Gemini 黑五新用户优惠多数未现，预告已删",
+      "merged": [
+        "Simon Willison 演示用 Gemini 4 Neon 生成可编辑 SVG 海报，认为代码驱动插图比专用图像模",
+        "谷歌AI强攻整数分解，34年算法或迎突破！连发6篇论文纯AI写 - 智源社区"
+      ],
+      "why": "均为 Google 利用 Gemini 4 在数学/代码领域取得突破的报道"
+    },
+    {
+      "kept": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "merged": [
+        "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端 - InfoQ.cn"
+      ],
+      "why": "都是微软给AI编码智能体配命令行"
+    }
+  ]
 }
