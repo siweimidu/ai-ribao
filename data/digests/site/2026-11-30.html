@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="claude-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xAI 员工 Matt Palmer 用智能体循环构建生产软件 · AI 日报</title>
+<meta name="description" content="xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0065fd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1530 1530'%3E%3Cstyle%3E:root{color-scheme:light dark}rect{fill:%23FEFEFE}g{fill:%23231A15}@media(prefers-color-scheme:dark){rect{fill:%230B0D10}g{fill:%23F2F4F7}}%3C/style%3E%3Crect width='1530' height='1530' rx='765'/%3E%3Cg transform='translate(765 765) scale(2.65) translate(-765 -765)'%3E%3Cpath fill-rule='evenodd' d='M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z'/%3E%3Cpath d='M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://siweimidu.github.io/ai-ribao/2026-11-30.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="xAI 员工 Matt Palmer 用智能体循环构建生产软件">
+<meta property="og:description" content="xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。">
+<link rel="image_src" href="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e568b8b6a9fd791-m001-72f439ec.webp">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e568b8b6a9fd791-m001-72f439ec.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="AI 日报" href="feed/zh.xml">
+<link rel="alternate" type="application/feed+json" title="AI 日报" href="feed/zh.json">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
+  <!-- Theme read before first paint.
+       `motion.js` is deferred, so it runs after the document parses -- which means the
+       browser has already painted the default light theme and then repaints with the saved
+       one. That repaint is the flash seen on every navigation. This inline block runs while
+       the head is still parsing, so the attribute is set before anything is drawn. It is
+       intentionally duplicated by motion.js (which owns the UI); here it only needs to be
+       fast and to survive JS being disabled afterwards. -->
+  <script>(function(){try{var t=localStorage.getItem('aidaily-theme');if(t&&t!=='auto'&&t!=='default'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<div class="shell">
+      <aside class="rail" aria-label="站点导航">
+        <button class="rail__grip" type="button" data-resize="rail"
+                aria-label="拖动调整左栏宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <div class="rail__head">
+          <a class="rail__brand" href="index.html">
+            <span class="rail__mark" aria-hidden="true"><svg viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(9 9) scale(0.0314) translate(-765 -765)" fill="currentColor"><path fill-rule="evenodd" d="M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z"/><path d="M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z"/></g></svg></span>
+            <span>AI 日报</span>
+          </a>
+          <button class="rail__toggle rail__item" type="button" aria-expanded="false"
+                  aria-controls="rail-body" style="width:auto">
+            <span class="sr">展开导航</span>
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+
+        <div class="rail__body" id="rail-body">
+          <!-- 1. 搜索往期内容 -->
+          <div class="rail__group">
+            <button class="rail__item" type="button" data-open-search>
+              <span>搜索往期内容</span>
+            </button>
+          </div>
+
+          <!-- 2. 首页 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <a class="rail__item" href="index.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 9 3l6 5.5V15H3z"/><path d="M7.5 15v-4h3v4"/></svg><span>首页</span></a>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 3. 日历 -->
+          <div class="cal" aria-label="按日期浏览">
+            <div class="cal__head">
+              <span class="cal__month">—</span>
+              <span class="cal__nav">
+                <button type="button" data-nav="prev" aria-label="上个月">‹</button>
+                <button type="button" data-nav="next" aria-label="下个月">›</button>
+              </span>
+            </div>
+            <div class="cal__grid" role="grid">
+              <span class="cal__dow">日</span><span class="cal__dow">一</span>
+              <span class="cal__dow">二</span><span class="cal__dow">三</span>
+              <span class="cal__dow">四</span><span class="cal__dow">五</span>
+              <span class="cal__dow">六</span>
+            </div>
+            <div class="cal__legend">
+              <span><i data-k="today"></i>今天</span>
+              <span><i data-k="has"></i>有日报</span>
+            </div>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 4. Tibo 重置监控 -->
+          <div class="rail__group">
+            <a class="rail__item" href="tibo.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5V9l2.5 1.5"/></svg><span>Tibo 重置监控</span></a>
+            <a class="rail__item" href="leaderboard.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15V9"/><path d="M7.5 15V5"/><path d="M12 15V7.5"/><path d="M16 15H2"/></svg><span>模型榜</span></a>
+          </div>
+
+          <!-- 微信公众号：暂无账号，先不放入口。留一个不能用的按钮比没有更糟。 -->
+
+          <!-- 6. 订阅 RSS -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>订阅 RSS</span></summary>
+              <div class="rail__sub rail__sub--rss" role="menu">
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.xml">
+                  <span class="rail__btn-k">RSS</span>复制订阅地址
+                </button>
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.json">
+                  <span class="rail__btn-k">JSON</span>复制订阅地址
+                </button>
+                <p class="rail__fine">
+                  或在浏览器中查看
+                  <a href="feed/zh.xml">RSS</a>
+                  <a href="feed/zh.json">JSON</a>
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- 7. 主题 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item">
+                <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M9 3v12"/><path d="M9 3a6 6 0 0 1 0 12"/></svg><span>主题</span>
+                <span class="rail__hint" data-theme-summary>自动</span>
+              </summary>
+              <div class="rail__sub" role="menu"><button type="button" data-theme-choice="claude-light" aria-checked="false">Claude 亮色</button><button type="button" data-theme-choice="claude-dark" aria-checked="false">Claude 暗色</button><button type="button" data-theme-choice="light" aria-checked="false">标准亮色</button><button type="button" data-theme-choice="dark" aria-checked="false">标准暗色</button><button type="button" data-theme-choice="cinnabar" aria-checked="false">宣纸朱砂</button><button type="button" data-theme-choice="indigo" aria-checked="false">冷白靛紫</button><button type="button" data-theme-choice="midnight" aria-checked="false">深蓝冷青</button></div>
+            </details>
+          </div>
+
+          <!-- 8. 下载 markdown（仅在有具体日期的页面上显示）
+               首页的 rail 用的是最新一期，在这里放下载按钮等于让读者先猜自己要看哪一天。
+               先把日期选出来，日期页再给出那一天的 markdown。 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)"><a class="rail__item" href="2026-11-30.md" download><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8"/><path d="M5.5 8 9 11.5 12.5 8"/><path d="M3.5 13.5h11"/></svg><span>下载 Markdown</span></a></div>
+
+          <hr class="rail__sep">
+
+          <div class="rail__group">
+            <a class="rail__item" href="sources.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>信息源</span></a>
+            <a class="rail__item" href="https://github.com/siweimidu/ai-ribao" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5a6.5 6.5 0 0 0-2 12.7c-.1-.5-.1-1.2 0-1.7.2-.8 1.4-5 1.4-5s-.3-.7-.3-1.7c0-1.6.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.8-.3 1 .5 1.9 1.6 1.9 1.9 0 3.3-2.5 3.3-5.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.1 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4C5.3 3.4 7.5 2.5 9 2.5z"/></svg><span>源码与说明</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+  <main class="content" id="main">
+    <header class="issue__head">
+      <p class="issue__date enter">2026-11-30　第 48 期</p>
+      <h1 class="issue__title enter">xAI 员工 Matt Palmer 用智能体循环构建生产软件</h1>
+      <p class="issue__lead enter">xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。</p>
+      <div class="stats enter"><div><b class="count-up" data-to="17">17</b><span>事件</span></div><div><b class="count-up" data-to="13">13</b><span>有内容的源</span></div><div><b class="count-up" data-to="6">6</b><span>多源验证</span></div><div><b class="count-up" data-to="8">8</b><span>头条覆盖来源</span></div></div>
+    </header>
+
+    
+
+          <section class="section overview" id="overview">
+        <h2 class="section__title">概览<span class="section__count">今日要闻</span></h2>
+        <ol class="ov"><li><a href="#e-e800ba8f14aabc8"><span class="ov__no">01</span><span><b>xAI 员工 Matt Palmer 用智能体循环构建生产软件</b><span class="ov__detail">xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。</span></span></a></li><li><a href="#e-e9cf71b086802b1"><span class="ov__no">02</span><span><b>MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递</b><span class="ov__detail">MIT 论文 SwaT（Swarm Telepathy）提出了跨 LLM 家族的 KV-cache 传递方法</span></span></a></li><li><a href="#e-efd8122a6a2c053"><span class="ov__no">03</span><span><b>腾讯HY-World全景模型上线OpenRouter</b><span class="ov__detail">腾讯的HY-World Panorama模型支持创建高分辨率全景图</span></span></a></li><li><a href="#e-ea23ecdb38a4fd9"><span class="ov__no">04</span><span><b>哈佛研究显示 AI 论文评审指标优于人类专家</b><span class="ov__detail">哈佛发布了一篇关于 AI 撰写论文评审表现的论文。</span></span></a></li><li><a href="#e-e568b8b6a9fd791"><span class="ov__no">05</span><span><b>密码学专家组准备声明以应对 AI 实验室的理论突破</b><span class="ov__detail">Anthropic 工程师 Steve Weis 分享了 Cryptography Incident Review Group 的链接。</span></span></a></li><li><a href="#e-e5778af074aa661"><span class="ov__no">06</span><span><b>用户分享基于速度而非 Token 计费的 LLM 推理服务</b><span class="ov__detail">作者发布了一个 LLM 推理服务，采用固定费用（Flat fee）模式，限制条件为速度而非 Token 数量</span></span></a></li><li><a href="#e-efbdda2072325e8"><span class="ov__no">07</span><span><b>Jaxon 发布领域专用 AI 语言</b><span class="ov__detail">Jaxon 推出领域专用 AI 语言</span></span></a></li><li><a href="#e-e78f66b7f00f702"><span class="ov__no">08</span><span><b>AI 数据公司 Mercor 计划明年在亚洲开设办公室</b><span class="ov__detail">AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。</span></span></a></li></ol>
+        <p class="ov__foot">今日共 17 条事件，
+        其中 6 条经多个独立来源交叉验证。下面是完整列表。</p>
+      </section>
+
+    
+
+      <section class="section" id="all">
+        <h2 class="section__title">全部消息<span class="section__count">17 条</span></h2>
+        <ol class="stream">
+        <li class="item" id="e-e800ba8f14aabc8">
+          <div class="item__head"><span class="item__no">01</span><h3 class="item__title"><a href="https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm" target="_blank" rel="noopener noreferrer">xAI 员工 Matt Palmer 用智能体循环构建生产软件</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 03:22</span>
+            <a href="https://aihot.news/items/wjhdc5c6y29hvsod67tm68ofm" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">xAI 员工 Matt Palmer 周末使用智能体循环、形式化验证输出和明确目标构建生产软件。</li><li data-kind="fact">Matt Palmer 称过去一年智能体进展惊人。</li><li data-kind="fact">Matt Palmer 提到 Neon 表现良好。</li><li data-kind="fact">Matt Palmer 向 Gemini 团队致贺。</li><li data-kind="fact">Matt Palmer 指出 GitHub Actions 容易花费 300 美元且配置麻烦。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Matt Palmer 倾向于在特定场景下使用智能体替代传统人工编写代码，以提高迭代效率。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未提供“形式化验证输出”的具体技术标准或验证结果细节。</li><li data-kind="uncertain">材料中未说明 GitHub Actions 花费 300 美元的具体任务类型或消耗场景。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e9cf71b086802b1">
+          <div class="item__head"><span class="item__no">02</span><h3 class="item__title"><a href="https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko" target="_blank" rel="noopener noreferrer">MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 02:03</span>
+            <a href="https://aihot.news/items/hhsfca0ejkvgqzr0i1q2hxjko" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">MIT 论文 SwaT（Swarm Telepathy）提出了跨 LLM 家族的 KV-cache 传递方法</li><li data-kind="fact">该方法使用一个小型翻译器将发送方模型的 KV-cache 转换为接收方格式</li><li data-kind="fact">在传递过程中，双方模型保持冻结状态</li><li data-kind="fact">该方法的训练成本不到 1 GPU-day</li><li data-kind="fact">事件平均准确率提升 40%</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">通过冻结双方模型并使用小型翻译器进行 KV-cache 转换，SwaT 方法在保持模型参数不变的情况下实现了跨模型交互</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料仅提到“平均准确率提升 40%”，未说明该数据具体指代哪些任务或基准（Benchmark）</li><li data-kind="uncertain">材料未明确列出参与实验的具体 LLM 模型名称或家族组合</li><li data-kind="uncertain">“小型翻译器”的具体架构和参数量未在材料中详述</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-efd8122a6a2c053">
+          <div class="item__head"><span class="item__no">03</span><h3 class="item__title"><a href="https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4" target="_blank" rel="noopener noreferrer">腾讯HY-World全景模型上线OpenRouter</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 02:02</span>
+            <a href="https://aihot.news/items/yjqlunbuzc2z1wt6afa3tb0y4" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">腾讯的HY-World Panorama模型支持创建高分辨率全景图</li><li data-kind="fact">该模型通过单张图像即可呈现完整的360°×180°视野</li><li data-kind="fact">OpenRouter平台上的模型页面现提供交互式360°查看器以打开全景图</li><li data-kind="fact">材料发布于北京时间2026年11月30日</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">用户在OpenRouter上可以无需额外操作即可环顾整个全景场景</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料末尾提到的演示成本与速度具体数值未详细列出</li><li data-kind="uncertain">该模型是否仅限腾讯官方渠道使用还是向所有用户开放未明确说明</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ea23ecdb38a4fd9">
+          <div class="item__head"><span class="item__no">04</span><h3 class="item__title"><a href="https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam" target="_blank" rel="noopener noreferrer">哈佛研究显示 AI 论文评审指标优于人类专家</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 03:20</span>
+            <a href="https://aihot.news/items/n1arnmhdh4ase29k2ukd9dgam" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">哈佛发布了一篇关于 AI 撰写论文评审表现的论文。</li><li data-kind="fact">论文称 AI 撰写的论文评审在作者测试的所有指标上优于顶尖人类同行评审。</li><li data-kind="fact">研究对比了 rapidPeer 的 134 份专家评审与 Claude Opus 4.8 对相同 124 篇论文的评审。</li><li data-kind="fact">评审结果由 GPT-5.5 和 3 位前期刊编辑进行盲评。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该研究可能旨在量化评估大语言模型替代或辅助人工同行评审的潜力。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未指明具体是哪所哈佛实验室或哪个研究团队发布的论文。</li><li data-kind="uncertain">材料未说明“作者测试的所有指标”具体包含哪些维度。</li><li data-kind="uncertain">材料未说明 134 份专家评审与 124 篇论文之间的具体对应关系。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e568b8b6a9fd791">
+          <div class="item__head"><span class="item__no">05</span><h3 class="item__title"><a href="https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/" target="_blank" rel="noopener noreferrer">密码学专家组准备声明以应对 AI 实验室的理论突破</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e568b8b6a9fd791-m001-72f439ec.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e568b8b6a9fd791-m001-72f439ec.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 03:04</span>
+            <a href="https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/" target="_blank" rel="noopener noreferrer">the-decoder.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Anthropic 工程师 Steve Weis 分享了 Cryptography Incident Review Group 的链接。</li><li data-kind="fact">该小组网站列出了一篇尚未发布的“即将发布的声明”。</li><li data-kind="fact">计算机科学家 Scott Aaronson 在其博客中表示，AI 实验室即将发布理论密码分析的重大突破。</li><li data-kind="fact">Scott Aaronson 称该突破不会使当前密码系统面临即时危险。</li><li data-kind="fact">文章源自 The Decoder。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于 Scott Aaronson 的声明及审查小组准备发布的声明，可以推断 AI 实验室在理论密码分析领域取得了实质性进展。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">Cryptography Incident Review Group 尚未发布其“即将发布的声明”，具体内容未知。</li><li data-kind="uncertain">材料未明确说明具体是哪个 AI 实验室取得了突破，也未指明具体的理论壁垒是什么。</li><li data-kind="uncertain">材料未提供 Scott Aaronson 博客的具体发布时间或链接。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e5778af074aa661">
+          <div class="item__head"><span class="item__no">06</span><h3 class="item__title"><a href="https://wideband.dev/app?promo=HACKERNEWS" target="_blank" rel="noopener noreferrer">用户分享基于速度而非 Token 计费的 LLM 推理服务</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 02:35</span>
+            <a href="https://wideband.dev/app?promo=HACKERNEWS" target="_blank" rel="noopener noreferrer">wideband.dev</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">作者发布了一个 LLM 推理服务，采用固定费用（Flat fee）模式，限制条件为速度而非 Token 数量</li><li data-kind="fact">作者声称该方案需要拥有全栈（full-stack）能力</li><li data-kind="fact">作者称 Open models 正在替代部分前沿模型的工作</li><li data-kind="fact">作者表示项目处于从 0 到 1 阶段</li><li data-kind="fact">作者提到该项目不会替代前沿模型订阅</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">作者认为仅转售 Claude 等模型的 Token 会导致被重度用户压垮，因此选择构建全栈服务以维持固定费率模式的可行性</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">具体的全栈技术细节未在材料中完整展示</li><li data-kind="uncertain">“stars align”方式的具体内容因材料截断而未显示</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-efbdda2072325e8">
+          <div class="item__head"><span class="item__no">07</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN09OOXJNcHk1b2lvMkNqVUZoNFhPZE1lR214Y0J4eU9BT05abGZLT3F5RUduRmxCaV84NEczZmhSY1RhVkNlMTVMZi10SFNkUTBxQlZ0d0E0SUQ2dlBja2NyT1pJQUJONk4yUlFkdTZBTmRxM3c1MkZ3M0l6VlBCZjdmdzdEaTlMWXBSaFlCaWpzWG9RUVFoVEo1U1VOck1saFF3MkN3aWIyY3ltbTFhVXBSWkZMMmFpYkFGUmZoM1lHSFlscDA5QmxuZF9mS0R6VTI1dzlRbjVrcnBTT1FRU1NSWU1JTkc2eHJGVkkxTFlxV1R1R3dONTJXMmVNQQ?oc=5" target="_blank" rel="noopener noreferrer">Jaxon 发布领域专用 AI 语言</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 02:32</span>
+            <a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN09OOXJNcHk1b2lvMkNqVUZoNFhPZE1lR214Y0J4eU9BT05abGZLT3F5RUduRmxCaV84NEczZmhSY1RhVkNlMTVMZi10SFNkUTBxQlZ0d0E0SUQ2dlBja2NyT1pJQUJONk4yUlFkdTZBTmRxM3c1MkZ3M0l6VlBCZjdmdzdEaTlMWXBSaFlCaWpzWG9RUVFoVEo1U1VOck1saFF3MkN3aWIyY3ltbTFhVXBSWkZMMmFpYkFGUmZoM1lHSFlscDA5QmxuZF9mS0R6VTI1dzlRbjVrcnBTT1FRU1NSWU1JTkc2eHJGVkkxTFlxV1R1R3dONTJXMmVNQQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Jaxon 推出领域专用 AI 语言</li><li data-kind="fact">该产品集成了 IBM watsonx 基础模型</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">推断 Jaxon 的新语言旨在解决 AI 幻觉问题</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">无法确认具体的幻觉攻克技术指标</li><li data-kind="uncertain">无法确认 Jaxon 与 IBM 的具体合作性质</li><li data-kind="uncertain">材料未提供该语言的具体功能细节</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e78f66b7f00f702">
+          <div class="item__head"><span class="item__no">08</span><h3 class="item__title"><a href="https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows" target="_blank" rel="noopener noreferrer">AI 数据公司 Mercor 计划明年在亚洲开设办公室</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 02:00</span>
+            <a href="https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows" target="_blank" rel="noopener noreferrer">theinformation.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">AI 数据初创公司 Mercor 计划明年在亚洲开设办公室。</li><li data-kind="fact">Mercor 总部位于旧金山，为 OpenAI 和 Anthropic 等公司提供 AI 训练数据和服务。</li><li data-kind="fact">Mercor 近期的估值为 200 亿美元。</li><li data-kind="fact">Mercor 此前已与多家中国 AI 公司接触，以评估它们对美国公司的产品和服务的需求。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Mercor 计划扩展其在亚洲的客户群，其中包括中国 AI 模型开发商。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">亚洲办公室的具体选址未明确。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ea49e3cfda2f80f">
+          <div class="item__head"><span class="item__no">09</span><h3 class="item__title"><a href="https://aihot.news/items/nsar31l8pvennhauy9xcfoong" target="_blank" rel="noopener noreferrer">ARK Invest 解释 AI 30 万亿美元 TAM 计算逻辑</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 02:17</span>
+            <a href="https://aihot.news/items/nsar31l8pvennhauy9xcfoong" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">ARK Invest 首席未来学家 Brett Winton 解释了 AI TAM 达 30 万亿美元的计算逻辑。</li><li data-kind="fact">企业历来将软件带来生产力价值的 10% 支付给软件供应商。</li><li data-kind="fact">企业保留剩余 90% 的剩余价值。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该计算逻辑基于企业过去支付软件成本与保留生产力增值之间的比例关系推导 TAM。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未具体说明 30 万亿美元 TAM 是由哪部分基数乘以 10% 得出的。</li><li data-kind="uncertain">材料未提及 AI 替代或增强软件的具体场景对 TAM 计算的影响。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e53ec62e14fc653">
+          <div class="item__head"><span class="item__no">10</span><h3 class="item__title"><a href="https://aihot.news/items/jruk8wajxl6i1tpp7njyt24ah" target="_blank" rel="noopener noreferrer">Air Street Press 发布 State of AI 2026 年 11 月刊</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 03:04</span>
+            <a href="https://aihot.news/items/jruk8wajxl6i1tpp7njyt24ah" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Air Street Press 发布了 State of AI 2026 年 11 月刊。</li><li data-kind="fact">该月刊的内容涉及解读 AI 抛售潮与智能体研究进展。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该月刊旨在分析近期市场情绪与技术研究动向。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未具体说明哪些指标或事件表明悲观情绪被夸大。</li><li data-kind="uncertain">材料中未详细列出该月刊中关于智能体研究的具体进展内容。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6e044975c4a1aa">
+          <div class="item__head"><span class="item__no">11</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5" target="_blank" rel="noopener noreferrer">极视角订立大模型技术服务协议及订单</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 00:43</span>
+            <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbUNyRlk4SE9uZUNGZldBak5ZY2NMd1FEa1Q5UGRxMlpzekZUMmR6QTlIT3JvcGJQWlFiYktKX3VSdHlVaUR4RmdYYTlHc2pLdEQ3Q2NUeEU4T3ZnMG9oUHNkY0o?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">极视角订立了大模型技术服务协议</li><li data-kind="fact">极视角订立了相关订单</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">极视角与大模型技术供应商或客户建立了业务合作关系</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明具体的协议金额</li><li data-kind="uncertain">材料未说明订单的具体内容或交付时间</li><li data-kind="uncertain">材料未说明合作方具体名称</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee3512a1a5ea405">
+          <div class="item__head"><span class="item__no">12</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5" target="_blank" rel="noopener noreferrer">IBM 探讨 AI TCO 与数据中心经济性的关联</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 02:32</span>
+            <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djZxRWRTT3N2NFBzbEZwc0pBdHRWMkYtdlBEcklwZGlCY0Fudm00blNBV0RYaWlTTEdsc3Z0TkV0bzdyamNjUVFmbjJ1UTJNSUdUNnEtVmdIWWNMMXM0djd3?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">IBM 发布了关于 AI 真实成本的内容</li><li data-kind="fact">该内容涉及打通 AI TCO 与数据中心经济性</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">IBM 认为计算 AI 总拥有成本（TCO）需要结合数据中心的经济性考量</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供具体的 TCO 计算模型或数据</li><li data-kind="uncertain">材料未说明该观点是针对特定硬件还是通用架构</li><li data-kind="uncertain">缺乏具体的时间背景说明（仅知发布时间为 2026-11-30）</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e29333a5df46bfd">
+          <div class="item__head"><span class="item__no">13</span><h3 class="item__title"><a href="https://www.engadget.com/2326588/mac-mini-good-for-local-ai/" target="_blank" rel="noopener noreferrer">Engadget 评价 Mac mini 在本地 AI 领域的性价比</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e29333a5df46bfd-m001-85c31776.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-11-30/e29333a5df46bfd-m001-85c31776.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 03:45</span>
+            <a href="https://www.engadget.com/2326588/mac-mini-good-for-local-ai/" target="_blank" rel="noopener noreferrer">engadget.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Engadget 认为 Mac mini 并非市面上性能最好的选择</li><li data-kind="fact">Engadget 认为 Mac mini 具有相当扎实的性价比（bang for the buck）</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该设备可能适合预算有限且对极致性能要求不高的本地 AI 用户</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未明确 Mac mini 具体指代哪一代型号或配置</li><li data-kind="uncertain">材料未提供具体的性能基准测试数据或对比对象</li><li data-kind="uncertain">材料未明确定义『性价比』在本地 AI 场景下的具体衡量标准</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e2b4ae049eb7c60">
+          <div class="item__head"><span class="item__no">14</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5" target="_blank" rel="noopener noreferrer">滴普科技赵杰辉称打造负责任的产业AI助手</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 01:46</span>
+            <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE91X1VNVk9PLW50ZWhVSkt4T2MtWldaczhpd2toNUtGR0Y5Rl9hempPXzMwYzBXRUhVc0EyR0Ryck5HVl9paGxwdUtCeS1FNVhmbDkxSHp0dnpKMURHQUpjbFRfbw?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">滴普科技创始人、董事长兼CEO赵杰辉提出打造负责任的产业AI助手。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该观点可能表明滴普科技将企业社会责任纳入其产业AI产品的研发方向。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未包含关于该言论的具体背景、详细时间或引用来源，无法确认具体语境。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e2fd5314b6564c0">
+          <div class="item__head"><span class="item__no">15</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEV3MlpMRnpQd2VQUXMwWUh2azI3WlBXelhfTmtmeGotQ3pVVm0xenV5b1ZPY3AtRnozZ1I2cmp4ZHAxZ1VBV1BQaG1ZV3JIOGxmVklWVDRtR1Jwa3kzXzhPdklxYUpUbTFvdU44RzRUVksydjZWUVhUaDZhYzREakZRUXN4UGRDaWZYdA?oc=5" target="_blank" rel="noopener noreferrer">中国科学院院士鄂维南、王建宇谈AI时代科研人才</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 00:21</span>
+            <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEV3MlpMRnpQd2VQUXMwWUh2azI3WlBXelhfTmtmeGotQ3pVVm0xenV5b1ZPY3AtRnozZ1I2cmp4ZHAxZ1VBV1BQaG1ZV3JIOGxmVklWVDRtR1Jwa3kzXzhPdklxYUpUbTFvdU44RzRUVksydjZWUVhUaDZhYzREakZRUXN4UGRDaWZYdA?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">中国科学院院士鄂维南、王建宇发表了关于AI时代科研人才需求的言论</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">两位院士在文章中或演讲中探讨了人工智能对科研人才培养的影响</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料仅包含标题，缺乏具体内容，无法确认院士们具体提出的观点或建议</li><li data-kind="uncertain">无法确认该言论发表的具体形式（如文章、演讲或访谈）</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e62837be0400d41">
+          <div class="item__head"><span class="item__no">16</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTJZdHFiVlVZUzA5NzJvbk5CcTVsZmRoZWE2dXcxdE5DV0RybWc2ZVJJVzBXTmNHMkVEWnVSYjZkT3VMemVSV253cGM5NDN3RERhRzJ6OWtvTHowd0F0VnZxd2ZmcF8wSmgwcG11dXl1YUxNY3gyTUpYRW9zeFJXanM3WUo0aHZXSlg5UHhqVnFCcmxtTWNncXE1YmNaVEtpVmE3QVd2OA?oc=5" target="_blank" rel="noopener noreferrer">戴尔承认早期 AI PC 销售策略过早</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 00:44</span>
+            <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTJZdHFiVlVZUzA5NzJvbk5CcTVsZmRoZWE2dXcxdE5DV0RybWc2ZVJJVzBXTmNHMkVEWnVSYjZkT3VMemVSV253cGM5NDN3RERhRzJ6OWtvTHowd0F0VnZxd2ZmcF8wSmgwcG11dXl1YUxNY3gyTUpYRW9zeFJXanM3WUo0aHZXSlg5UHhqVnFCcmxtTWNncXE1YmNaVEtpVmE3QVd2OA?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">戴尔承认当初确实卖得太早了</li><li data-kind="fact">AI PC 概念已被宣传两年</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">戴尔对 AI PC 市场的实际接受度或技术成熟度产生了与初期预期不同的看法</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提及具体的承认内容、发布时间或市场数据支撑</li><li data-kind="uncertain">无法确认“卖得太早”具体指代哪一批产品或时间点的销售策略</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6bdb87255622cb">
+          <div class="item__head"><span class="item__no">17</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5" target="_blank" rel="noopener noreferrer">吴恩达称不再手写代码且不怀念</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>11-30 00:23</span>
+            <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOWVczRm4yOE11OGVLVXRnUURLVTIwU3hnTnZPR3A2U1owVllCZzVvYWc0eElPb0lKQjMyUzVWU2swY3RfcmxxRDU0NjVjZDhvSHkwY2NzTWNFVGozMHJpVkZqaklVeUtBaWlWaXBIQ181NjMyTnAtbDU0U0hQTVg3eHNuTzRyemh5em1mQQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">吴恩达表示不再手写代码</li><li data-kind="fact">吴恩达表示不怀念手写代码</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">吴恩达认为 AI 辅助编程已取代手写代码</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">吴恩达使用何种 AI 工具进行编程未说明</li><li data-kind="uncertain">该观点是否代表其团队或公司政策未说明</li><li data-kind="uncertain">“不再手写代码”的具体频率或场景未说明</li></ul></div></div>
+          
+        </li>
+        </ol>
+      </section>
+
+    
+
+    
+
+    <nav class="pager"><a href="2026-11-29.html"><span>上一期</span>2026-11-29</a><span></span></nav>
+
+    <footer class="foot">
+      <p>本期从 193 个已注册信息源采集，
+      13 个源提供了窗口内的内容，
+      0 个失败，0 个跳过。
+      共 86 条条目进入分析，
+      12 条被判定为重复。</p>
+      <p>大模型：81 次调用 / 74,327 token。
+      摘要由 AI 从原始来源整理，事实、推断与不确定项已分列；
+      <strong>每个条目的链接都来自采集记录，未经模型生成</strong>。请以原始来源为准。</p>
+<p>生成于 2026-11-30 04:12 北京时间</p>
+    </footer>
+  </main>
+
+      <nav class="toc" aria-label="目录">
+        <button class="toc__grip" type="button" data-resize="toc"
+                aria-label="拖动调整目录宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <p class="toc__title">今日目录</p>
+        <div class="toc__nav">
+          <a href="#overview" class="toc__overview">概览</a>
+          <a href="#e-e800ba8f14aabc8"><span class="toc__no">01</span>xAI 员工 Matt Palmer 用智能体循环构建生产软件</a>
+          <a href="#e-e9cf71b086802b1"><span class="toc__no">02</span>MIT 论文 SwaT 提出跨 LLM 家族 KV-cache 传递</a>
+          <a href="#e-efd8122a6a2c053"><span class="toc__no">03</span>腾讯HY-World全景模型上线OpenRouter</a>
+          <a href="#e-ea23ecdb38a4fd9"><span class="toc__no">04</span>哈佛研究显示 AI 论文评审指标优于人类专家</a>
+          <a href="#e-e568b8b6a9fd791"><span class="toc__no">05</span>密码学专家组准备声明以应对 AI 实验室的理论突破</a>
+          <a href="#e-e5778af074aa661"><span class="toc__no">06</span>用户分享基于速度而非 Token 计费的 LLM 推理服务</a>
+          <a href="#e-efbdda2072325e8"><span class="toc__no">07</span>Jaxon 发布领域专用 AI 语言</a>
+          <a href="#e-e78f66b7f00f702"><span class="toc__no">08</span>AI 数据公司 Mercor 计划明年在亚洲开设办公室</a>
+          <a href="#e-ea49e3cfda2f80f"><span class="toc__no">09</span>ARK Invest 解释 AI 30 万亿美元 TAM 计算逻辑</a>
+          <a href="#e-e53ec62e14fc653"><span class="toc__no">10</span>Air Street Press 发布 State of AI 2026 年 1…</a>
+          <a href="#e-e6e044975c4a1aa"><span class="toc__no">11</span>极视角订立大模型技术服务协议及订单</a>
+          <a href="#e-ee3512a1a5ea405"><span class="toc__no">12</span>IBM 探讨 AI TCO 与数据中心经济性的关联</a>
+          <a href="#e-e29333a5df46bfd"><span class="toc__no">13</span>Engadget 评价 Mac mini 在本地 AI 领域的性价比</a>
+          <a href="#e-e2b4ae049eb7c60"><span class="toc__no">14</span>滴普科技赵杰辉称打造负责任的产业AI助手</a>
+          <a href="#e-e2fd5314b6564c0"><span class="toc__no">15</span>中国科学院院士鄂维南、王建宇谈AI时代科研人才</a>
+          <a href="#e-e62837be0400d41"><span class="toc__no">16</span>戴尔承认早期 AI PC 销售策略过早</a>
+          <a href="#e-e6bdb87255622cb"><span class="toc__no">17</span>吴恩达称不再手写代码且不怀念</a>
+        </div>
+      </nav>
+</div>
+
+<dialog class="search" id="search-dialog" aria-label="搜索往期内容">
+  <div class="search__form">
+    <input type="search" placeholder="搜索往期内容…" aria-label="搜索关键词" autocomplete="off">
+    <kbd>Esc</kbd>
+  </div>
+  <ul class="search__results"></ul>
+</dialog>
+
+<script type="application/json" id="calendar-data">{"dates": ["2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24", "2026-10-23", "2026-10-22", "2026-10-21", "2026-10-20", "2026-10-19", "2026-10-18", "2026-10-17", "2026-10-16", "2026-10-15", "2026-10-14"], "current": "2026-11-30", "today": "2026-11-30"}</script>
+<script type="application/json" id="search-index">[{"date": "2026-11-30", "items": [{"t": "xAI 员工用智能体循环开发软件的实践观察", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "MIT 论文 SwaT 提出跨模型家族 KV-cache 传递，平均准确率提升 40%", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "腾讯HY-World全景模型上线OpenRouter", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "哈佛论文发现 AI 撰写的论文评审全面优于顶尖人类同行评审", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier", "s": "rss:aihot-demo-the-decoder"}, {"t": "Show HN: Flat fee inference limited by speed, not tokens", "s": "rss:hnrss-org-frontpage"}, {"t": "Jaxon 推出领域专用 AI 语言，集成 IBM watsonx 基础模型，攻克 AI 幻觉问题 - IBM", "s": "api:news-google-com-search"}, {"t": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows", "s": "rss:the-information"}, {"t": "ARK Invest 解释 AI 的 30 万亿美元市场空间", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Air Street Press 发布 State of AI 2026 年 11 月刊，解读 AI 抛售潮与智能体研究进展", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "极视角：订立大模型技术服务协议及订单 - 东方财富", "s": "api:news-google-com-search"}, {"t": "AI 的真实成本：打通 AI TCO 与数据中心经济性 - IBM", "s": "api:news-google-com-search"}, {"t": "Is the Mac mini a good pick for local AI?", "s": "rss:engadget"}, {"t": "滴普科技创始人、董事长兼CEO赵杰辉：打造负责任的产业AI助手 - 东方财富", "s": "api:news-google-com-search"}, {"t": "中国科学院院士鄂维南、王建宇：AI时代我们需要什么样的科研人才 - Sohu", "s": "api:news-google-com-search"}, {"t": "AI PC吹了两年！戴尔终于承认：当初确实卖得太早了 - 新浪财经", "s": "api:news-google-com-search"}, {"t": "AI大牛吴恩达：我已经不再手写代码，也不怀念 - Sohu", "s": "api:news-google-com-search"}]}]</script>
+<script src="assets/motion.js" defer></script>
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" class="lightbox__close" aria-label="关闭">×</button>
+  <img class="lightbox__img" alt="">
+</div>
+<script>
+// Click a picture and it opens in place. No new tab, no scroll jump, no history entry.
+// Escape, the close button, or a click on the backdrop dismisses it.
+(function () {
+  var box = document.getElementById("lightbox");
+  if (!box) return;
+  var img = box.querySelector(".lightbox__img");
+  function open(src) {
+    img.src = src;
+    box.hidden = false;
+    document.body.classList.add("is-lightbox");
+  }
+  function close() {
+    box.hidden = true;
+    img.removeAttribute("src");
+    document.body.classList.remove("is-lightbox");
+  }
+  document.addEventListener("click", function (e) {
+    var thumb = e.target.closest(".item__thumb");
+    if (thumb) { e.preventDefault(); open(thumb.dataset.full); return; }
+    if (e.target === box || e.target.closest(".lightbox__close")) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !box.hidden) close();
+  });
+})();
+</script>
+</body>
+</html>
