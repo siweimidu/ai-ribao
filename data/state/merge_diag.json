@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-11-29T20:27:17.783697+00:00",
+  "generated_at": "2026-11-30T01:44:59.538433+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 64,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
+  "input_events": 165,
+  "batches": 5,
+  "calls": 5,
+  "merged_groups": 1,
+  "merged_events": 1,
+  "rejected_groups": 4,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "贝莱德CEO：若加强AI监管，美国经济或陷衰退 - 日经中文网",
+      "merged": [
+        "华盛顿对AI行业的宽松时代本周或宣告落幕 - 华尔街日报中文网"
+      ],
+      "why": "都是讨论AI监管加强可能对经济产生的负面影响"
+    }
+  ]
 }
