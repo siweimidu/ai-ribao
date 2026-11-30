@@ -1,50 +1,28 @@
 {
-  "generated_at": "2026-11-30T04:33:07.285997+00:00",
+  "generated_at": "2026-11-30T12:13:14.001100+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 232,
+  "input_events": 212,
   "batches": 7,
   "calls": 7,
-  "merged_groups": 5,
-  "merged_events": 6,
-  "rejected_groups": 3,
+  "merged_groups": 2,
+  "merged_events": 2,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "亚马逊拟对外销售自研AI芯片 向英伟达发起挑战 - 新浪财经_金融信息服务商",
+      "kept": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
       "merged": [
-        "亚马逊拟2027年底对外销售Trainium自研AI芯片，挑战英伟达 - 电子工程专辑EE Times China"
+        "教育部印发中小学生人工智能素养框架，将学生 AI 素养纳入教育质量评估体系"
       ],
-      "why": "都是报道亚马逊计划销售自研Trainium芯片挑战英伟达"
+      "why": "均为教育部发布中小学生AI素养框架"
     },
     {
-      "kept": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
+      "kept": "阿里云虚拟数字人今起停止新购，2027 年 11 月 30 日全面停服",
       "merged": [
-        "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI"
+        "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线"
       ],
-      "why": "都是报道Claude拒绝协助GTA6移植开发者转用本地AI"
-    },
-    {
-      "kept": "力挺AI交易！白宫经济顾问：与互联网泡沫不同，AI企业“真在印钞票”_滚动新闻 - 证券之星",
-      "merged": [
-        "白宫高官再为AI行情“撑腰”：与互联网泡沫不同，“印钞能力”是关键！ - 财联社"
-      ],
-      "why": "都是报道白宫高官类比互联网泡沫力挺AI行情"
-    },
-    {
-      "kept": "“AI股神”看空英伟达(NVDA.US)：零部件成本挤压毛利率，“现有形态撑不了几年”_全球市场 - 证券之星",
-      "merged": [
-        "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏 - 智源社区"
-      ],
-      "why": "都是报道25岁AI股神看空英伟达并讨论Anthropic盈利"
-    },
-    {
-      "kept": "AI Daily 2026-11-30: MiniMax says its internal model can 'clone' closed-source…",
-      "merged": [
-        "AI 日报 2026-11-30：MiniMax 测出自家内部模型能“克隆”闭源软件：调度 2000 个…",
-        "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%"
-      ],
-      "why": "报道 MiniMax 披露内部模型能克隆闭源软件"
+      "why": "均为阿里云虚拟数字人停止新购及下线"
     }
   ]
 }
