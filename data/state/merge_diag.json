@@ -1,28 +1,49 @@
 {
-  "generated_at": "2026-11-30T12:13:14.001100+00:00",
+  "generated_at": "2026-11-30T23:31:15.711113+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 212,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 2,
-  "merged_events": 2,
-  "rejected_groups": 2,
+  "input_events": 193,
+  "batches": 6,
+  "calls": 6,
+  "merged_groups": 9,
+  "merged_events": 10,
+  "rejected_groups": 4,
   "failed": false,
   "examples": [
     {
-      "kept": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+      "kept": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片 - 凤凰网科技",
       "merged": [
-        "教育部印发中小学生人工智能素养框架，将学生 AI 素养纳入教育质量评估体系"
+        "英伟达(NVDA.US)深化以色列AI算力布局拟2030年前部署超20万颗GPU_全球市场_财经 - 证券之星"
       ],
-      "why": "均为教育部发布中小学生AI素养框架"
+      "why": "均为英伟达以色列2030年部署20万芯片新闻"
     },
     {
-      "kept": "阿里云虚拟数字人今起停止新购，2027 年 11 月 30 日全面停服",
+      "kept": "Chatterfly上线，腾讯想跳出输入法|AI语音助手|腾讯AI|AI助手|Windows|macOS_手机新浪网 - 新浪财经",
       "merged": [
-        "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线"
+        "AI日报：ChatGPT 上线四周年；腾讯发布AI原生语音助手 Chatterfly；千问发布Qwen-Audio-3."
       ],
-      "why": "均为阿里云虚拟数字人停止新购及下线"
+      "why": "均为腾讯发布 AI 语音助手 Chatterfly"
+    },
+    {
+      "kept": "苹果iOS 27.3开发者预览版Beta 3发布：Siri AI解锁视频新能力 - Sohu",
+      "merged": [
+        "苹果宣布与多家新闻机构合作 在Siri AI回答中拓展新闻内容调取能力 - 新浪财经"
+      ],
+      "why": "均为苹果 iOS 27 开发者预览版发布及 Siri AI 能力更新"
+    },
+    {
+      "kept": "Anthropic主动放慢AI新模型研发 延长六周强化安全评估 - RFI",
+      "merged": [
+        "Anthropic delays AI model training to address safety, \"self "
+      ],
+      "why": "均为 Anthropic 推迟 AI 模型训练以强化安全评估"
+    },
+    {
+      "kept": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 bi",
+      "merged": [
+        "Cursor 更名为 Grok Build，智能体窗口响应速度提升 3 倍"
+      ],
+      "why": "均报道 Cursor 更名为 Grok Build"
     }
   ]
 }
