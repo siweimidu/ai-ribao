@@ -1,49 +1,35 @@
 {
-  "generated_at": "2026-11-30T23:31:15.711113+00:00",
+  "generated_at": "2026-12-01T01:50:23.605081+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 193,
-  "batches": 6,
-  "calls": 6,
-  "merged_groups": 9,
-  "merged_events": 10,
-  "rejected_groups": 4,
+  "input_events": 237,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 3,
+  "merged_events": 6,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
     {
+      "kept": "中国牵头的AI标准，海外用起来了吗？ --经济·科技 - 人民网财经",
+      "merged": [
+        "中国牵头的AI标准，海外用起来了吗？ - Sohu"
+      ],
+      "why": "都是关于中国牵头的AI标准海外应用情况的报道"
+    },
+    {
       "kept": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片 - 凤凰网科技",
       "merged": [
-        "英伟达(NVDA.US)深化以色列AI算力布局拟2030年前部署超20万颗GPU_全球市场_财经 - 证券之星"
+        "英伟达(NVDA.US)深化以色列AI算力布局拟2030年前部署超20万颗GPU_全球市场 - 证券之星"
       ],
-      "why": "均为英伟达以色列2030年部署20万芯片新闻"
+      "why": "都是英伟达在以色列部署芯片及AI基础设施"
     },
     {
-      "kept": "Chatterfly上线，腾讯想跳出输入法|AI语音助手|腾讯AI|AI助手|Windows|macOS_手机新浪网 - 新浪财经",
+      "kept": "AWS introduces AI-native office suite and Kiro integration for Quick",
       "merged": [
-        "AI日报：ChatGPT 上线四周年；腾讯发布AI原生语音助手 Chatterfly；千问发布Qwen-Audio-3."
+        "迪士尼新款AI机器人亮相AWS年度大会：无需人工操控，可实时与游客互动 - 新浪财经_金融信息服务商"
       ],
-      "why": "均为腾讯发布 AI 语音助手 Chatterfly"
-    },
-    {
-      "kept": "苹果iOS 27.3开发者预览版Beta 3发布：Siri AI解锁视频新能力 - Sohu",
-      "merged": [
-        "苹果宣布与多家新闻机构合作 在Siri AI回答中拓展新闻内容调取能力 - 新浪财经"
-      ],
-      "why": "均为苹果 iOS 27 开发者预览版发布及 Siri AI 能力更新"
-    },
-    {
-      "kept": "Anthropic主动放慢AI新模型研发 延长六周强化安全评估 - RFI",
-      "merged": [
-        "Anthropic delays AI model training to address safety, \"self "
-      ],
-      "why": "均为 Anthropic 推迟 AI 模型训练以强化安全评估"
-    },
-    {
-      "kept": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 bi",
-      "merged": [
-        "Cursor 更名为 Grok Build，智能体窗口响应速度提升 3 倍"
-      ],
-      "why": "均报道 Cursor 更名为 Grok Build"
+      "why": "均为AWS re:Invent大会关于AI办公/Agent相关发布报道"
     }
   ]
 }
