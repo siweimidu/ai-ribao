@@ -1,35 +1,55 @@
 {
-  "generated_at": "2026-12-01T01:50:23.605081+00:00",
+  "generated_at": "2026-12-01T04:01:20.168483+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 237,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 3,
-  "merged_events": 6,
-  "rejected_groups": 3,
+  "input_events": 283,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 10,
+  "merged_events": 26,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "中国牵头的AI标准，海外用起来了吗？ --经济·科技 - 人民网财经",
+      "kept": "Nvidia tightens chip controls with new hires and tracking requirements",
       "merged": [
-        "中国牵头的AI标准，海外用起来了吗？ - Sohu"
+        "Nvidia Adds Three Compliance and Security Roles That Report "
       ],
-      "why": "都是关于中国牵头的AI标准海外应用情况的报道"
+      "why": "均报道英伟达加强芯片合规与安全管控"
     },
     {
-      "kept": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片 - 凤凰网科技",
+      "kept": "OpenAI呼应Anthropic呼吁控制AI发展节奏，提出基于“困惑度”的动态安全阈值",
       "merged": [
-        "英伟达(NVDA.US)深化以色列AI算力布局拟2030年前部署超20万颗GPU_全球市场 - 证券之星"
+        "NEW: OpenAI would \"rather never build superintelligence\" tha",
+        "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "OpenAI would rather have no superintelligence than one that ",
+        "OpenAI警示、谷歌确认、英伟达表态：“AI造AI”这次是真的 - 21财经"
       ],
-      "why": "都是英伟达在以色列部署芯片及AI基础设施"
+      "why": "均报道OpenAI呼应Anthropic呼吁控制AI发展节奏"
     },
     {
-      "kept": "AWS introduces AI-native office suite and Kiro integration for Quick",
+      "kept": "WorkBuddy 国际版限免提供 DeepSeek V4.1 Flash",
       "merged": [
-        "迪士尼新款AI机器人亮相AWS年度大会：无需人工操控，可实时与游客互动 - 新浪财经_金融信息服务商"
+        "WorkBuddy 宣布 Hy4 flash 限免延期至 12 月 31 日"
       ],
-      "why": "均为AWS re:Invent大会关于AI办公/Agent相关发布报道"
+      "why": "均为WorkBuddy免费额度相关公告"
+    },
+    {
+      "kept": "两大巨头同日谈“AI限速”，Anthropic宣布下一代模型预训练至少推迟六周 - ThePaper.cn",
+      "merged": [
+        "Anthropic delays AI model training to address safety, \"self ",
+        "Dario Amodei 发文提出 AI 立法五原则，Anthropic 将下一代模型预训练推迟至少六周",
+        "Anthropic 推迟下一代模型预训练并推进安全举措，Amodei 提议以立法约束前沿模型迭代"
+      ],
+      "why": "均报道Anthropic推迟下一代模型预训练及相关安全举措"
+    },
+    {
+      "kept": "OpenAI Walls Off Cryptography Research as Breakthroughs Near",
+      "merged": [
+        "Initial Assessment of Anthropic's Findings on Lattice Crypto",
+        "OpenAI 首席研究官划红线：禁止用自家 AI 攻克可能破解密码系统的数学难题"
+      ],
+      "why": "均围绕AI实验室加密算法研究漏洞及限制措施"
     }
   ]
 }
