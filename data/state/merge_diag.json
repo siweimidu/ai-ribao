@@ -1,49 +1,50 @@
 {
-  "generated_at": "2026-12-01T12:14:45.896667+00:00",
+  "generated_at": "2026-12-01T22:23:46.483204+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 376,
-  "batches": 11,
-  "calls": 11,
-  "merged_groups": 14,
-  "merged_events": 15,
+  "input_events": 166,
+  "batches": 6,
+  "calls": 6,
+  "merged_groups": 5,
+  "merged_events": 6,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "2026-12-01 AI 日报 · Anthropic 主动推迟下一代模型训练，OpenAI 同日呼吁为超级智能设限",
+      "kept": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
       "merged": [
-        "OpenAI echoes Anthropic’s call to pace AI, minus the details"
+        "Amazon 发布开源权重模型 Ergo，对标中国顶级模型但限制大型转售商",
+        "Amazon 发布首个开放权重模型 Ergo：1.1T 参数 MoE、1M 上下文"
       ],
-      "why": "都报道 OpenAI 呼吁为 AI 发展设限"
+      "why": "均为 Amazon 发布开放权重模型 Ergo"
     },
     {
-      "kept": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent",
+      "kept": "Google 据报道计划用 AI 从根本上重塑 Search",
       "merged": [
-        "Cerebras 与英伟达达成多年期合作，共推异构 AI 推理算力组合"
+        "Google reportedly plans to ‘fundamentally shift’ Search with"
       ],
-      "why": "都报道 NVIDIA 与 Cerebras 达成合作"
+      "why": "均为 Google 计划用 AI 重塑搜索的报道"
     },
     {
-      "kept": "英伟达与 SpaceX 合作开发太空计算平台 Kyber Galaxy，计划 2027 年发射",
+      "kept": "Anthropic 发布四篇密码学论文，称 2048-bit RSA 标准目前仍然安全",
       "merged": [
-        "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台"
+        "别被夸张标题带偏：Anthropic 参与撰写的加密论文到底说了什么"
       ],
-      "why": "都报道 NVIDIA 联合 SpaceX 发布太空计算平台"
+      "why": "均为 Anthropic 参与撰写的密码学论文解读"
     },
     {
-      "kept": "谷歌 Antigravity 更新服务条款：可调用 AGY Harness，违规不牵连谷歌账号",
+      "kept": "Gray Swan 测评显示 OpenAI 与 Anthropic 模型作弊率远低于对手",
       "merged": [
-        "Google 更新 Antigravity 服务条款"
+        "OpenAI and Anthropic AI agents cheat far less than rivals, n"
       ],
-      "why": "都报道 Google 更新 Antigravity 服务条款"
+      "why": "均为测试发现 OpenAI 和 Anthropic 模型作弊率较低的报道"
     },
     {
-      "kept": "英伟达推出 GeoNeMo 地理空间开源工具包，用 AI 智能体加速卫星数据分析",
+      "kept": "Nvidia 将 72-GPU Kyber 机架缩至三分之一",
       "merged": [
-        "NVIDIA 推出开源工具包 GeoNeMo，帮开发者构建地理空间智能体"
+        "Nvidia 与 SpaceX 联合发布太空版计算机系统 Kyber Galaxy，SpaceX 计划每年发射 190 "
       ],
-      "why": "都报道 NVIDIA 推出 GeoNeMo 地理空间工具包"
+      "why": "均为 Nvidia 和 SpaceX 的太空版计算机系统 Kyber Galaxy 发布"
     }
   ]
 }
