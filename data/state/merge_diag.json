@@ -1,53 +1,52 @@
 {
-  "generated_at": "2026-12-02T12:30:44.890600+00:00",
+  "generated_at": "2026-12-02T13:11:00.165555+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 404,
+  "input_events": 412,
   "batches": 11,
   "calls": 11,
   "merged_groups": 8,
   "merged_events": 12,
-  "rejected_groups": 7,
+  "rejected_groups": 5,
   "failed": false,
   "examples": [
+    {
+      "kept": "Lawmakers fault Nvidia CEO’s evasions in marathon testimony",
+      "merged": [
+        "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang "
+      ],
+      "why": "均报道众议院听证会上议员指责黄仁勋"
+    },
     {
       "kept": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
       "merged": [
         "Amazon Ergo: A fast, cost-effective open-weights model",
         "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic",
-        "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader.."
+        "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader..",
+        "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%"
       ],
-      "why": "均为 Amazon 发布 1.1T 开放权重模型 Ergo"
+      "why": "都是亚马逊发布开放权重模型 Ergo 的报道"
     },
     {
-      "kept": "Accurate scientific data curation and citation verification with Google Antigrav",
+      "kept": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing",
       "merged": [
-        "谷歌 Antigravity 用 Gemini 4 Neon 纯公式在表格中生成 3D 光影"
+        "Amazon 推出 Trainium3SR，Ergo 模型达 2200 tokens/秒"
       ],
-      "why": "均报道 Google Antigravity 生成 3D 光影"
+      "why": "都是关于 AWS 推出 Trainium3 芯片及搭载 Ergo 模型的报道"
     },
     {
-      "kept": "OpenRouter 介绍 GLM 5.4 新增图像与视频输入能力",
+      "kept": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
       "merged": [
-        "GLM-5.4 发布首日即上线 Mistral Cloud"
+        "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本"
       ],
-      "why": "均为 GLM-5.4 模型新特性发布"
+      "why": "汇总稿与单篇 RAG/CAG 测试无关"
     },
     {
-      "kept": "Lawmakers fault Nvidia CEO’s evasions in marathon testimony",
+      "kept": "谷歌 Antigravity 用 Gemini 4 Neon 纯公式在表格中生成 3D 光影",
       "merged": [
-        "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang ",
-        "US lawmakers criticize Nvidia CEO over 'willful blindness'"
+        "Tripo Studio MCP 新增 Antigravity 与 Gemini CLI 支持"
       ],
-      "why": "均报道众议院听证会批评黄仁勋"
-    },
-    {
-      "kept": "Nvidia chief Jensen Huang denies giving sensitive information to alleged Chinese",
-      "merged": [
-        "Will Congress hunt Jensen Huang for sport?",
-        "Trump administration divided on Nvidia"
-      ],
-      "why": "均涉及英伟达 CEO 黄仁勋及国会相关争议"
+      "why": "都是关于 Antigravity 集成相关功能"
     }
   ]
 }
