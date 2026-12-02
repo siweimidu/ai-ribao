@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T14:19:29.640407+00:00",
+  "generated_at": "2026-12-02T15:58:53.544729+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 423,
-  "batches": 12,
-  "calls": 12,
-  "merged_groups": 5,
-  "merged_events": 9,
-  "rejected_groups": 0,
+  "input_events": 431,
+  "batches": 13,
+  "calls": 13,
+  "merged_groups": 6,
+  "merged_events": 7,
+  "rejected_groups": 5,
   "failed": false,
   "examples": [
     {
@@ -15,36 +15,36 @@
       "merged": [
         "Once worth over $1B, bankrupt Character.AI is poised to sell"
       ],
-      "why": "都是 Character.AI 破产后出售用户数据"
+      "why": "同一事件：Character.AI 破产出售 2100 万用户数据"
+    },
+    {
+      "kept": "埃森哲与印度信实集团 Jio 成立合资企业，各投 2.4 亿美元研发自主智能产品",
+      "merged": [
+        "Ambani’s Jio takes aim at the U.S. enterprise AI market in $"
+      ],
+      "why": "同一事件：埃森哲与 Jio 成立 4.8 亿美元合资企业"
     },
     {
       "kept": "Schumer reelected as Senate Dem leader",
       "merged": [
-        "Why Schumer’s easy victory may not last long",
-        "Schumer's theory of power"
+        "Why Schumer’s easy victory may not last long"
       ],
-      "why": "都是关于 Schumer 连任参议院民主党领袖"
+      "why": "同一事件：Schumer 连任参议院民主党领袖"
     },
     {
-      "kept": "黄仁勋称英伟达 AI 芯片曾被转运至中国",
+      "kept": "Amazon pitches open-weight model Ergo against China's top AI, but restricts rese",
       "merged": [
-        "英伟达GTC发布开放模型与太空计算布局，黄仁勋同期赴国会说明AI竞争与出口管制立场 - 虎嗅网"
+        "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
+        "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic"
       ],
-      "why": "均涉及黄仁勋说明英伟达芯片转运中国及出口管制立场"
+      "why": "均为亚马逊发布开放权重模型 Ergo"
     },
     {
-      "kept": "AI日报：字节CapCut接入美国版ChatGPT;新型木马盯上 AI Skills;阿里 Qoder 发布 QBot",
+      "kept": "Jensen Huang admits NVIDIA AI chips were shipped to China",
       "merged": [
-        "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷"
+        "Nvidia CEO ‘Did Not Recall Basic Facts’ About Alice Huang’s "
       ],
-      "why": "均报道新型木马 TrojanPony 攻击 AI Skills 仓库"
-    },
-    {
-      "kept": "AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0",
-      "merged": [
-        "AI日报：字节CapCut接入美国版ChatGPT;新型木马盯上 AI Skills;阿里 Qoder 发布 QBot"
-      ],
-      "why": "均为 AI 日报汇总，包含阶跃星辰等同一组新闻"
+      "why": "均为黄仁勋就芯片/出口在国会听证受质询"
     }
   ]
 }
