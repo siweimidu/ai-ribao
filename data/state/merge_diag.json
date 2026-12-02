@@ -1,42 +1,55 @@
 {
-  "generated_at": "2026-12-02T03:23:05.650304+00:00",
+  "generated_at": "2026-12-02T04:28:03.589843+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 314,
+  "input_events": 329,
   "batches": 9,
   "calls": 9,
-  "merged_groups": 4,
-  "merged_events": 5,
-  "rejected_groups": 4,
+  "merged_groups": 8,
+  "merged_events": 15,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "Antigravity 更新条款，划清第三方调用边界",
+      "kept": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
       "merged": [
-        "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等"
+        "Amazon Ergo: A fast, cost-effective open-weights model",
+        "亚马逊发布开放权重 AI 模型 Ergo，比 Kimi K3.1 Pro 更快更便宜 - DoNews",
+        "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader..",
+        "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+        "Andrew Ng 转发：Amazon 发布开源权重模型 Ergo"
       ],
-      "why": "均涉及谷歌调整Antigravity用户条款"
+      "why": "均为亚马逊发布开放权重模型 Amazon Ergo 及评测"
     },
     {
-      "kept": "Anthropic推出Apple Watch版Claude应用，向全量用户开放语音交互",
+      "kept": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型，Token 使用效率更高",
       "merged": [
-        "You can now use Claude by talking to your Apple Watch"
+        "OpenAI 发布 GPT-6.2 Cyber 并联合 AWS 投 2500 万美元额度",
+        "OpenAI 发布 GPT-6.2 Cyber 并扩大与 AWS 合作，提供 2500 万美元 AWS credits",
+        "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大与 AWS 合作"
       ],
-      "why": "均报道 Anthropic Claude 上线 Apple Watch 版"
+      "why": "均为 OpenAI 发布 GPT-6.2 Cyber 并扩大 AWS 合作"
     },
     {
-      "kept": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "kept": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "merged": [
-        "Family Link is the latest app Google has bolted a chatbot to"
+        "Gray Swan 评测显示 OpenAI 与 Anthropic 模型奖励劫持率最低"
       ],
-      "why": "均报道谷歌在应用或搜索中集成 AI 聊天机器人"
+      "why": "均为 OpenAI/Anthropic 模型奖励劫持率低的评测报道"
     },
     {
-      "kept": "The unfolding Jensen Huang scandal: a timeline",
+      "kept": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
       "merged": [
-        "Nvidia's Huang to defend China chip sales amid scandal"
+        "Antigravity 更新条款，划清第三方调用边界"
       ],
-      "why": "均为英伟达CEO黄仁宗涉性丑闻及应对报道"
+      "why": "均报道Antigravity更新用户条款事件"
+    },
+    {
+      "kept": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+      "merged": [
+        "Antigravity 重置 Gemini 配额，部分模型将退出"
+      ],
+      "why": "均报道Antigravity相关模型配额调整"
     }
   ]
 }
