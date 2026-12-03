@@ -1,51 +1,42 @@
 {
-  "generated_at": "2026-12-03T03:35:17.838110+00:00",
+  "generated_at": "2026-12-03T04:33:23.716484+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 274,
+  "input_events": 277,
   "batches": 8,
   "calls": 8,
-  "merged_groups": 5,
-  "merged_events": 8,
-  "rejected_groups": 4,
+  "merged_groups": 4,
+  "merged_events": 4,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+      "kept": "韩国 AI for Everyone 自研模型实测与海外前沿模型最高差 58 分",
       "merged": [
-        "Salesforce Projects Slowing Revenue Growth, Sinking Its Shar",
-        "Salesforce: 刚踩油门又“熄火”，CRM龙头真会被AI干掉？ - 36氪"
+        "韩国政府宣称自研AI达海外付费服务九成性能，实测却与前言模型最高差58分 - 凤凰网科技"
       ],
-      "why": "均为 Salesforce 股价因指引疲软下跌的报道"
+      "why": "都是关于韩国自研AI模型实测与海外模型差距的报道"
     },
     {
-      "kept": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "kept": "潘功胜：全球AI产业链高度关联 金融风险跨境传染需警惕 - 财新",
       "merged": [
-        "Lawmakers describe 'willful blindness' by Nvidia's Huang abo",
-        "How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimon"
+        "潘功胜：稳妥推进人工智能在金融领域应用完善AI企业融资支持体系_公司新闻_财经 - 证券之星"
       ],
-      "why": "均为黄仁勋在众议院听证会及后续反应"
+      "why": "都是潘功胜关于AI与金融风险的言论"
     },
     {
-      "kept": "闹掰四个月后握手言和：OpenAI 与 SpaceX 达成协议，含 Astra 在内的模型接入 Grok Build",
+      "kept": "Dell builds a context fabric for AI agents across business silos",
       "merged": [
-        "OpenAI与SpaceX达成协议，前者AI模型将接入Grok Build - 凤凰网科技"
+        "AI agents are rewriting the rules of enterprise data, and De"
       ],
-      "why": "均为OpenAI与SpaceX达成模型接入协议"
+      "why": "均报道Dell为AI智能体构建上下文基础设施"
     },
     {
-      "kept": "AWS builds out AI strategy with data management, context and on-prem Anthropic",
+      "kept": "腾讯混元单日调用达 100 万亿 token，Hy4 flash 限免一个月",
       "merged": [
-        "Anthropic 推出 via AWS AI Factories 在本地数据中心运行 Claude"
+        "腾讯混元Hy4系列单日Tokens调用量突破100万亿:Hy4flash每百万Tokens输入0.5元，两款模型均已开源"
       ],
-      "why": "Anthropic 在 AWS 本地数据中心运行 Claude"
-    },
-    {
-      "kept": "AlphaGenome 2 突破细胞类型特异性",
-      "merged": [
-        "Google DeepMind 推出 AlphaGenome 帮助定位罕见病致病突变"
-      ],
-      "why": "AlphaGenome 2 帮助定位罕见病"
+      "why": "均报道腾讯混元Hy4系列单日调用破100万亿"
     }
   ]
 }
