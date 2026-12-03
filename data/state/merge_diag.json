@@ -1,50 +1,51 @@
 {
-  "generated_at": "2026-12-02T15:58:53.544729+00:00",
+  "generated_at": "2026-12-03T03:35:17.838110+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 431,
-  "batches": 13,
-  "calls": 13,
-  "merged_groups": 6,
-  "merged_events": 7,
-  "rejected_groups": 5,
+  "input_events": 274,
+  "batches": 8,
+  "calls": 8,
+  "merged_groups": 5,
+  "merged_events": 8,
+  "rejected_groups": 4,
   "failed": false,
   "examples": [
     {
-      "kept": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+      "kept": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
       "merged": [
-        "Once worth over $1B, bankrupt Character.AI is poised to sell"
+        "Salesforce Projects Slowing Revenue Growth, Sinking Its Shar",
+        "Salesforce: 刚踩油门又“熄火”，CRM龙头真会被AI干掉？ - 36氪"
       ],
-      "why": "同一事件：Character.AI 破产出售 2100 万用户数据"
+      "why": "均为 Salesforce 股价因指引疲软下跌的报道"
     },
     {
-      "kept": "埃森哲与印度信实集团 Jio 成立合资企业，各投 2.4 亿美元研发自主智能产品",
+      "kept": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
       "merged": [
-        "Ambani’s Jio takes aim at the U.S. enterprise AI market in $"
+        "Lawmakers describe 'willful blindness' by Nvidia's Huang abo",
+        "How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimon"
       ],
-      "why": "同一事件：埃森哲与 Jio 成立 4.8 亿美元合资企业"
+      "why": "均为黄仁勋在众议院听证会及后续反应"
     },
     {
-      "kept": "Schumer reelected as Senate Dem leader",
+      "kept": "闹掰四个月后握手言和：OpenAI 与 SpaceX 达成协议，含 Astra 在内的模型接入 Grok Build",
       "merged": [
-        "Why Schumer’s easy victory may not last long"
+        "OpenAI与SpaceX达成协议，前者AI模型将接入Grok Build - 凤凰网科技"
       ],
-      "why": "同一事件：Schumer 连任参议院民主党领袖"
+      "why": "均为OpenAI与SpaceX达成模型接入协议"
     },
     {
-      "kept": "Amazon pitches open-weight model Ergo against China's top AI, but restricts rese",
+      "kept": "AWS builds out AI strategy with data management, context and on-prem Anthropic",
       "merged": [
-        "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
-        "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic"
+        "Anthropic 推出 via AWS AI Factories 在本地数据中心运行 Claude"
       ],
-      "why": "均为亚马逊发布开放权重模型 Ergo"
+      "why": "Anthropic 在 AWS 本地数据中心运行 Claude"
     },
     {
-      "kept": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+      "kept": "AlphaGenome 2 突破细胞类型特异性",
       "merged": [
-        "Nvidia CEO ‘Did Not Recall Basic Facts’ About Alice Huang’s "
+        "Google DeepMind 推出 AlphaGenome 帮助定位罕见病致病突变"
       ],
-      "why": "均为黄仁勋就芯片/出口在国会听证受质询"
+      "why": "AlphaGenome 2 帮助定位罕见病"
     }
   ]
 }
