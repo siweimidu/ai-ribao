@@ -1,49 +1,50 @@
 {
-  "generated_at": "2026-12-04T05:11:55.085564+00:00",
+  "generated_at": "2026-12-04T12:23:01.483662+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 316,
+  "input_events": 373,
   "batches": 10,
   "calls": 10,
-  "merged_groups": 9,
-  "merged_events": 10,
-  "rejected_groups": 6,
+  "merged_groups": 16,
+  "merged_events": 21,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method ra",
+      "kept": "Mistral 发布首个物理基础模型 Crashtral：面向整车碰撞，毫米级精度预测结构形变",
       "merged": [
-        "Aikido quadruples its valuation to $4B, becoming Europe’s mo"
+        "Mistral AI 发布 Crashtral：数秒预测车辆正面碰撞变形"
       ],
-      "why": "均报道 Aikido 完成 3.7 亿美元融资，估值达 40 亿美元"
+      "why": "都是 Mistral 发布 Crashtral 物理基础模型"
     },
     {
-      "kept": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+      "kept": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
       "merged": [
-        "Salesforce gives AI agents identities of their own and a col"
+        "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chi",
+        "MiniMax 发布旗舰模型 M4：2.74T 参数"
       ],
-      "why": "均报道 Salesforce 发布新的 AI 模型/智能体能力"
+      "why": "都是 MiniMax 发布 M4 模型"
     },
     {
-      "kept": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "kept": "AI Daily 2026-12-04: OpenAI, Anthropic, Apple, Google and four others urge a fas",
       "merged": [
-        "Amazon tightens safety rules after AI toys teach kids about "
+        "AI 日报 2026-12-04：OpenAI、Anthropic、苹果、谷歌等八家巨头联合喊话：尽快换…"
       ],
-      "why": "均报道亚马逊因 AI 玩具教学不当而收紧安全规则"
+      "why": "都是八家巨头呼吁升级后量子加密"
     },
     {
-      "kept": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+      "kept": "GOP \"hunger\" to remove Lutnick rises in the Senate",
       "merged": [
-        "Qwen4 35B A3B – Artificial Analysis"
+        "Senate panel authorizes Lutnick subpoena if he skips hearing"
       ],
-      "why": "均为 Qwen 4 35B 模型的相关报道"
+      "why": "都是参议院传唤/强制Lutnick出席听证"
     },
     {
-      "kept": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "kept": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
       "merged": [
-        "Nvidia director urged Huang to resign"
+        "Welcome Qwen 4: Cutting-edge intelligence on-device"
       ],
-      "why": "均涉及黄仁勋在听证会及相关争议的报道"
+      "why": "都是 Qwen 4 发布"
     }
   ]
 }
