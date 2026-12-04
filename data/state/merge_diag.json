@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T12:23:01.483662+00:00",
+  "generated_at": "2026-12-04T12:40:12.077845+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 373,
-  "batches": 10,
-  "calls": 10,
-  "merged_groups": 16,
-  "merged_events": 21,
-  "rejected_groups": 2,
+  "input_events": 386,
+  "batches": 11,
+  "calls": 11,
+  "merged_groups": 7,
+  "merged_events": 9,
+  "rejected_groups": 30,
   "failed": false,
   "examples": [
     {
@@ -15,36 +15,35 @@
       "merged": [
         "Mistral AI 发布 Crashtral：数秒预测车辆正面碰撞变形"
       ],
-      "why": "都是 Mistral 发布 Crashtral 物理基础模型"
+      "why": "都是 Aikido 获 40 亿美元估值融资"
+    },
+    {
+      "kept": "Mistral 发布首个物理基础模型 Crashtral：面向整车碰撞，毫米级精度预测结构形变",
+      "merged": [
+        "Mistral AI 发布 Crashtral：数秒预测车辆正面碰撞变形"
+      ],
+      "why": "均为 Mistral 发布 Crashtral 物理基础模型"
+    },
+    {
+      "kept": "Confidential Anthropic and OpenAI research prompted the call to move to post-qua",
+      "merged": [
+        "RT @rowancheung: AI NEWS: Apple, Google, Microsoft, and Open"
+      ],
+      "why": "均报道科技巨头呼吁加速迁移后量子密码"
     },
     {
       "kept": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
       "merged": [
-        "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chi",
         "MiniMax 发布旗舰模型 M4：2.74T 参数"
       ],
-      "why": "都是 MiniMax 发布 M4 模型"
+      "why": "均为 MiniMax 发布 M4 模型"
     },
     {
-      "kept": "AI Daily 2026-12-04: OpenAI, Anthropic, Apple, Google and four others urge a fas",
+      "kept": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
       "merged": [
-        "AI 日报 2026-12-04：OpenAI、Anthropic、苹果、谷歌等八家巨头联合喊话：尽快换…"
+        "Jensen Huang’s defiant approach during appearance before Sen"
       ],
-      "why": "都是八家巨头呼吁升级后量子加密"
-    },
-    {
-      "kept": "GOP \"hunger\" to remove Lutnick rises in the Senate",
-      "merged": [
-        "Senate panel authorizes Lutnick subpoena if he skips hearing"
-      ],
-      "why": "都是参议院传唤/强制Lutnick出席听证"
-    },
-    {
-      "kept": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-      "merged": [
-        "Welcome Qwen 4: Cutting-edge intelligence on-device"
-      ],
-      "why": "都是 Qwen 4 发布"
+      "why": "均为黄仁辉出席美国参议院委员会听证会"
     }
   ]
 }
