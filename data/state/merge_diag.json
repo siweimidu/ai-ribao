@@ -1,21 +1,43 @@
 {
-  "generated_at": "2026-12-03T20:34:12.930316+00:00",
+  "generated_at": "2026-12-04T03:06:10.823315+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 120,
-  "batches": 4,
-  "calls": 4,
-  "merged_groups": 1,
-  "merged_events": 1,
+  "input_events": 287,
+  "batches": 8,
+  "calls": 8,
+  "merged_groups": 4,
+  "merged_events": 5,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+      "kept": "Amazon bans AI toys that taught kids about bondage and finding knives",
       "merged": [
-        "Salesforce gives AI agents identities of their own and a col"
+        "Amazon tightens safety rules after AI toys teach kids about "
       ],
-      "why": "Salesforce 发布的同一款能理解语音指令的开源模型"
+      "why": "均报道亚马逊因AI玩具内容违规收紧安全规则"
+    },
+    {
+      "kept": "Elon 估计 Tesla 长期营收将主要由 Optimus 决定",
+      "merged": [
+        "At Tesla Shareholder Meeting, No SpaceX Merger Deal Reached",
+        "Tesla 2026 股东大会：Tesla 与 SpaceX 合并进入实质评估，Optimus v3 未亮相"
+      ],
+      "why": "均报道特斯拉2026年股东大会关于SpaceX合并及Optimus议题"
+    },
+    {
+      "kept": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method ra",
+      "merged": [
+        "Aikido quadruples its valuation to $4B, becoming Europe’s mo"
+      ],
+      "why": "均报道Aikido完成3.7亿美元融资，估值达40亿美元"
+    },
+    {
+      "kept": "DeepSeek发布开源AI风险管控文件，或为未来更强模型设开源门槛 - TradingView",
+      "merged": [
+        "DeepSeek 近日公开风险管理政策，官网撤下相关展示"
+      ],
+      "why": "都是 DeepSeek 发布风险管理政策及后续调整"
     }
   ]
 }
