@@ -1,43 +1,49 @@
 {
-  "generated_at": "2026-12-04T03:06:10.823315+00:00",
+  "generated_at": "2026-12-04T04:53:11.347094+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 287,
-  "batches": 8,
-  "calls": 8,
-  "merged_groups": 4,
-  "merged_events": 5,
-  "rejected_groups": 0,
+  "input_events": 315,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 9,
+  "merged_events": 10,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
+    {
+      "kept": "Meta won't rule out a phone-like device for Muse AI",
+      "merged": [
+        "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局"
+      ],
+      "why": "均为 Meta 围绕 Muse AI 重启硬件（手机/手表）布局"
+    },
+    {
+      "kept": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+      "merged": [
+        "Salesforce gives AI agents identities of their own and a col"
+      ],
+      "why": "均为 Salesforce 发布新 AI 模型及相关功能特性"
+    },
     {
       "kept": "Amazon bans AI toys that taught kids about bondage and finding knives",
       "merged": [
         "Amazon tightens safety rules after AI toys teach kids about "
       ],
-      "why": "均报道亚马逊因AI玩具内容违规收紧安全规则"
+      "why": "均为 Amazon 因 AI 玩具不当内容收紧安全规定"
     },
     {
-      "kept": "Elon 估计 Tesla 长期营收将主要由 Optimus 决定",
+      "kept": "Baseten 融资 30 亿美元，估值达 300 亿",
       "merged": [
-        "At Tesla Shareholder Meeting, No SpaceX Merger Deal Reached",
-        "Tesla 2026 股东大会：Tesla 与 SpaceX 合并进入实质评估，Optimus v3 未亮相"
+        "AI cloud provider Baseten raises $3B more in funding"
       ],
-      "why": "均报道特斯拉2026年股东大会关于SpaceX合并及Optimus议题"
+      "why": "均为Baseten融资30亿美元"
     },
     {
       "kept": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method ra",
       "merged": [
         "Aikido quadruples its valuation to $4B, becoming Europe’s mo"
       ],
-      "why": "均报道Aikido完成3.7亿美元融资，估值达40亿美元"
-    },
-    {
-      "kept": "DeepSeek发布开源AI风险管控文件，或为未来更强模型设开源门槛 - TradingView",
-      "merged": [
-        "DeepSeek 近日公开风险管理政策，官网撤下相关展示"
-      ],
-      "why": "都是 DeepSeek 发布风险管理政策及后续调整"
+      "why": "均为Aikido融资3.7亿美元估值40亿"
     }
   ]
 }
