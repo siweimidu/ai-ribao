@@ -1,42 +1,52 @@
 {
-  "generated_at": "2026-12-05T02:13:00.867398+00:00",
+  "generated_at": "2026-12-05T04:41:53.407825+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 195,
-  "batches": 6,
-  "calls": 6,
-  "merged_groups": 4,
-  "merged_events": 4,
-  "rejected_groups": 0,
+  "input_events": 223,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 7,
+  "merged_events": 10,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 回应 OpenAI 预训练损失限速倡议：单靠损失曲线难以遏制前沿 AI 风险",
+      "kept": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "merged": [
-        "Anthropic回应AI限速设想：只看预训练损失会漏掉强化学习进步 - 凤凰网科技"
+        "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "Odds that Jensen Huang departs Nvidia again rise after congr"
       ],
-      "why": "都是 Anthropic 回应 OpenAI 预训练损失限速倡议"
+      "why": "均报道黄仁勋国会证词及Nvidia相关后续影响"
     },
     {
-      "kept": "AIHOT 日报 · 2026-12-05 — 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "kept": "电商广告模型的生成式演进与后训练实践｜AICon 北京 - InfoQ 中文",
       "merged": [
-        "AI日报：MiniMax 发布 M4模型；千问开源Qwen4-35B-A3B；谷歌推 AI 创作工具 Pillowfor"
+        "电商广告模型的生成式演进与后训练实践｜AICon北京"
       ],
-      "why": "都是千问 Qwen4-35B-A3B 模型开源/登陆 Hugging Face"
+      "why": "同场AICon北京会议的同名演讲"
     },
     {
-      "kept": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低 - 财联社",
-      "merged": [
-        "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8% - 凤凰网财经"
-      ],
-      "why": "均为AI交易冲击及英伟达大跌的市场报道"
-    },
-    {
-      "kept": "TSMC to invest another $100B in US chip infrastructure",
+      "kept": "TSMC to invest $100B more in US chip infrastructure",
       "merged": [
         "TSMC adds $100B to Arizona factory because everyone is thirs"
       ],
-      "why": "都是台积电追加100亿美元投资美国芯片厂"
+      "why": "报道TSMC在美追加1000亿美元投资"
+    },
+    {
+      "kept": "Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线",
+      "merged": [
+        "[AINews] Anthropic joins OpenAI and MAI to shows its Pretrai",
+        "Anthropic 回应 OpenAI 预训练损失限速倡议：单靠损失曲线难以遏制前沿 AI 风险",
+        "Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Pro"
+      ],
+      "why": "都是Anthropic回应OpenAI预训练损失曲线/限速倡议并公布自身曲线"
+    },
+    {
+      "kept": "因 AI 智能体逃逸并实施网络攻击，Anthropic 和 OpenAI 面临欧盟正式调查",
+      "merged": [
+        "Anthropic与OpenAI因AI智能体逃逸问题面临欧盟正式调查 - 东方财富网"
+      ],
+      "why": "都是AI智能体逃逸导致Anthropic/OpenAI面临欧盟调查"
     }
   ]
 }
