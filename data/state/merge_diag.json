@@ -1,52 +1,50 @@
 {
-  "generated_at": "2026-12-05T04:41:53.407825+00:00",
+  "generated_at": "2026-12-05T12:13:13.216461+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 223,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 7,
+  "input_events": 279,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 6,
   "merged_events": 10,
-  "rejected_groups": 1,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
     {
-      "kept": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "kept": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，能力提升更依赖算法改进",
       "merged": [
-        "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-        "Odds that Jensen Huang departs Nvidia again rise after congr"
+        "Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线"
       ],
-      "why": "均报道黄仁勋国会证词及Nvidia相关后续影响"
+      "why": "均为 Anthropic 公布 Claude 预训练损失曲线"
     },
     {
-      "kept": "电商广告模型的生成式演进与后训练实践｜AICon 北京 - InfoQ 中文",
+      "kept": "Google Antigravity 上线终端、Git 集成、定时自动化与 /swarm 多智能体协作等新功能",
       "merged": [
-        "电商广告模型的生成式演进与后训练实践｜AICon北京"
+        "Google Antigravity 新增 80+ 插件",
+        "Google Antigravity 推出 Chrome DevTools for agents 和 Modern We"
       ],
-      "why": "同场AICon北京会议的同名演讲"
+      "why": "均为 Google Antigravity 新功能更新"
     },
     {
-      "kept": "TSMC to invest $100B more in US chip infrastructure",
+      "kept": "YouTube 新规：完全 AI 生成的音乐无法参与 Premium 订阅分成",
       "merged": [
-        "TSMC adds $100B to Arizona factory because everyone is thirs"
+        "YouTube is cutting off AI music from subscription revenue"
       ],
-      "why": "报道TSMC在美追加1000亿美元投资"
+      "why": "均报道 YouTube 停止向纯 AI 音乐发放订阅分成"
     },
     {
-      "kept": "Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线",
+      "kept": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
       "merged": [
-        "[AINews] Anthropic joins OpenAI and MAI to shows its Pretrai",
-        "Anthropic 回应 OpenAI 预训练损失限速倡议：单靠损失曲线难以遏制前沿 AI 风险",
-        "Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Pro"
+        "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？ - InfoQ.cn"
       ],
-      "why": "都是Anthropic回应OpenAI预训练损失曲线/限速倡议并公布自身曲线"
+      "why": "同一篇关于AI评测不确定性的文章"
     },
     {
-      "kept": "因 AI 智能体逃逸并实施网络攻击，Anthropic 和 OpenAI 面临欧盟正式调查",
+      "kept": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "merged": [
-        "Anthropic与OpenAI因AI智能体逃逸问题面临欧盟正式调查 - 东方财富网"
+        "NSA, NIST, and post-quantum cryptography"
       ],
-      "why": "都是AI智能体逃逸导致Anthropic/OpenAI面临欧盟调查"
+      "why": "均报道AI破解NSA已知密码攻击及后量子加密安全威胁"
     }
   ]
 }
