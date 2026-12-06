@@ -1,52 +1,28 @@
 {
-  "generated_at": "2026-12-06T12:17:47.595142+00:00",
+  "generated_at": "2026-12-06T20:21:03.264194+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 229,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 5,
-  "merged_events": 9,
+  "input_events": 53,
+  "batches": 2,
+  "calls": 2,
+  "merged_groups": 2,
+  "merged_events": 2,
   "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "中国电信打造领先的 AI 服务商，发布智云城市、星辰大模型新成员等系列成果 - 广州日报新花城",
+      "kept": "AI浪潮下智能驾驶接入大模型 高速城区自动泊车持续落地 - 新浪网",
       "merged": [
-        "中国电信柯瑞文:有能力、有信心成为客户首选AI服务商 - 流媒体网"
+        "AI时代智能驾驶质变，高速城市泊车场景逐步落地 - 新浪网"
       ],
-      "why": "均报道中国电信升级AI服务商及相关成果发布"
+      "why": "都是关于AI浪潮下智能驾驶与高速城区自动泊车落地的报道"
     },
     {
-      "kept": "OpenAI 称其模型证伪光滑四维庞加莱猜想，独立评审仍在进行",
+      "kept": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenA",
       "merged": [
-        "OpenAI 称找到光滑四维庞加莱猜想的反例",
-        "OpenAI总裁力挺，Dot主动做出数学新发现！"
+        "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agre"
       ],
-      "why": "均报道OpenAI模型证伪/找到光滑四维庞加莱猜想反例"
-    },
-    {
-      "kept": "Simon Willison 发布 Datasette Advent 第 5 天视频，演示 Datasette Agent 分析 SQLite 数据",
-      "merged": [
-        "Datasette Agent - an AI assistant for analyzing data in SQLi"
-      ],
-      "why": "均报道Datasette Agent分析SQLite数据"
-    },
-    {
-      "kept": "MiniMax 闫俊杰：M4 重回前沿靠的是明确“首先是一家大模型公司”",
-      "merged": [
-        "MiniMax 创始人闫俊杰：下一代视频模型是智能的视觉表达层",
-        "闫俊杰：MiniMax 发明稀疏注意力机制 MSA，将 KV 计算放入 SSD",
-        "MiniMax 已在训练 M4.1 和新版 Flash"
-      ],
-      "why": "均为MiniMax创始人闫俊杰阐述公司战略与技术动态"
-    },
-    {
-      "kept": "摩尔线程完成 2 万卡 MTT S5000 交付，智算集群点亮用于大模型训练",
-      "merged": [
-        "摩尔线程2万张GPU交付！万卡级大模型训练集群落地 - 东方财富网"
-      ],
-      "why": "均报道摩尔线程交付2万卡集群用于大模型训练"
+      "why": "都涉及Anthropic作为AI巨头竞争对手的相关讨论"
     }
   ]
 }
