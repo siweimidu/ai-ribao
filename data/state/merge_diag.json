@@ -1,13 +1,35 @@
 {
-  "generated_at": "2026-12-05T20:27:56.851304+00:00",
+  "generated_at": "2026-12-06T01:24:12.393912+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 56,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
+  "input_events": 115,
+  "batches": 4,
+  "calls": 4,
+  "merged_groups": 3,
+  "merged_events": 6,
+  "rejected_groups": 2,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "Quoting Joint statement from OpenAI and Anthropic",
+      "merged": [
+        "2026-12-06 AI 日报 · OpenAI与Anthropic联合披露加密弱点，智能体与算力动态频出"
+      ],
+      "why": "均报道 OpenAI 与 Anthropic 联合披露密码学弱点"
+    },
+    {
+      "kept": "Simon Willison 发布 Datasette Advent 第 5 天视频，演示 Datasette Agent 分析 SQLite 数据",
+      "merged": [
+        "Datasette Agent - an AI assistant for analyzing data in SQLi"
+      ],
+      "why": "均报道 Datasette Agent 功能演示"
+    },
+    {
+      "kept": "OpenAI 称找到光滑四维庞加莱猜想的反例",
+      "merged": [
+        "AI Daily 2026-12-06: OpenAI says an internal model disproved"
+      ],
+      "why": "均报道 OpenAI 模型反证庞加莱猜想"
+    }
+  ]
 }
