@@ -1,35 +1,49 @@
 {
-  "generated_at": "2026-12-06T01:24:12.393912+00:00",
+  "generated_at": "2026-12-06T04:13:16.088116+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 115,
+  "input_events": 151,
   "batches": 4,
   "calls": 4,
-  "merged_groups": 3,
-  "merged_events": 6,
+  "merged_groups": 5,
+  "merged_events": 8,
   "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
       "kept": "Quoting Joint statement from OpenAI and Anthropic",
       "merged": [
-        "2026-12-06 AI 日报 · OpenAI与Anthropic联合披露加密弱点，智能体与算力动态频出"
+        "Sam Altman 感谢 Anthropic 分享预训练损失趋势"
       ],
-      "why": "均报道 OpenAI 与 Anthropic 联合披露密码学弱点"
+      "why": "报道 OpenAI 与 Anthropic 联合披露加密/密码学弱点事件"
     },
     {
       "kept": "Simon Willison 发布 Datasette Advent 第 5 天视频，演示 Datasette Agent 分析 SQLite 数据",
       "merged": [
         "Datasette Agent - an AI assistant for analyzing data in SQLi"
       ],
-      "why": "均报道 Datasette Agent 功能演示"
+      "why": "均为 Simon Willison 发布 Datasette Agent 分析 SQLite 数据"
     },
     {
       "kept": "OpenAI 称找到光滑四维庞加莱猜想的反例",
       "merged": [
         "AI Daily 2026-12-06: OpenAI says an internal model disproved"
       ],
-      "why": "均报道 OpenAI 模型反证庞加莱猜想"
+      "why": "均为 OpenAI 称内部模型证伪光滑四维庞加莱猜想"
+    },
+    {
+      "kept": "GitHub前CEO聘用14岁高中生：用AI写代码效率堪比资深工程师 - 凤凰网科技",
+      "merged": [
+        "GitHub前CEO雇用14岁少年：AI原生一代或将挑战资深程序员 - 凤凰网"
+      ],
+      "why": "均为 GitHub 前 CEO 雇佣 14 岁高中生写代码"
+    },
+    {
+      "kept": "大模型后训练：AReno 训推一体架构设计｜AICon 北京 - InfoQ.cn",
+      "merged": [
+        "大模型后训练：AReno 训推一体架构设计｜AICon北京"
+      ],
+      "why": "均为 AICon 北京会议 AReno 训推一体架构演讲"
     }
   ]
 }
