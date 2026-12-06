@@ -1,49 +1,52 @@
 {
-  "generated_at": "2026-12-06T04:13:16.088116+00:00",
+  "generated_at": "2026-12-06T12:17:47.595142+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 151,
-  "batches": 4,
-  "calls": 4,
+  "input_events": 229,
+  "batches": 7,
+  "calls": 7,
   "merged_groups": 5,
-  "merged_events": 8,
-  "rejected_groups": 2,
+  "merged_events": 9,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Quoting Joint statement from OpenAI and Anthropic",
+      "kept": "中国电信打造领先的 AI 服务商，发布智云城市、星辰大模型新成员等系列成果 - 广州日报新花城",
       "merged": [
-        "Sam Altman 感谢 Anthropic 分享预训练损失趋势"
+        "中国电信柯瑞文:有能力、有信心成为客户首选AI服务商 - 流媒体网"
       ],
-      "why": "报道 OpenAI 与 Anthropic 联合披露加密/密码学弱点事件"
+      "why": "均报道中国电信升级AI服务商及相关成果发布"
+    },
+    {
+      "kept": "OpenAI 称其模型证伪光滑四维庞加莱猜想，独立评审仍在进行",
+      "merged": [
+        "OpenAI 称找到光滑四维庞加莱猜想的反例",
+        "OpenAI总裁力挺，Dot主动做出数学新发现！"
+      ],
+      "why": "均报道OpenAI模型证伪/找到光滑四维庞加莱猜想反例"
     },
     {
       "kept": "Simon Willison 发布 Datasette Advent 第 5 天视频，演示 Datasette Agent 分析 SQLite 数据",
       "merged": [
         "Datasette Agent - an AI assistant for analyzing data in SQLi"
       ],
-      "why": "均为 Simon Willison 发布 Datasette Agent 分析 SQLite 数据"
+      "why": "均报道Datasette Agent分析SQLite数据"
     },
     {
-      "kept": "OpenAI 称找到光滑四维庞加莱猜想的反例",
+      "kept": "MiniMax 闫俊杰：M4 重回前沿靠的是明确“首先是一家大模型公司”",
       "merged": [
-        "AI Daily 2026-12-06: OpenAI says an internal model disproved"
+        "MiniMax 创始人闫俊杰：下一代视频模型是智能的视觉表达层",
+        "闫俊杰：MiniMax 发明稀疏注意力机制 MSA，将 KV 计算放入 SSD",
+        "MiniMax 已在训练 M4.1 和新版 Flash"
       ],
-      "why": "均为 OpenAI 称内部模型证伪光滑四维庞加莱猜想"
+      "why": "均为MiniMax创始人闫俊杰阐述公司战略与技术动态"
     },
     {
-      "kept": "GitHub前CEO聘用14岁高中生：用AI写代码效率堪比资深工程师 - 凤凰网科技",
+      "kept": "摩尔线程完成 2 万卡 MTT S5000 交付，智算集群点亮用于大模型训练",
       "merged": [
-        "GitHub前CEO雇用14岁少年：AI原生一代或将挑战资深程序员 - 凤凰网"
+        "摩尔线程2万张GPU交付！万卡级大模型训练集群落地 - 东方财富网"
       ],
-      "why": "均为 GitHub 前 CEO 雇佣 14 岁高中生写代码"
-    },
-    {
-      "kept": "大模型后训练：AReno 训推一体架构设计｜AICon 北京 - InfoQ.cn",
-      "merged": [
-        "大模型后训练：AReno 训推一体架构设计｜AICon北京"
-      ],
-      "why": "均为 AICon 北京会议 AReno 训推一体架构演讲"
+      "why": "均报道摩尔线程交付2万卡集群用于大模型训练"
     }
   ]
 }
