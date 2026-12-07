@@ -1,49 +1,35 @@
 {
-  "generated_at": "2026-12-07T01:38:54.716244+00:00",
+  "generated_at": "2026-12-07T04:13:18.782092+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 164,
-  "batches": 5,
-  "calls": 5,
-  "merged_groups": 5,
-  "merged_events": 7,
-  "rejected_groups": 4,
+  "input_events": 214,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 3,
+  "merged_events": 3,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，谷歌、Anthropic等已暂停相关探索 - 证券之星",
+      "kept": "Ember 模型在 Conductor 对所有用户免费开放",
       "merged": [
-        "美国安局拟限制AI密码学研究：要求安全许可与发现审查，谷歌OpenAI等已暂停 - 凤凰网"
+        "Conductor 下载及模型配置方法"
       ],
-      "why": "都是国安局拟收紧AI密码学管控及厂商暂停探索"
+      "why": "都报道 Conductor 平台的模型配置与下载"
     },
     {
-      "kept": "Claude-Red：大模型对话对抗式自动化评测与回归实践 - CSDN",
+      "kept": "Reuters：NSA 拟要求涉敏感密码学工作的 AI 人员接受安全审查",
       "merged": [
-        "Claude-Red是UI主题，不是新模型：AI工具认知断层解析 - CSDN"
+        "NSA weighing restrictions on AI-powered cryptography work"
       ],
-      "why": "都是澄清Claude-Red是UI主题而非新模型"
+      "why": "NSA拟要求涉敏感密码学工作的AI人员接受安全审查"
     },
     {
-      "kept": "Schumer maps his exit on top",
+      "kept": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
       "merged": [
-        "Chuck Schumer won't seek reelection in 2028"
+        "Reuters：NSA 拟要求涉敏感密码学工作的 AI 人员接受安全审查"
       ],
-      "why": "都是关于舒默退出参议院选举的新闻"
-    },
-    {
-      "kept": "Apple could build an App Store for AI agents",
-      "merged": [
-        "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定 - 爱范儿"
-      ],
-      "why": "均报道苹果计划推出AI智能体应用商店"
-    },
-    {
-      "kept": "Claude computer use 简化接入：一行声明无需 beta header，支持 17 个桌面操作",
-      "merged": [
-        "Claude 计算机使用指南"
-      ],
-      "why": "均涉及Claude computer use功能接入或指南"
+      "why": "NSA拟大范围限制AI密码学研究，谷歌等已暂停相关研究"
     }
   ]
 }
