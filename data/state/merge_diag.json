@@ -1,28 +1,49 @@
 {
-  "generated_at": "2026-12-06T20:21:03.264194+00:00",
+  "generated_at": "2026-12-07T01:38:54.716244+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 53,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 2,
-  "merged_events": 2,
-  "rejected_groups": 1,
+  "input_events": 164,
+  "batches": 5,
+  "calls": 5,
+  "merged_groups": 5,
+  "merged_events": 7,
+  "rejected_groups": 4,
   "failed": false,
   "examples": [
     {
-      "kept": "AI浪潮下智能驾驶接入大模型 高速城区自动泊车持续落地 - 新浪网",
+      "kept": "90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，谷歌、Anthropic等已暂停相关探索 - 证券之星",
       "merged": [
-        "AI时代智能驾驶质变，高速城市泊车场景逐步落地 - 新浪网"
+        "美国安局拟限制AI密码学研究：要求安全许可与发现审查，谷歌OpenAI等已暂停 - 凤凰网"
       ],
-      "why": "都是关于AI浪潮下智能驾驶与高速城区自动泊车落地的报道"
+      "why": "都是国安局拟收紧AI密码学管控及厂商暂停探索"
     },
     {
-      "kept": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenA",
+      "kept": "Claude-Red：大模型对话对抗式自动化评测与回归实践 - CSDN",
       "merged": [
-        "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agre"
+        "Claude-Red是UI主题，不是新模型：AI工具认知断层解析 - CSDN"
       ],
-      "why": "都涉及Anthropic作为AI巨头竞争对手的相关讨论"
+      "why": "都是澄清Claude-Red是UI主题而非新模型"
+    },
+    {
+      "kept": "Schumer maps his exit on top",
+      "merged": [
+        "Chuck Schumer won't seek reelection in 2028"
+      ],
+      "why": "都是关于舒默退出参议院选举的新闻"
+    },
+    {
+      "kept": "Apple could build an App Store for AI agents",
+      "merged": [
+        "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定 - 爱范儿"
+      ],
+      "why": "均报道苹果计划推出AI智能体应用商店"
+    },
+    {
+      "kept": "Claude computer use 简化接入：一行声明无需 beta header，支持 17 个桌面操作",
+      "merged": [
+        "Claude 计算机使用指南"
+      ],
+      "why": "均涉及Claude computer use功能接入或指南"
     }
   ]
 }
