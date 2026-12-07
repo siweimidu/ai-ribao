@@ -1,35 +1,49 @@
 {
-  "generated_at": "2026-12-07T04:13:18.782092+00:00",
+  "generated_at": "2026-12-07T12:07:32.821679+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 214,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 3,
-  "merged_events": 3,
-  "rejected_groups": 2,
+  "input_events": 323,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 9,
+  "merged_events": 12,
+  "rejected_groups": 21,
   "failed": false,
   "examples": [
     {
-      "kept": "Ember 模型在 Conductor 对所有用户免费开放",
+      "kept": "入选“硅谷与世界”峰会全球AI案例：淘宝闪购AI助力听障骑士公平友好就业 - 经济观察网",
       "merged": [
-        "Conductor 下载及模型配置方法"
+        "全球五大AI年度标杆 中国项目唯一入选！淘宝闪购AI让听障骑手配送更安全 - 驱动之家"
       ],
-      "why": "都报道 Conductor 平台的模型配置与下载"
+      "why": "均为淘宝闪购AI助力听障骑手就业的获奖报道"
     },
     {
-      "kept": "Reuters：NSA 拟要求涉敏感密码学工作的 AI 人员接受安全审查",
+      "kept": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
       "merged": [
-        "NSA weighing restrictions on AI-powered cryptography work"
+        "AI与密码学危机始末：从Anthropic格密码论文到OpenAI与Anthropic联合声明"
       ],
-      "why": "NSA拟要求涉敏感密码学工作的AI人员接受安全审查"
+      "why": "两者均为 Anthropic 与 OpenAI 就 AI 密码学研究发布的联合声明"
     },
     {
-      "kept": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "kept": "《富爸爸穷爸爸》作者清崎称已清仓全部加密货币，理由是担心 AI 破解风险",
       "merged": [
-        "Reuters：NSA 拟要求涉敏感密码学工作的 AI 人员接受安全审查"
+        "担心 AI 破解加密风险，《富爸爸穷爸爸》作者清仓全部加密货币"
       ],
-      "why": "NSA拟大范围限制AI密码学研究，谷歌等已暂停相关研究"
+      "why": "报道同一人清仓加密货币事件"
+    },
+    {
+      "kept": "Trump calls for 'giant' rate cut ahead of Fed meeting",
+      "merged": [
+        "Trump Waived the Pollution Rules at a Texas Plant. It's Spew"
+      ],
+      "why": "涉及同一政策背景下的不同事件"
+    },
+    {
+      "kept": "OpenAI, Anthropic to speed up cryptography efforts",
+      "merged": [
+        "AIHOT 周报 · 2026-W49 — Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱"
+      ],
+      "why": "均报道OpenAI与Anthropic因AI发现互联网密码学弱点而暂停相关研究的联合声明"
     }
   ]
 }
