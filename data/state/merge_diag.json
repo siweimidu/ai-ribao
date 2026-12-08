@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-08T13:12:46.300692+00:00",
+  "generated_at": "2026-12-08T15:12:39.776969+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 367,
-  "batches": 12,
-  "calls": 12,
-  "merged_groups": 7,
-  "merged_events": 10,
-  "rejected_groups": 7,
+  "input_events": 396,
+  "batches": 11,
+  "calls": 11,
+  "merged_groups": 5,
+  "merged_events": 7,
+  "rejected_groups": 4,
   "failed": false,
   "examples": [
     {
-      "kept": "Suno wants to redefine what counts as AI-generated music with new label",
+      "kept": "A web app for running live transcription through Cohere Transcribe 2",
       "merged": [
+        "Cohere 发布并开源语音识别模型 Transcribe 2"
+      ],
+      "why": "都是关于Cohere发布Transcribe 2开源模型"
+    },
+    {
+      "kept": "Finding a zero-day RCE in Zoom's custom video codec",
+      "merged": [
+        "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码"
+      ],
+      "why": "都涉及Zoom自定义视频编解码器的0day漏洞"
+    },
+    {
+      "kept": "Inco AI 用 AI 智能体加速 AI 推理，完成 4500 万美元种子轮融资",
+      "merged": [
+        "Inco AI wants to speed up AI inference using, you guessed it"
+      ],
+      "why": "都是Inco AI通过AI智能体加速推理并融资"
+    },
+    {
+      "kept": "Suno 回应 YouTube AI 音乐收益新规：盈利应以人类创造力为核心",
+      "merged": [
+        "Suno wants to redefine what counts as AI-generated music wit",
         "Suno wants to label AI music by human effort but won't expla",
         "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成"
       ],
-      "why": "均为 Suno 拟推“含人量”标识区分 AI 音乐一事"
+      "why": "都是关于Suno推出AI生成音乐标签及人类创作标准"
     },
     {
-      "kept": "Meta旗下智能体Muse登陆欧盟市场，个人AI入口全球竞争升温 - ThePaper.cn",
+      "kept": "White House urges private sector to share cyber info",
       "merged": [
-        "Meta 宣布个人 AI agent Muse 在欧盟 27 国上线"
+        "White House Encourages Industry Cyber Information Sharing in"
       ],
-      "why": "都是 Meta 个人 AI agent Muse 在欧盟上线"
-    },
-    {
-      "kept": "Last week's DoorDash data breach reportedly impacted more than 273 million peopl",
-      "merged": [
-        "Instinct and DoorDash team up for agent-led deliveries"
-      ],
-      "why": "均为 DoorDash 数据泄露事件"
-    },
-    {
-      "kept": "阿里发布 HappyWan：单次 45 秒、支持 70 个参考",
-      "merged": [
-        "HappyWan 展示一次生成 45 秒电影感多镜头视频",
-        "HappyWan 支持45秒直出：10大场景实测与创作经验分享"
-      ],
-      "why": "均报道阿里发布 HappyWan 模型及其 45 秒视频生成特性"
-    },
-    {
-      "kept": "Anthropic 发布 Claude Code 研究：新项目比对照组多 14%",
-      "merged": [
-        "AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科"
-      ],
-      "why": "均报道 Anthropic Claude Code 加速社科研究的随机对照试验"
+      "why": "均报道白宫敦促私营部门分享网络安全信息"
     }
   ]
 }
