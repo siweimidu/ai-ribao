@@ -1,35 +1,37 @@
 {
-  "generated_at": "2026-12-08T06:49:21.527083+00:00",
+  "generated_at": "2026-12-08T12:26:54.991529+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 305,
-  "batches": 9,
-  "calls": 9,
+  "input_events": 355,
+  "batches": 10,
+  "calls": 10,
   "merged_groups": 3,
-  "merged_events": 3,
-  "rejected_groups": 1,
+  "merged_events": 5,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "SpaceX and Tesla have ended those merger talks",
+      "kept": "Meta旗下智能体Muse登陆欧盟市场，个人AI入口全球竞争升温 - ThePaper.cn",
       "merged": [
-        "SpaceX, Tesla end merger talks after price disagreements, TS"
+        "Meta 宣布个人 AI agent Muse 在欧盟 27 国上线"
       ],
-      "why": "SpaceX 和 Tesla 终止合并谈判"
+      "why": "都是 Meta 旗下智能体 Muse 在欧盟上线"
     },
     {
-      "kept": "Anthropic 发布 Claude Code 研究：新项目比对照组多 14%",
+      "kept": "Suno 回应 YouTube AI 音乐收益新规：盈利应以人类创造力为核心",
       "merged": [
-        "AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科"
+        "Suno wants to redefine what counts as AI-generated music wit",
+        "Suno wants to label AI music by human effort but won't expla",
+        "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成"
       ],
-      "why": "同为Anthropic关于Claude Code的随机对照研究报告"
+      "why": "均为 Suno 发布 AI 音乐人类投入标识"
     },
     {
-      "kept": "DeepSeek入股智能机器人公司，物理AI、半导体走强，科创综指ETF鹏华涨超3% - 东方财富网",
+      "kept": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
       "merged": [
-        "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能 - 财联社"
+        "苏姿丰物理AI版图再拓展 AMD官宣收购机器人仿真软件企业 - 东方财富网"
       ],
-      "why": "同为DeepSeek投资机器人公司的物理AI新闻"
+      "why": "AMD收购机器人仿真软件企业Robotec.ai"
     }
   ]
 }
