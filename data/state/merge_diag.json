@@ -1,49 +1,50 @@
 {
-  "generated_at": "2026-12-07T23:01:57.655301+00:00",
+  "generated_at": "2026-12-08T01:42:41.100530+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 146,
-  "batches": 5,
-  "calls": 5,
-  "merged_groups": 5,
-  "merged_events": 5,
-  "rejected_groups": 0,
+  "input_events": 223,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 6,
+  "merged_events": 8,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "kept": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "merged": [
-        "Nvidia’s secret deal with Beijing regulators helped Chinese "
+        "英伟达、微软、OpenAI 与 Notion 筹建联盟推动 AI 智能体数据互通"
       ],
-      "why": "报道 Nvidia 与北京监管机构的秘密协议"
+      "why": "都报道英伟达、微软、OpenAI 等组建 AI 智能体数据互通联盟"
     },
     {
-      "kept": "JPMorgan Chase 与多家 AI 公司洽谈智能体直接刷 Chase 卡支付",
+      "kept": "Claude API 新增 task_budget 参数，为智能体循环注入服务端 token 倒计时",
       "merged": [
-        "JPMorgan in Talks With AI Firms to Integrate Card Payments b"
+        "Claude Platform 推出任务预算功能"
       ],
-      "why": "报道 JPMorgan 与 AI 公司洽谈智能体支付"
+      "why": "都报道 Claude 平台推出任务预算功能"
     },
     {
-      "kept": "NVIDIA 在 NeurIPS 开放 Nemotron-Labs-Sigma、GR00T 2 等多款模型与工具",
+      "kept": "Migrate your Microsoft Copilot agents to AWS Quick",
       "merged": [
-        "NVIDIA Open Models Invite Researchers to Break Ground Across"
+        "Agentic OS: How AWS Quick runs and coordinates agents"
       ],
-      "why": "报道 Nvidia 开放多款模型与工具"
+      "why": "都关于 AWS Quick 的 Agent 功能"
     },
     {
-      "kept": "Arena：Inkling 2 Small 与 Kimi K3.1 Pro 构成开源模型安全与对齐的 Pareto 前沿",
+      "kept": "Google 为 Gemini 4 新增 SSD 缓存，全局未命中次数减半",
       "merged": [
-        "Arena：Inkling 2 Small 与 Kimi K3.1 Pro 构成开源模型安全与对齐的 Pareto 前沿"
+        "多位 X 用户猜测 Google 将推出 Nano Banana 3"
       ],
-      "why": "无重复，误判撤销"
+      "why": "都关于 Google Gemini/Nano Banana 相关功能与传闻"
     },
     {
-      "kept": "Can your iPhone 18 Pro really replace a dedicated digital camera?",
+      "kept": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "merged": [
-        "Can your iPhone 18 Pro really replace a dedicated digital ca"
+        "Cohere's Transcribe 2 tops open-weight speech recognition be",
+        "Cohere 发布并开源语音识别模型 Transcribe 2"
       ],
-      "why": "无重复，误判撤销"
+      "why": "均为Cohere开源语音模型Transcribe 2发布"
     }
   ]
 }
