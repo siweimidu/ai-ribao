@@ -1,51 +1,21 @@
 {
-  "generated_at": "2026-12-08T15:12:39.776969+00:00",
+  "generated_at": "2026-12-08T20:14:15.168536+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 396,
-  "batches": 11,
-  "calls": 11,
-  "merged_groups": 5,
-  "merged_events": 7,
-  "rejected_groups": 4,
+  "input_events": 120,
+  "batches": 4,
+  "calls": 4,
+  "merged_groups": 1,
+  "merged_events": 1,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "A web app for running live transcription through Cohere Transcribe 2",
+      "kept": "Anthropic 更新使用政策，禁止用 Claude 破解广泛使用的密码学",
       "merged": [
-        "Cohere 发布并开源语音识别模型 Transcribe 2"
+        "Anthropic bans use of Claude to research vulnerabilities in "
       ],
-      "why": "都是关于Cohere发布Transcribe 2开源模型"
-    },
-    {
-      "kept": "Finding a zero-day RCE in Zoom's custom video codec",
-      "merged": [
-        "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码"
-      ],
-      "why": "都涉及Zoom自定义视频编解码器的0day漏洞"
-    },
-    {
-      "kept": "Inco AI 用 AI 智能体加速 AI 推理，完成 4500 万美元种子轮融资",
-      "merged": [
-        "Inco AI wants to speed up AI inference using, you guessed it"
-      ],
-      "why": "都是Inco AI通过AI智能体加速推理并融资"
-    },
-    {
-      "kept": "Suno 回应 YouTube AI 音乐收益新规：盈利应以人类创造力为核心",
-      "merged": [
-        "Suno wants to redefine what counts as AI-generated music wit",
-        "Suno wants to label AI music by human effort but won't expla",
-        "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成"
-      ],
-      "why": "都是关于Suno推出AI生成音乐标签及人类创作标准"
-    },
-    {
-      "kept": "White House urges private sector to share cyber info",
-      "merged": [
-        "White House Encourages Industry Cyber Information Sharing in"
-      ],
-      "why": "均报道白宫敦促私营部门分享网络安全信息"
+      "why": "均报道 Anthropic 禁止用 Claude 破解通用密码"
     }
   ]
 }
