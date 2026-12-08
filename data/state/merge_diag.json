@@ -1,28 +1,35 @@
 {
-  "generated_at": "2026-12-08T05:15:20.329182+00:00",
+  "generated_at": "2026-12-08T06:49:21.527083+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 290,
+  "input_events": 305,
   "batches": 9,
   "calls": 9,
-  "merged_groups": 2,
-  "merged_events": 2,
-  "rejected_groups": 0,
+  "merged_groups": 3,
+  "merged_events": 3,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Claude API 新增 task_budget 参数，为智能体循环注入服务端 token 倒计时",
+      "kept": "SpaceX and Tesla have ended those merger talks",
       "merged": [
-        "Claude Platform 推出任务预算功能"
+        "SpaceX, Tesla end merger talks after price disagreements, TS"
       ],
-      "why": "均为 Claude 平台推出任务预算功能"
+      "why": "SpaceX 和 Tesla 终止合并谈判"
     },
     {
-      "kept": "蚂蚁数科开源决策模型LingDT",
+      "kept": "Anthropic 发布 Claude Code 研究：新项目比对照组多 14%",
       "merged": [
-        "蚂蚁数科基于 Ling-3.0-tiny 发布开源模型 LingDT-Decision-Fast-1.0"
+        "AIHOT 日报 · 2026-12-08 — Anthropic 随机对照试验：Claude Code 能否加速社会科"
       ],
-      "why": "均为蚂蚁数科开源 LingDT 决策模型"
+      "why": "同为Anthropic关于Claude Code的随机对照研究报告"
+    },
+    {
+      "kept": "DeepSeek入股智能机器人公司，物理AI、半导体走强，科创综指ETF鹏华涨超3% - 东方财富网",
+      "merged": [
+        "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能 - 财联社"
+      ],
+      "why": "同为DeepSeek投资机器人公司的物理AI新闻"
     }
   ]
 }
