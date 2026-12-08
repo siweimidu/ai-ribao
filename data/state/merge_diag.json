@@ -1,50 +1,28 @@
 {
-  "generated_at": "2026-12-08T01:42:41.100530+00:00",
+  "generated_at": "2026-12-08T05:15:20.329182+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 223,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 6,
-  "merged_events": 8,
-  "rejected_groups": 1,
+  "input_events": 290,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 2,
+  "merged_events": 2,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
-    {
-      "kept": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "merged": [
-        "英伟达、微软、OpenAI 与 Notion 筹建联盟推动 AI 智能体数据互通"
-      ],
-      "why": "都报道英伟达、微软、OpenAI 等组建 AI 智能体数据互通联盟"
-    },
     {
       "kept": "Claude API 新增 task_budget 参数，为智能体循环注入服务端 token 倒计时",
       "merged": [
         "Claude Platform 推出任务预算功能"
       ],
-      "why": "都报道 Claude 平台推出任务预算功能"
+      "why": "均为 Claude 平台推出任务预算功能"
     },
     {
-      "kept": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "kept": "蚂蚁数科开源决策模型LingDT",
       "merged": [
-        "Agentic OS: How AWS Quick runs and coordinates agents"
+        "蚂蚁数科基于 Ling-3.0-tiny 发布开源模型 LingDT-Decision-Fast-1.0"
       ],
-      "why": "都关于 AWS Quick 的 Agent 功能"
-    },
-    {
-      "kept": "Google 为 Gemini 4 新增 SSD 缓存，全局未命中次数减半",
-      "merged": [
-        "多位 X 用户猜测 Google 将推出 Nano Banana 3"
-      ],
-      "why": "都关于 Google Gemini/Nano Banana 相关功能与传闻"
-    },
-    {
-      "kept": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "merged": [
-        "Cohere's Transcribe 2 tops open-weight speech recognition be",
-        "Cohere 发布并开源语音识别模型 Transcribe 2"
-      ],
-      "why": "均为Cohere开源语音模型Transcribe 2发布"
+      "why": "均为蚂蚁数科开源 LingDT 决策模型"
     }
   ]
 }
