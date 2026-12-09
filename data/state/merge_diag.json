@@ -1,21 +1,49 @@
 {
-  "generated_at": "2026-12-08T20:14:15.168536+00:00",
+  "generated_at": "2026-12-09T04:13:24.336144+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 120,
-  "batches": 4,
-  "calls": 4,
-  "merged_groups": 1,
-  "merged_events": 1,
+  "input_events": 308,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 7,
+  "merged_events": 8,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 更新使用政策，禁止用 Claude 破解广泛使用的密码学",
+      "kept": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
       "merged": [
-        "Anthropic bans use of Claude to research vulnerabilities in "
+        "谷歌发布Nano Banana 3：精准生图和改稿，AI切入设计工作全流程 - 财联社"
       ],
-      "why": "均报道 Anthropic 禁止用 Claude 破解通用密码"
+      "why": "都是 Google 发布 Nano Banana 3"
+    },
+    {
+      "kept": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "merged": [
+        "Nothing’s Ear Note is a meeting recorder in a nice pair of h"
+      ],
+      "why": "都是 Nothing 发布 AI 录音耳机 Ear Note"
+    },
+    {
+      "kept": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+      "merged": [
+        "Google takes aim at Photoshop with its new Nano Banana 3 ima"
+      ],
+      "why": "都是谷歌发布 Nano Banana 3 图像模型"
+    },
+    {
+      "kept": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "merged": [
+        "2026-12-09 AI 日报 · 谷歌发布Nano Banana 3图像模型，Anthropic禁止Claude用于"
+      ],
+      "why": "都是 Anthropic 禁止 Claude 用于密码破译"
+    },
+    {
+      "kept": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "merged": [
+        "The New York Times 起诉 SpaceXSI，指控 Grok 侵权"
+      ],
+      "why": "均报道纽约时报起诉SpaceX旗下Grok侵权一事"
     }
   ]
 }
