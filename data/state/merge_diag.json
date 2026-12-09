@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-09T04:13:24.336144+00:00",
+  "generated_at": "2026-12-09T12:13:44.920324+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 308,
-  "batches": 9,
-  "calls": 9,
-  "merged_groups": 7,
-  "merged_events": 8,
-  "rejected_groups": 0,
+  "input_events": 387,
+  "batches": 11,
+  "calls": 11,
+  "merged_groups": 12,
+  "merged_events": 15,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
     {
-      "kept": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "kept": "Dario Amodei 回应加州 AI 安全法案并给出初步看法",
       "merged": [
-        "谷歌发布Nano Banana 3：精准生图和改稿，AI切入设计工作全流程 - 财联社"
+        "Dario Amodei 谈加州 AI 安全法案：欢迎立法，尚未表态"
       ],
-      "why": "都是 Google 发布 Nano Banana 3"
+      "why": "均为 Dario Amodei 回应加州 AI 安全法案"
     },
     {
-      "kept": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "kept": "SACR 分析：责任归属不清与安全检查流于表面，令企业修复速度落后 AI 攻击者数周",
       "merged": [
-        "Nothing’s Ear Note is a meeting recorder in a nice pair of h"
+        "Unclear ownership and superficial security checks leave comp"
       ],
-      "why": "都是 Nothing 发布 AI 录音耳机 Ear Note"
+      "why": "均为 SACR 关于企业安全滞后的报告"
     },
     {
-      "kept": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+      "kept": "NYT sues SpaceX over copyright infringement",
       "merged": [
-        "Google takes aim at Photoshop with its new Nano Banana 3 ima"
+        "New York Times sues SpaceX to stop Grok from stealing news i"
       ],
-      "why": "都是谷歌发布 Nano Banana 3 图像模型"
+      "why": "均为《纽约时报》起诉SpaceX侵犯版权/Grok的新闻"
     },
     {
-      "kept": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "kept": "What to expect from this week's Fed meeting",
       "merged": [
-        "2026-12-09 AI 日报 · 谷歌发布Nano Banana 3图像模型，Anthropic禁止Claude用于"
+        "Fed faces political pressure ahead of an expected rate rise"
       ],
-      "why": "都是 Anthropic 禁止 Claude 用于密码破译"
+      "why": "均为关于美联储近期会议及利率预期压力的报道"
     },
     {
-      "kept": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "kept": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
       "merged": [
-        "The New York Times 起诉 SpaceXSI，指控 Grok 侵权"
+        "中国信通院全球大模型测试结果公布 MiniMax M4是前10中唯一的国产大模型 - www.mrjjxw.com"
       ],
-      "why": "均报道纽约时报起诉SpaceX旗下Grok侵权一事"
+      "why": "均报道信通院大模型评测中MiniMax M4为唯一国产"
     }
   ]
 }

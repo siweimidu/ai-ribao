@@ -1648,13 +1648,13 @@
   }
  },
  "mksglu/context-mode": {
-  "fetched_at": "2026-10-28T01:10:18.405398+00:00",
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
   "data": {
    "full_name": "mksglu/context-mode",
-   "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and   enforces routing across 17 platforms via MCP + hooks.",
-   "stars": 32562,
-   "forks": 2254,
-   "language": "TypeScript",
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "stars": 35216,
+   "forks": 2429,
+   "language": "JavaScript",
    "license": "NOASSERTION",
    "topics": [
     "antigravity",
@@ -1665,14 +1665,14 @@
     "claude-code-skill"
    ],
    "created": "2026-02-23",
-   "pushed": "2026-10-28",
-   "contributors": 112,
-   "discussions": 0,
+   "pushed": "2026-12-09",
+   "contributors": 109,
+   "discussions": null,
    "languages": {
-    "TypeScript": 68.79415835291107,
-    "JavaScript": 28.098107739330953,
-    "HTML": 2.217164190436524,
-    "Shell": 0.8905697173214631
+    "JavaScript": 84.16619735462008,
+    "TypeScript": 11.97277618944838,
+    "HTML": 3.8467792715471485,
+    "Python": 0.01424718438439093
    }
   }
  },
@@ -5707,12 +5707,12 @@
   }
  },
  "ChromeDevTools/chrome-devtools-mcp": {
-  "fetched_at": "2026-12-08T12:13:17.462648+00:00",
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
   "data": {
    "full_name": "ChromeDevTools/chrome-devtools-mcp",
    "description": "Chrome DevTools for coding agents",
-   "stars": 61993,
-   "forks": 5246,
+   "stars": 62589,
+   "forks": 5275,
    "language": "TypeScript",
    "license": "Apache-2.0",
    "topics": [
@@ -5724,13 +5724,13 @@
     "mcp"
    ],
    "created": "2025-09-11",
-   "pushed": "2026-12-08",
-   "contributors": 188,
+   "pushed": "2026-12-09",
+   "contributors": 189,
    "discussions": null,
    "languages": {
-    "TypeScript": 98.42288260883775,
-    "JavaScript": 1.5679148953184365,
-    "HTML": 0.009202495843803817
+    "TypeScript": 98.43326793198932,
+    "JavaScript": 1.5575901706319384,
+    "HTML": 0.009141897378734307
    }
   }
  },
@@ -8887,26 +8887,26 @@
   }
  },
  "magnitudedev/magnitude": {
-  "fetched_at": "2026-12-08T12:13:17.462648+00:00",
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
   "data": {
    "full_name": "magnitudedev/magnitude",
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "stars": 12405,
-   "forks": 1042,
+   "stars": 14004,
+   "forks": 1180,
    "language": "Rust",
    "license": "Apache-2.0",
    "topics": [],
    "created": "2026-06-12",
-   "pushed": "2026-12-08",
-   "contributors": 19,
+   "pushed": "2026-12-09",
+   "contributors": 21,
    "discussions": null,
    "languages": {
-    "Rust": 70.81050938084273,
-    "TypeScript": 14.055667683717251,
-    "Python": 3.8883580909188757,
-    "Cuda": 3.5664332507808933,
-    "C++": 3.460295824160609,
-    "Metal": 1.7580707088733183
+    "Rust": 70.87620545196579,
+    "TypeScript": 14.063361142724812,
+    "Python": 3.862194796264395,
+    "Cuda": 3.5424360669249,
+    "C++": 3.437012799006465,
+    "Metal": 1.7462413143309048
    }
   }
  },
@@ -8986,12 +8986,12 @@
   }
  },
  "elastic/elasticsearch": {
-  "fetched_at": "2026-12-08T12:13:17.462648+00:00",
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
   "data": {
    "full_name": "elastic/elasticsearch",
    "description": "Free and Open Source, Distributed, RESTful Search Engine",
-   "stars": 79004,
-   "forks": 26145,
+   "stars": 79198,
+   "forks": 26182,
    "language": "Java",
    "license": "NOASSERTION",
    "topics": [
@@ -9000,16 +9000,16 @@
     "search-engine"
    ],
    "created": "2010-02-08",
-   "pushed": "2026-12-08",
+   "pushed": "2026-12-09",
    "contributors": 2593,
    "discussions": null,
    "languages": {
-    "Java": 96.14084186010525,
-    "C++": 3.1519565295735537,
-    "Groovy": 0.29596784165407014,
-    "StringTemplate": 0.1351280916209783,
-    "TypeScript": 0.11995209387363583,
-    "Shell": 0.08179433600034874
+    "Java": 96.15198497336203,
+    "C++": 3.144478296867542,
+    "Groovy": 0.2961467023237131,
+    "StringTemplate": 0.1320159193197836,
+    "TypeScript": 0.11966749931684421,
+    "Shell": 0.08152378404381008
    }
   }
  },
@@ -9164,12 +9164,12 @@
   }
  },
  "rancher/rancher": {
-  "fetched_at": "2026-12-08T12:13:17.462648+00:00",
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
   "data": {
    "full_name": "rancher/rancher",
    "description": "Complete container management platform",
-   "stars": 26137,
-   "forks": 3261,
+   "stars": 26298,
+   "forks": 3280,
    "language": "Go",
    "license": "Apache-2.0",
    "topics": [
@@ -9181,16 +9181,16 @@
     "rancher"
    ],
    "created": "2014-11-07",
-   "pushed": "2026-12-08",
+   "pushed": "2026-12-09",
    "contributors": 434,
    "discussions": null,
    "languages": {
-    "Go": 98.82381132916393,
-    "Shell": 0.9463524467995821,
-    "Dockerfile": 0.15299262299114702,
-    "Mustache": 0.04355010954091216,
-    "Makefile": 0.011547377529787314,
-    "Go Template": 0.011038019523460856
+    "Go": 98.82751832482242,
+    "Shell": 0.9433698263249329,
+    "Dockerfile": 0.15251043590392926,
+    "Mustache": 0.04341285259311304,
+    "Makefile": 0.011510983642113306,
+    "Go Template": 0.011003230980205551
    }
   }
  },
@@ -9226,12 +9226,12 @@
   }
  },
  "ruvnet/ruflo": {
-  "fetched_at": "2026-12-08T12:13:17.462648+00:00",
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
   "data": {
    "full_name": "ruvnet/ruflo",
    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-   "stars": 83185,
-   "forks": 9826,
+   "stars": 83626,
+   "forks": 9875,
    "language": "TypeScript",
    "license": "MIT",
    "topics": [
@@ -9243,16 +9243,16 @@
     "autonomous-agents"
    ],
    "created": "2025-06-02",
-   "pushed": "2026-12-08",
-   "contributors": 109,
+   "pushed": "2026-12-09",
+   "contributors": 110,
    "discussions": null,
    "languages": {
-    "TypeScript": 83.6828238937772,
-    "JavaScript": 11.87253227165229,
-    "Shell": 2.5654959300936726,
-    "Svelte": 0.8304043593268803,
-    "Rust": 0.6085907748985848,
-    "PLpgSQL": 0.2538977136630757
+    "TypeScript": 83.69277795726039,
+    "JavaScript": 11.864900339523206,
+    "Shell": 2.5643817574916894,
+    "Svelte": 0.8298705566329757,
+    "Rust": 0.608199558990964,
+    "PLpgSQL": 0.2537345024732411
    }
   }
  },
@@ -9313,6 +9313,149 @@
     "Shell": 0.32272144383520096,
     "C++": 0.16696269727707083,
     "Dockerfile": 0.058546210993024234
+   }
+  }
+ },
+ "PurpleDoubleD/locally-uncensored": {
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
+  "data": {
+   "full_name": "PurpleDoubleD/locally-uncensored",
+   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "stars": 5752,
+   "forks": 904,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "topics": [
+    "agent",
+    "ai-chat",
+    "ai-studio",
+    "all-in-one",
+    "coding-agent",
+    "desktop-app"
+   ],
+   "created": "2026-03-24",
+   "pushed": "2026-12-09",
+   "contributors": 11,
+   "discussions": null,
+   "languages": {
+    "TypeScript": 74.36109698192503,
+    "Rust": 19.3792751225016,
+    "JavaScript": 2.932921649745916,
+    "Python": 0.9281371384919385,
+    "Shell": 0.7668962921361188,
+    "CSS": 0.7212637666401436
+   }
+  }
+ },
+ "XiaomingX/ai-money-maker-handbook": {
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
+  "data": {
+   "full_name": "XiaomingX/ai-money-maker-handbook",
+   "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+   "stars": 9317,
+   "forks": 864,
+   "language": "CSS",
+   "license": "Apache-2.0",
+   "topics": [
+    "awesome",
+    "jobleap"
+   ],
+   "created": "2024-11-12",
+   "pushed": "2026-12-09",
+   "contributors": 2,
+   "discussions": null,
+   "languages": {
+    "CSS": 100.0
+   }
+  }
+ },
+ "ethanplusai/sellbird": {
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
+  "data": {
+   "full_name": "ethanplusai/sellbird",
+   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "stars": 9360,
+   "forks": 1967,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "topics": [
+    "ai-agent",
+    "autonomous-agent",
+    "claude",
+    "claude-code",
+    "codex",
+    "cold-email"
+   ],
+   "created": "2026-03-12",
+   "pushed": "2026-12-09",
+   "contributors": 32,
+   "discussions": null,
+   "languages": {
+    "Python": 86.80354823685103,
+    "JavaScript": 8.22134127670358,
+    "CSS": 3.2332316947981328,
+    "HTML": 1.682373907014232,
+    "Dockerfile": 0.05950488463302779
+   }
+  }
+ },
+ "hindsightai/hindsight": {
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
+  "data": {
+   "full_name": "hindsightai/hindsight",
+   "description": "Hindsight: Agent Memory That Learns",
+   "stars": 66947,
+   "forks": 7886,
+   "language": "Python",
+   "license": "MIT",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai-memory",
+    "memory"
+   ],
+   "created": "2025-10-30",
+   "pushed": "2026-12-09",
+   "contributors": 291,
+   "discussions": null,
+   "languages": {
+    "Python": 69.60908854781414,
+    "TypeScript": 16.84393619056973,
+    "MDX": 9.444262561043722,
+    "Rust": 1.6197121942537924,
+    "Shell": 0.9768270198496163,
+    "JavaScript": 0.5526267793550147
+   }
+  }
+ },
+ "langbot-app/LangBot": {
+  "fetched_at": "2026-12-09T12:13:44.960854+00:00",
+  "data": {
+   "full_name": "langbot-app/LangBot",
+   "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+   "stars": 20277,
+   "forks": 1923,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "topics": [
+    "agent",
+    "coze",
+    "deepseek",
+    "dify",
+    "dingtalk",
+    "discord"
+   ],
+   "created": "2022-12-07",
+   "pushed": "2026-12-09",
+   "contributors": 134,
+   "discussions": null,
+   "languages": {
+    "Python": 75.16574127623149,
+    "TypeScript": 21.798213495543052,
+    "JavaScript": 2.1118631383574935,
+    "HTML": 0.722082023498513,
+    "Shell": 0.08674210750077356,
+    "CSS": 0.08547051093637117
    }
   }
  }
