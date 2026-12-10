@@ -1,50 +1,42 @@
 {
-  "generated_at": "2026-12-10T08:43:56.839021+00:00",
+  "generated_at": "2026-12-10T12:28:25.850913+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 346,
-  "batches": 10,
-  "calls": 10,
-  "merged_groups": 10,
-  "merged_events": 14,
-  "rejected_groups": 2,
+  "input_events": 395,
+  "batches": 12,
+  "calls": 12,
+  "merged_groups": 4,
+  "merged_events": 4,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
     {
-      "kept": "Nvidia just filed its delayed quarterly financial report",
+      "kept": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
       "merged": [
-        "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
-        "NVIDIA 披露因 Megaspeed 遭传票"
+        "Claude 推出 Explore 页面，支持查找和制作 Artifacts"
       ],
-      "why": "均涉及英伟达10-Q补交及出口合规/走私调查披露"
+      "why": "都是 Claude 推出 Explore/Artifacts 功能"
     },
     {
-      "kept": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
+      "kept": "AI写一封邮件耗掉一瓶水？OpenAI发布首份AI能耗报告 - 21财经",
       "merged": [
-        "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同"
+        "OpenAI tries to settle the AI water debate"
       ],
-      "why": "同一作者开源Agent Cast Skill协同工具"
+      "why": "都是 OpenAI 发布 AI 能耗/用水报告"
     },
     {
-      "kept": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
+      "kept": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
       "merged": [
-        "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低 9.3%"
+        "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目 - 雷峰网"
       ],
-      "why": "OpenAI与马自达合作优化汽车设计"
+      "why": "都是蚂蚁数科扩容 AI 生态"
     },
     {
-      "kept": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Ret",
+      "kept": "给酒店配智能店长，飞猪上线“AI旗舰店” - 大河财立方",
       "merged": [
-        "Meta 的 Muse AI 智能体登陆台湾"
+        "飞猪推出“AI旗舰店”：帮商家盯市场、管投放、做服务 - 华龙网"
       ],
-      "why": "Meta Muse AI智能体相关进展"
-    },
-    {
-      "kept": "AI Infra 的下一场效率革命：从极致优化到自我进化",
-      "merged": [
-        "AI Infra 的下一场效率革命：从极致优化到自我进化 - InfoQ.cn"
-      ],
-      "why": "完全相同的标题，来源不同但内容一致"
+      "why": "均为飞猪上线“AI旗舰店”功能的报道"
     }
   ]
 }
