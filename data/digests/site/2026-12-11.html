@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="claude-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google发布两款Gemini语音转写模型 · AI 日报</title>
+<meta name="description" content="Google发布Gemini Transcribe Live 1和Gemini Transcribe 1两款语音转写模型">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0065fd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1530 1530'%3E%3Cstyle%3E:root{color-scheme:light dark}rect{fill:%23FEFEFE}g{fill:%23231A15}@media(prefers-color-scheme:dark){rect{fill:%230B0D10}g{fill:%23F2F4F7}}%3C/style%3E%3Crect width='1530' height='1530' rx='765'/%3E%3Cg transform='translate(765 765) scale(2.65) translate(-765 -765)'%3E%3Cpath fill-rule='evenodd' d='M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z'/%3E%3Cpath d='M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://siweimidu.github.io/ai-ribao/2026-12-11.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google发布两款Gemini语音转写模型">
+<meta property="og:description" content="Google发布Gemini Transcribe Live 1和Gemini Transcribe 1两款语音转写模型">
+<link rel="image_src" href="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea6f79233b80a6b-m001-904182d7.webp">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea6f79233b80a6b-m001-904182d7.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="AI 日报" href="feed/zh.xml">
+<link rel="alternate" type="application/feed+json" title="AI 日报" href="feed/zh.json">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
+  <!-- Theme read before first paint.
+       `motion.js` is deferred, so it runs after the document parses -- which means the
+       browser has already painted the default light theme and then repaints with the saved
+       one. That repaint is the flash seen on every navigation. This inline block runs while
+       the head is still parsing, so the attribute is set before anything is drawn. It is
+       intentionally duplicated by motion.js (which owns the UI); here it only needs to be
+       fast and to survive JS being disabled afterwards. -->
+  <script>(function(){try{var t=localStorage.getItem('aidaily-theme');if(t&&t!=='auto'&&t!=='default'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<div class="shell">
+      <aside class="rail" aria-label="站点导航">
+        <button class="rail__grip" type="button" data-resize="rail"
+                aria-label="拖动调整左栏宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <div class="rail__head">
+          <a class="rail__brand" href="index.html">
+            <span class="rail__mark" aria-hidden="true"><svg viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(9 9) scale(0.0314) translate(-765 -765)" fill="currentColor"><path fill-rule="evenodd" d="M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z"/><path d="M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z"/></g></svg></span>
+            <span>AI 日报</span>
+          </a>
+          <button class="rail__toggle rail__item" type="button" aria-expanded="false"
+                  aria-controls="rail-body" style="width:auto">
+            <span class="sr">展开导航</span>
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+
+        <div class="rail__body" id="rail-body">
+          <!-- 1. 搜索往期内容 -->
+          <div class="rail__group">
+            <button class="rail__item" type="button" data-open-search>
+              <span>搜索往期内容</span>
+            </button>
+          </div>
+
+          <!-- 2. 首页 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <a class="rail__item" href="index.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 9 3l6 5.5V15H3z"/><path d="M7.5 15v-4h3v4"/></svg><span>首页</span></a>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 3. 日历 -->
+          <div class="cal" aria-label="按日期浏览">
+            <div class="cal__head">
+              <span class="cal__month">—</span>
+              <span class="cal__nav">
+                <button type="button" data-nav="prev" aria-label="上个月">‹</button>
+                <button type="button" data-nav="next" aria-label="下个月">›</button>
+              </span>
+            </div>
+            <div class="cal__grid" role="grid">
+              <span class="cal__dow">日</span><span class="cal__dow">一</span>
+              <span class="cal__dow">二</span><span class="cal__dow">三</span>
+              <span class="cal__dow">四</span><span class="cal__dow">五</span>
+              <span class="cal__dow">六</span>
+            </div>
+            <div class="cal__legend">
+              <span><i data-k="today"></i>今天</span>
+              <span><i data-k="has"></i>有日报</span>
+            </div>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 4. Tibo 重置监控 -->
+          <div class="rail__group">
+            <a class="rail__item" href="tibo.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5V9l2.5 1.5"/></svg><span>Tibo 重置监控</span></a>
+            <a class="rail__item" href="leaderboard.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15V9"/><path d="M7.5 15V5"/><path d="M12 15V7.5"/><path d="M16 15H2"/></svg><span>模型榜</span></a>
+          </div>
+
+          <!-- 微信公众号：暂无账号，先不放入口。留一个不能用的按钮比没有更糟。 -->
+
+          <!-- 6. 订阅 RSS -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>订阅 RSS</span></summary>
+              <div class="rail__sub rail__sub--rss" role="menu">
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.xml">
+                  <span class="rail__btn-k">RSS</span>复制订阅地址
+                </button>
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.json">
+                  <span class="rail__btn-k">JSON</span>复制订阅地址
+                </button>
+                <p class="rail__fine">
+                  或在浏览器中查看
+                  <a href="feed/zh.xml">RSS</a>
+                  <a href="feed/zh.json">JSON</a>
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- 7. 主题 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item">
+                <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M9 3v12"/><path d="M9 3a6 6 0 0 1 0 12"/></svg><span>主题</span>
+                <span class="rail__hint" data-theme-summary>自动</span>
+              </summary>
+              <div class="rail__sub" role="menu"><button type="button" data-theme-choice="claude-light" aria-checked="false">Claude 亮色</button><button type="button" data-theme-choice="claude-dark" aria-checked="false">Claude 暗色</button><button type="button" data-theme-choice="light" aria-checked="false">标准亮色</button><button type="button" data-theme-choice="dark" aria-checked="false">标准暗色</button><button type="button" data-theme-choice="cinnabar" aria-checked="false">宣纸朱砂</button><button type="button" data-theme-choice="indigo" aria-checked="false">冷白靛紫</button><button type="button" data-theme-choice="midnight" aria-checked="false">深蓝冷青</button></div>
+            </details>
+          </div>
+
+          <!-- 8. 下载 markdown（仅在有具体日期的页面上显示）
+               首页的 rail 用的是最新一期，在这里放下载按钮等于让读者先猜自己要看哪一天。
+               先把日期选出来，日期页再给出那一天的 markdown。 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)"><a class="rail__item" href="2026-12-11.md" download><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8"/><path d="M5.5 8 9 11.5 12.5 8"/><path d="M3.5 13.5h11"/></svg><span>下载 Markdown</span></a></div>
+
+          <hr class="rail__sep">
+
+          <div class="rail__group">
+            <a class="rail__item" href="sources.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>信息源</span></a>
+            <a class="rail__item" href="https://github.com/siweimidu/ai-ribao" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5a6.5 6.5 0 0 0-2 12.7c-.1-.5-.1-1.2 0-1.7.2-.8 1.4-5 1.4-5s-.3-.7-.3-1.7c0-1.6.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.8-.3 1 .5 1.9 1.6 1.9 1.9 0 3.3-2.5 3.3-5.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.1 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4C5.3 3.4 7.5 2.5 9 2.5z"/></svg><span>源码与说明</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+  <main class="content" id="main">
+    <header class="issue__head">
+      <p class="issue__date enter">2026-12-11　第 59 期</p>
+      <h1 class="issue__title enter">Google发布两款Gemini语音转写模型</h1>
+      <p class="issue__lead enter">Google发布Gemini Transcribe Live 1和Gemini Transcribe 1两款语音转写模型</p>
+      <div class="stats enter"><div><b class="count-up" data-to="45">45</b><span>事件</span></div><div><b class="count-up" data-to="36">36</b><span>有内容的源</span></div><div><b class="count-up" data-to="19">19</b><span>多源验证</span></div><div><b class="count-up" data-to="28">28</b><span>头条覆盖来源</span></div></div>
+    </header>
+
+    
+
+          <section class="section overview" id="overview">
+        <h2 class="section__title">概览<span class="section__count">今日要闻</span></h2>
+        <ol class="ov"><li><a href="#e-ea6f79233b80a6b"><span class="ov__no">01</span><span><b>Google发布两款Gemini语音转写模型</b><span class="ov__detail">Google发布Gemini Transcribe Live 1和Gemini Transcribe 1两款语音转写模型</span></span></a></li><li><a href="#e-e4844e5354c432c"><span class="ov__no">02</span><span><b>Gemini App 上线 70 多个互联应用</b><span class="ov__detail">Gemini App 已上线 70 多个互联应用。</span></span></a></li><li><a href="#e-e394e12c8267baf"><span class="ov__no">03</span><span><b>Microsoft 发布 MAI Code 2.1 并在 AA 榜单达第 6 名</b><span class="ov__detail">Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53。</span></span></a></li><li><a href="#e-e4cbd380543ed07"><span class="ov__no">04</span><span><b>英国法院裁定模型权重不构成侵权副本</b><span class="ov__detail">英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉</span></span></a></li><li><a href="#e-e11ad98e487c837"><span class="ov__no">05</span><span><b>Google 发布 Gemini Transcribe 1 系列语音转文字模型</b><span class="ov__detail">Google 发布了 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款新模型</span></span></a></li><li><a href="#e-e23a5f4c07ad434"><span class="ov__no">06</span><span><b>美国众议院两党议员提出开源平台用户登记法案</b><span class="ov__detail">美国众议院两党议员提出了一项新法案。</span></span></a></li><li><a href="#e-e5dde636f2e0b04"><span class="ov__no">07</span><span><b>Claude 记忆机制更新为独立主题列表</b><span class="ov__detail">Claude 不再保留一整段长摘要作为记忆</span></span></a></li><li><a href="#e-ee6dc002cf91fc4"><span class="ov__no">08</span><span><b>企业客户可轻松切换模型，但持续选择 Anthropic</b><span class="ov__detail">Block 和 Visa 等企业表示，借助被称为 harness 的软件，切换用于处理白领任务的 AI 模型变得前所未有的容易</span></span></a></li></ol>
+        <p class="ov__foot">今日共 45 条事件，
+        其中 19 条经多个独立来源交叉验证。下面是完整列表。</p>
+      </section>
+
+    
+
+      <section class="section" id="all">
+        <h2 class="section__title">全部消息<span class="section__count">45 条</span></h2>
+        <ol class="stream">
+        <li class="item" id="e-ea6f79233b80a6b">
+          <div class="item__head"><span class="item__no">01</span><h3 class="item__title"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google发布两款Gemini语音转写模型</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea6f79233b80a6b-m001-904182d7.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea6f79233b80a6b-m001-904182d7.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>3 个独立来源</span>
+            <span>12-11 01:00</span>
+            <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">blog.google</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Google发布Gemini Transcribe Live 1和Gemini Transcribe 1两款语音转写模型</li><li data-kind="fact">这两款模型是首个采用新命名体系的Gemini Audio模型</li><li data-kind="fact">Gemini Transcribe 1的音频转录速度为145倍实时</li><li data-kind="fact">Gemini Transcribe 1每1000分钟的收费为3.20美元</li><li data-kind="fact">Gemini Transcribe 1的价格比Gemini 3.5 Transcribe低36%</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">与Gemini 3.5 Transcribe相比，Gemini Transcribe 1在转录速度和错误率上均有提升</li><li data-kind="inference">MAI-Transcribe-2、MAI-Transcribe-2.5、Grok Voice Transcribe 2.0和Zoom Scribe V2.1 Pro的转录速度均快于Gemini Transcribe 1</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">Gemini Transcribe 1在AA-AgentTalk数据集上的错误率排名第5，但该排名是基于哪些模型或基准进行的并未说明</li><li data-kind="uncertain">材料未提供Gemini Transcribe Live 1的速度、价格及错误率等具体技术参数</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e4844e5354c432c">
+          <div class="item__head"><span class="item__no">02</span><h3 class="item__title"><a href="https://aihot.news/items/ylmk5zthxqu03voju2cmyfu2s" target="_blank" rel="noopener noreferrer">Gemini App 上线 70 多个互联应用</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 03:54</span>
+            <a href="https://aihot.news/items/ylmk5zthxqu03voju2cmyfu2s" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Gemini App 已上线 70 多个互联应用。</li><li data-kind="fact">用户可在同一处处理日常待办，涵盖日历管理、会议纪要、找房及比价买药。</li><li data-kind="fact">用户可在 Gemini 设置中连接常用应用。</li><li data-kind="fact">用户也可在聊天中通过 @ 提及来调用应用。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该功能旨在整合分散的日常工具以提升效率。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">具体支持的全部 70 多个应用名单未在材料中列明。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e394e12c8267baf">
+          <div class="item__head"><span class="item__no">03</span><h3 class="item__title"><a href="https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h" target="_blank" rel="noopener noreferrer">Microsoft 发布 MAI Code 2.1 并在 AA 榜单达第 6 名</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:12</span>
+            <a href="https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53。</li><li data-kind="fact">MAI Code 2.1 在该榜单排名第 6。</li><li data-kind="fact">MAI Code 2.1 与 GPT 6.2 Astra 在 Artificial Analysis Coding Agent Index 得分相同。</li><li data-kind="fact">MAI Code 2.1 的每任务成本约为 GPT 6.2 Astra 的 1/10。</li><li data-kind="fact">MAI Code 2.1 相比 MAI Code 2 提升 14 分。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Microsoft 意在通过降低单位任务成本来提升 MAI Code 2.1 的市场竞争力。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">“即将”开放的具体时间未明确。</li><li data-kind="uncertain">GPT 6.2 Astra 的具体每任务成本数值未给出，仅提及比例。</li><li data-kind="uncertain">Artificial Analysis Coding Agent Index 的具体测试标准或构成未在材料中详述。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e4cbd380543ed07">
+          <div class="item__head"><span class="item__no">04</span><h3 class="item__title"><a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/" target="_blank" rel="noopener noreferrer">英国法院裁定模型权重不构成侵权副本</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e4cbd380543ed07-m001-d47bd5a9.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e4cbd380543ed07-m001-d47bd5a9.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 03:01</span>
+            <a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/" target="_blank" rel="noopener noreferrer">the-decoder.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉</li><li data-kind="fact">法院认定 Stable Diffusion 导入英国的模型权重不属于侵权副本</li><li data-kind="fact">法院指出 1988 年版权法的进口与分发条款一般只适用于实体物</li><li data-kind="fact">法院认定模型本身既不含完整照片也不含其实质性部分</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该裁定表明模型权重在法律上可能被视作不同于原始训练数据的独立实体</li><li data-kind="inference">法院的判决侧重于模型权重本身的内容属性，而非训练过程中的版权使用行为</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">如果模型被证明存储了受版权作品，法院尚未给出明确的处理结果</li><li data-kind="uncertain">如果模型预装在设备上进口，法院尚未给出明确的处理结果</li><li data-kind="uncertain">该裁定对其他地区版权法律的具体影响未在材料中说明</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e11ad98e487c837">
+          <div class="item__head"><span class="item__no">05</span><h3 class="item__title"><a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" target="_blank" rel="noopener noreferrer">Google 发布 Gemini Transcribe 1 系列语音转文字模型</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e11ad98e487c837-m001-247e48ae.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e11ad98e487c837-m001-247e48ae.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>3 个独立来源</span>
+            <span>12-11 02:01</span>
+            <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" target="_blank" rel="noopener noreferrer">techcrunch.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Google 发布了 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两款新模型</li><li data-kind="fact">Gemini Transcribe 1 接替 Gemini 3.5 Transcribe，Gemini Transcribe Live 1 接替 Gemini 3.5 Transcribe Live</li><li data-kind="fact">Gemini Transcribe Live 1 面向实时语音智能体与电话通话场景</li><li data-kind="fact">Gemini Transcribe 1 面向最长 8 小时的录音场景</li><li data-kind="fact">Gemini Transcribe 1 可返回词级时间戳</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">新模型在实时处理长音频或通话时，可能比旧版模型具备更高的转写精度</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">新模型在 Voice Arena 榜单以外的其他 Benchmark 上的具体表现未提及</li><li data-kind="uncertain">两款新模型的具体定价及发布地区未详细说明</li><li data-kind="uncertain">除转文字外，新模型是否集成其他语音处理能力未明确</li></ul></div></div>
+          <div class="item__links"><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model" target="_blank" rel="noopener noreferrer">theverge.com</a></div>
+        </li>
+        <li class="item" id="e-e23a5f4c07ad434">
+          <div class="item__head"><span class="item__no">06</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFhJVFlWLXEzQjlsbWJtNzRGZndLZlBkQm5UTDhKaXpWUWdDZFhBcEkwSTNQVkQzaDNfdmRUenFkSnMyOUdKRFBPQ1p0UjdubnF2WUhXTGVWbUJWeHBWbjRjNVFqaFREcWowVTh4SGx2Smx6eGNBVkZPNDdmYmpOUzE0em9rOEtQVkV3bjdLS0NSRmV4V2hFMkVGTDFTejVTSkHSAaQBQVVfeXFMT2J2N19sRFhRVGZ4YkF5RkZVR0pNaXNnbDFXOXNTeEZIeG5YQ21EOWxzYXY0V3VjeGFXcXNneTE2ZDhobVlpSTd0Yzk3SUFvR1dqNDlwODNMSjFjSXdLVnV2ZWdRNVpLSElDTDJPSGdEMGdYb1hheDJoaGs3RE41NTJUdWxWajdTNXkyLTc0YV85bUsxZ01EUW5FOEg5bVlsZmw1UUo?oc=5" target="_blank" rel="noopener noreferrer">美国众议院两党议员提出开源平台用户登记法案</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:03</span>
+            <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFhJVFlWLXEzQjlsbWJtNzRGZndLZlBkQm5UTDhKaXpWUWdDZFhBcEkwSTNQVkQzaDNfdmRUenFkSnMyOUdKRFBPQ1p0UjdubnF2WUhXTGVWbUJWeHBWbjRjNVFqaFREcWowVTh4SGx2Smx6eGNBVkZPNDdmYmpOUzE0em9rOEtQVkV3bjdLS0NSRmV4V2hFMkVGTDFTejVTSkHSAaQBQVVfeXFMT2J2N19sRFhRVGZ4YkF5RkZVR0pNaXNnbDFXOXNTeEZIeG5YQ21EOWxzYXY0V3VjeGFXcXNneTE2ZDhobVlpSTd0Yzk3SUFvR1dqNDlwODNMSjFjSXdLVnV2ZWdRNVpLSElDTDJPSGdEMGdYb1hheDJoaGs3RE41NTJUdWxWajdTNXkyLTc0YV85bUsxZ01EUW5FOEg5bVlsZmw1UUo?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">美国众议院两党议员提出了一项新法案。</li><li data-kind="fact">该法案要求开源平台对使用中国开发人工智能工具的用户进行登记注册。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该法案旨在加强针对使用中国开发人工智能工具用户的监管或识别。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">法案是否通过众议院审议尚不明确。</li><li data-kind="uncertain">法案中关于“中国开发人工智能工具”的具体定义和范围尚不明确。</li><li data-kind="uncertain">开源平台实施该登记制度的具体技术方式和合规细节尚不明确。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e5dde636f2e0b04">
+          <div class="item__head"><span class="item__no">07</span><h3 class="item__title"><a href="https://aihot.news/items/qz3gb8fem83dzdfgmdx0s2dvo" target="_blank" rel="noopener noreferrer">Claude 记忆机制更新为独立主题列表</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:30</span>
+            <a href="https://aihot.news/items/qz3gb8fem83dzdfgmdx0s2dvo" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Claude 不再保留一整段长摘要作为记忆</li><li data-kind="fact">Claude 的记忆现在由一组独立主题构成</li><li data-kind="fact">这些记忆主题会在对话过程中更新</li><li data-kind="fact">用户可以打开、编辑或删除任意一条记忆主题</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">用户现在可以通过直接编辑单个条目来更精细地控制记忆内容</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">旧版长摘要记忆在新机制下如何处理或迁移未说明</li><li data-kind="uncertain">记忆主题的具体数量上限或存储策略未提及</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee6dc002cf91fc4">
+          <div class="item__head"><span class="item__no">08</span><h3 class="item__title"><a href="https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway" target="_blank" rel="noopener noreferrer">企业客户可轻松切换模型，但持续选择 Anthropic</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 03:45</span>
+            <a href="https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway" target="_blank" rel="noopener noreferrer">theinformation.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Block 和 Visa 等企业表示，借助被称为 harness 的软件，切换用于处理白领任务的 AI 模型变得前所未有的容易</li><li data-kind="fact">两家追踪企业此类使用的公司称，尽管切换容易，但 Anthropic 的份额上个月反而上升</li><li data-kind="fact">Anthropic 的价格通常高于 OpenAI 等闭源竞争对手，也高于开放权重模型</li><li data-kind="fact">Harness 是向 AI 模型提供工具（如 GitHub 和 Slack 访问权限）、输入用户偏好上下文并执行操作的工具</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">尽管价格较高，Anthropic 模型的使用份额上升意味着其成本效益正在提升</li><li data-kind="inference">模型切换的便捷性并未阻碍 Anthropic 的市场份额增长</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中提到的“两家追踪企业此类使用的公司”具体名称未列出</li><li data-kind="uncertain">材料未明确说明 Anthropic 具体提高了多少份额，仅提到份额上升</li><li data-kind="uncertain">材料中关于 Anthropic 价格高于 OpenAI 和开放权重模型的比较具体幅度未提供</li><li data-kind="uncertain">Harness 软件具体执行操作的内容在材料中被截断，不完整</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e12d4f852e8426e">
+          <div class="item__head"><span class="item__no">09</span><h3 class="item__title"><a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/" target="_blank" rel="noopener noreferrer">Adobe 宣布集成 Meta 的 Muse AI agent</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e12d4f852e8426e-m001-2c0a5327.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e12d4f852e8426e-m001-2c0a5327.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-11 03:45</span>
+            <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/" target="_blank" rel="noopener noreferrer">techcrunch.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Adobe 宣布集成 Meta 的 Muse AI agent</li><li data-kind="fact">Muse 将连接到 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk</li><li data-kind="fact">Muse 此前已支持与 Shopify 和 Slack 等数十款商业应用集成</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">此次集成允许用户在 AI 工作流中调用 Photoshop 等 Adobe 产品功能</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">集成后具体支持哪些 Adobe 产品功能未详细说明</li><li data-kind="uncertain">新集成的平台何时正式全面可用未提及</li></ul></div></div>
+          <div class="item__links"><a href="https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/" target="_blank" rel="noopener noreferrer">engadget.com</a></div>
+        </li>
+        <li class="item" id="e-e0cae4b40a3cb36">
+          <div class="item__head"><span class="item__no">10</span><h3 class="item__title"><a href="https://aihot.news/items/zqotimsbc5amy87ip95aabxiy" target="_blank" rel="noopener noreferrer">音乐公司起诉 Dario Amodei 涉嫌盗版主谋</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:56</span>
+            <a href="https://aihot.news/items/zqotimsbc5amy87ip95aabxiy" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">音乐行业主要公司本周对 Anthropic 提起的诉讼指控 Dario Amodei 在 OpenAI 和 Anthropic 任职期间批准并指导从 LibGen 等盗版网站批量下载受版权保护的数据用于模型训练</li><li data-kind="fact">诉讼称其内部团队曾认定此举公然违反版权</li><li data-kind="fact">Anthropic 目前估值接近 2 万亿美元</li><li data-kind="fact">Anthropic 上市后股价上涨 22%</li><li data-kind="fact">Dario Amodei 是时代周刊年度人物</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">诉讼将 Dario Amodei 个人列为主要责任人，而非仅针对公司实体</li><li data-kind="inference">在诉讼进行中，Anthropic 的商业价值（估值与股价）呈现正向增长</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供法院是否受理或开庭的具体信息</li><li data-kind="uncertain">材料中提到的 LibGen 等盗版网站是否完整列出了所有被指控的来源</li><li data-kind="uncertain">内部团队认定违规的具体时间点未明确</li><li data-kind="uncertain">Dario Amodei 本人对诉讼的回应或立场未在材料中体现</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eabfdc93b549f81">
+          <div class="item__head"><span class="item__no">11</span><h3 class="item__title"><a href="https://aihot.news/items/k681e3rfeiz5ydrklx18zvn0z" target="_blank" rel="noopener noreferrer">Google 智能眼镜联合 Warby Parker 与 Gentle Monster 开售</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:29</span>
+            <a href="https://aihot.news/items/k681e3rfeiz5ydrklx18zvn0z" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Google Labs 副总裁 Josh Woodward 宣布 Google 智能眼镜正式上市。</li><li data-kind="fact">该产品提供多种款式和镜片选择。</li><li data-kind="fact">消费者可在超过 360 家 Warby Parker 门店、部分 Gentle Monster 门店及 Google 门店体验该产品。</li><li data-kind="fact">消费者可通过 Warby Parker 与 Gentle Monster 官网订购该产品。</li><li data-kind="fact">该产品由 Google、Samsung、Gentle Monster 和 Warby Parker 合作完成。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Google 智能眼镜的市场销售渠道覆盖了线下体验店与线上官网多种渠道。</li><li data-kind="inference">Samsung 的参与表明其可能负责硬件制造或供应链环节，尽管材料未明确具体分工。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">Google 门店中具体有多少家提供该智能眼镜的体验服务未明确说明。</li><li data-kind="uncertain">Warby Parker 与 Gentle Monster 官网订购是否支持非眼镜类周边配件未知。</li><li data-kind="uncertain">Samsung 在合作中的具体角色（如硬件生产、芯片供应等）未在材料中详细说明。</li><li data-kind="uncertain">“更多款式”具体指设计、颜色还是功能升级未作界定。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e82abf3252ed028">
+          <div class="item__head"><span class="item__no">12</span><h3 class="item__title"><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" target="_blank" rel="noopener noreferrer">Nemotron 模型开放数据</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e82abf3252ed028-m001-c27f2175.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e82abf3252ed028-m001-c27f2175.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-11 03:15</span>
+            <a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" target="_blank" rel="noopener noreferrer">huggingface.co</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Hugging Face 博客发布了关于 Nemotron 模型开放数据的文章</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未包含具体的开放数据集名称或技术细节</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e531560dbb83c54">
+          <div class="item__head"><span class="item__no">13</span><h3 class="item__title"><a href="https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">Nano Banana 3 跑分不及 GPT Image 2.6，但实测生产力更强</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e531560dbb83c54-m001-0f63b59c.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e531560dbb83c54-m001-0f63b59c.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:41</span>
+            <a href="https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">infoq.cn</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Nano Banana 3 的跑分低于 GPT Image 2.6。</li><li data-kind="fact">有网友对 Nano Banana 3 进行了实测。</li><li data-kind="fact">网友在实测中发现 Nano Banana 3 更具生产力。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">跑分高低与生产力表现并非完全正相关。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">“网友”的具体身份或数量未知。</li><li data-kind="uncertain">“生产力”的具体评估标准和维度未说明。</li><li data-kind="uncertain">实测的具体场景或任务内容未提供。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e30b567bd387752">
+          <div class="item__head"><span class="item__no">14</span><h3 class="item__title"><a href="https://aihot.news/items/e5in2wzfu4ymjk2o2ide1sbwq" target="_blank" rel="noopener noreferrer">Perplexity 在 Agent API 中新增无头浏览器工具</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:26</span>
+            <a href="https://aihot.news/items/e5in2wzfu4ymjk2o2ide1sbwq" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Perplexity 基于 Chromium 构建了一个定制无头浏览器，并将其作为工具加入 Agent API。</li><li data-kind="fact">该工具允许智能体访问网页搜索和抓取遗漏的页面，例如选择产品配置查看价格、提交表单或展开折叠区域。</li><li data-kind="fact">Perplexity 在 Agent API 中推出浏览器工具，并发布了相关的基准测试博客文章。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">新增无头浏览器工具旨在弥补传统网页搜索和抓取技术的不足，使智能体能够处理需要交互操作的网页内容。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">基准测试博客文章中具体的测试数据或性能指标未在材料中详细说明。</li><li data-kind="uncertain">该无头浏览器工具目前是否已对所有 API 用户开放或仅处于特定测试阶段未明确。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eadb885f6770c14">
+          <div class="item__head"><span class="item__no">15</span><h3 class="item__title"><a href="https://developer.chrome.com/blog/css-wrapped-2026" target="_blank" rel="noopener noreferrer">两院法案要求 Open-weight AI 实施 KYC 并禁止权重发布</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eadb885f6770c14-m001-bcd3b5b1.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eadb885f6770c14-m001-bcd3b5b1.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-11 02:25</span>
+            <a href="https://developer.chrome.com/blog/css-wrapped-2026" target="_blank" rel="noopener noreferrer">developer.chrome.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">两项众议院法案针对 Open-weight AI。</li><li data-kind="fact">法案要求实施 KYC 检查。</li><li data-kind="fact">法案包含禁止发布权重的规定。</li><li data-kind="fact">该事件在 Hacker News 上获得了 58 点及 21 条评论。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">相关立法正试图通过身份验证和限制模型分发来控制 Open-weight AI 的普及。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">法案目前的具体立法进度及是否通过尚不清楚。</li><li data-kind="uncertain">该法案对现有 Open-weight AI 项目具体产生的影响范围未明确。</li></ul></div></div>
+          <div class="item__links"><a href="https://maccus.fr/en/deepseek-ipo-250-billion/" target="_blank" rel="noopener noreferrer">maccus.fr</a><a href="https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf" target="_blank" rel="noopener noreferrer">spaf.cerias.purdue.edu</a><a href="https://twitter.com/superalesha/status/2130956967006908910" target="_blank" rel="noopener noreferrer">twitter.com</a><a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care" target="_blank" rel="noopener noreferrer">berkeleyside.org</a><details class="item__more"><summary>另有 1 家其他来源</summary><ul><li><a href="https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165" target="_blank" rel="noopener noreferrer">theregister.com</a></li></ul></details></div>
+        </li>
+        <li class="item" id="e-e7db67107941c50">
+          <div class="item__head"><span class="item__no">16</span><h3 class="item__title"><a href="https://aihot.news/items/lsekvuq4p70r9anat2iyjdhwd" target="_blank" rel="noopener noreferrer">Altman谈OpenAI内部推广AI的适应过程</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:25</span>
+            <a href="https://aihot.news/items/lsekvuq4p70r9anat2iyjdhwd" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Sam Altman 称 OpenAI 内部推广 AI 承担部分工作之初遭遇不少抵触</li><li data-kind="fact">员工随后发现不喜欢的环节可交给智能体团队，自己转向更战略或更有创意的工作</li><li data-kind="fact">Sam Altman 把这一过程概括为先焦虑和失落，随后很快适应</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">OpenAI 内部员工对 AI 取代部分工作的情绪反应经历了从抵触到接受的转变</li><li data-kind="inference">将重复或不喜欢的任务分配给智能体团队有助于员工聚焦于高价值工作</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">「不少抵触」的具体表现形式和涉及员工比例未明确</li><li data-kind="uncertain">「很快适应」的时间周期具体为多久未说明</li><li data-kind="uncertain">「智能体团队」在 OpenAI 内部的具体构成或技术实现细节未提及</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e758bf201e8be8c">
+          <div class="item__head"><span class="item__no">17</span><h3 class="item__title"><a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/" target="_blank" rel="noopener noreferrer">Instinct AI 代理通过 RCS 支持集成至 Google Messages</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e758bf201e8be8c-m001-03a78b53.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e758bf201e8be8c-m001-03a78b53.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:39</span>
+            <a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/" target="_blank" rel="noopener noreferrer">techcrunch.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Instinct 的 AI 代理通过 Google 合作伙伴关系扩展其覆盖范围。</li><li data-kind="fact">用户可以透過 RCS 与该 AI 代理进行交互。</li><li data-kind="fact">用户无需下载新应用程序即可使用该服务。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该合作伙伴关系使得 Instinct 的 AI 代理能够直接嵌入 Google Messages 的用户界面中。</li><li data-kind="inference">通过 RCS 协议传输意味着该服务利用现有的消息通道而非独立的封闭生态。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提及具体的发布时间或上线日期。</li><li data-kind="uncertain">材料未说明该合作是否涉及数据共享或隐私政策的具体条款。</li><li data-kind="uncertain">材料未描述 AI 代理在 Google Messages 中的具体功能范围或限制。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e28617bf4adb0dc">
+          <div class="item__head"><span class="item__no">18</span><h3 class="item__title"><a href="https://aihot.news/items/o8mzx2lpr95plna85p8p55t8c" target="_blank" rel="noopener noreferrer">Arena 榜单更新：Claude 位居前二，Gemini 4 Neon 排名下滑</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 01:49</span>
+            <a href="https://aihot.news/items/o8mzx2lpr95plna85p8p55t8c" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Agent Arena 61% 的任务涉及图像或文档。</li><li data-kind="fact">Claude Fable 5.2 (Max) 和 Claude Opus 5.5 (Max) 在各榜单稳居第 1、第 2 名。</li><li data-kind="fact">Gemini 4 Neon (xHigh) 在榜单中从第 4 名跌至第 6 名。</li><li data-kind="fact">Claude Fable 5.1 (Max) 在榜单中从第 7 名升至第 5 名。</li><li data-kind="fact">Gemini 4 Argon (High) 在榜单中从第 13 名升至第 10 名。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于多模态任务占比超过半数且 Claude 系列稳居前二的事实，多模态能力可能是当前智能体任务中的核心竞争维度。</li><li data-kind="inference">由于多模态指数与 Agent Arena 指数走势高度一致，推断智能体能力与多模态理解能力在表现上具有较强的相关性。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未具体说明 Gemini 4 Neon (xHigh) 排名下跌及 Claude Fable 5.1 (Max)、Gemini 4 Argon (High) 排名上升的具体技术原因。</li><li data-kind="uncertain">材料未提供各榜单具体对比的基准时间或历史数据背景。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e9cb8048e5dc47f">
+          <div class="item__head"><span class="item__no">19</span><h3 class="item__title"><a href="https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau" target="_blank" rel="noopener noreferrer">Epoch AI 分析 OpenAI 与 Anthropic 2027 年收入预测</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:26</span>
+            <a href="https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Epoch AI 发表客座文章提出收入模型。</li><li data-kind="fact">OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元。</li><li data-kind="fact">其中 OpenAI 年化收入约 500 亿美元，Anthropic 年化收入约 700 亿美元。</li><li data-kind="fact">该模型设定的基准月增速约为 10%。</li><li data-kind="fact">模型包含两次与编码和智能体相关的“解锁”式激增。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Anthropic 当前的年化收入高于 OpenAI。</li><li data-kind="inference">编码和智能体功能的迭代可能对收入增长产生显著的阶段性推动作用。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供 2027 年收入预测的具体计算逻辑或假设条件。</li><li data-kind="uncertain">“解锁”式激增的具体时间点和幅度在材料中未详细展开。</li><li data-kind="uncertain">该预测基于客座文章的模型，未说明是否考虑市场竞争或宏观经济波动的影响。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e57974457f60fc2">
+          <div class="item__head"><span class="item__no">20</span><h3 class="item__title"><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/" target="_blank" rel="noopener noreferrer">SageMaker AI 集成 Glue Data Catalog 和 AWS Context</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e57974457f60fc2-m001-710fd2ea.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e57974457f60fc2-m001-710fd2ea.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:52</span>
+            <a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/" target="_blank" rel="noopener noreferrer">aws.amazon.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Amazon SageMaker AI 已宣布与 AWS Glue Data Catalog 和 AWS Context 集成。</li><li data-kind="fact">团队可以使用相同的目录、权限和血缘关系，发现、治理和重用模型、特征组、评估器和数据集。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该集成允许用户在数据分析工作流中统一管理 AI 资产和数据资产。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明该功能是否对所有 AWS 区域可用。</li><li data-kind="uncertain">材料未提供具体的实施成本或资源消耗细节。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e8df1e425c27531">
+          <div class="item__head"><span class="item__no">21</span><h3 class="item__title"><a href="https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/" target="_blank" rel="noopener noreferrer">Oracle 主张数据库应成为 agentic AI 的信任层</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 01:41</span>
+            <a href="https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/" target="_blank" rel="noopener noreferrer">siliconangle.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">企业正在将人工智能推向生产环境</li><li data-kind="fact">AI 代理通过自然语言查询和工具连接直接访问业务数据</li><li data-kind="fact">Oracle Corp. 正在向客户阐述将数据库视为信任和治理前线的观点</li><li data-kind="fact">Oracle 的当前方法是在代理之前将治理构建到数据层中</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">随着 AI 代理直接操作业务数据，数据库层在安全和权限控制方面的地位正在提升</li><li data-kind="inference">Oracle 可能试图通过强调数据库的治理功能来区别其模型解决方案</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提及具体的技术实现细节或 API 规范</li><li data-kind="uncertain">材料未说明该策略对市场其他竞争对手的影响</li><li data-kind="uncertain">材料未提供关于客户实际采纳该方案的具体数据</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ed34bd1c9a03bcb">
+          <div class="item__head"><span class="item__no">22</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NYXEySlZ5cmR0b2VuMUR3cF9LVWRqdkNlcWl4QTBQRzFiWUNvcE9HN1hBQl9mYVlWVGpEZWYwZVFKZHZEUkJ2dw?oc=5" target="_blank" rel="noopener noreferrer">OpenRouter发布报告分析Token消耗与账单变化</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:01</span>
+            <a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NYXEySlZ5cmR0b2VuMUR3cF9LVWRqdkNlcWl4QTBQRzFiWUNvcE9HN1hBQl9mYVlWVGpEZWYwZVFKZHZEUkJ2dw?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">OpenRouter发布了一份关于Token消耗的报告。</li><li data-kind="fact">该报告揭示了AI账单的变化情况。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">用户可能对AI服务中Token的具体消耗去向存在疑惑或关注。</li><li data-kind="inference">OpenRouter的报告旨在帮助用户理解其AI服务成本的构成。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">报告中具体的Token消耗数据或比例未在材料中提供。</li><li data-kind="uncertain">AI账单具体发生了哪些数值上的变化未在材料中明确说明。</li><li data-kind="uncertain">该报告是否包含了所有用户还是抽样数据未提及。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e8f53a95a1be524">
+          <div class="item__head item__head--card"><span class="item__no">23</span><div class="item__cardwrap"><a class="ghm" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer"><div class="ghm__kicker">Open source</div><div class="ghm__title">hermes-agent<span class="ghm__owner"> / NousResearch</span></div><p class="ghm__desc">The agent that grows with you</p><div class="ghm__rule"></div><div class="ghm__stats"><div class="ghm__stat"><b>269.9k</b><i>Stars</i></div><div class="ghm__stat"><b>61.6k</b><i>Forks</i></div><div class="ghm__stat"><b>7.3k</b><i>Contributors</i></div></div><div class="ghm__langs"><div class="ghm__bar"><span style="width:69.35%;background:#3572A5"></span><span style="width:28.24%;background:#3178c6"></span><span style="width:1.81%;background:#f1e05a"></span><span style="width:0.60%;background:#563d7c"></span></div><div class="ghm__legend"><span><em style="background:#3572A5"></em>Python 69%</span><span><em style="background:#3178c6"></em>TypeScript 28%</span><span><em style="background:#f1e05a"></em>JavaScript 2%</span><span><em style="background:#563d7c"></em>CSS 1%</span></div></div></a></div></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>Trending，1 年前创建</span>
+            <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">github.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">NousResearch 在 GitHub 上拥有名为 hermes-agent 的项目</li><li data-kind="fact">该项目在 GitHub 上处于趋势榜（trending）</li><li data-kind="fact">该项目的描述语为 The agent that grows with you</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">hermes-agent 旨在通过某种机制随用户交互或时间推移进行自我迭代或能力扩展</li><li data-kind="inference">该项目在 GitHub 社区具有一定关注度</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">hermes-agent 的具体技术架构与实现原理</li><li data-kind="uncertain">“grows with you”所指的具体成长维度（如学习、个性化或功能扩展）</li><li data-kind="uncertain">该项目的具体发布时间</li><li data-kind="uncertain">该项目的开源协议与商业可用性</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e18ba59e26901f1">
+          <div class="item__head"><span class="item__no">24</span><h3 class="item__title"><a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/" target="_blank" rel="noopener noreferrer">Amazon Bedrock AgentCore 推出持续洞察功能</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e18ba59e26901f1-m001-857eb21c.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e18ba59e26901f1-m001-857eb21c.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 03:11</span>
+            <a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/" target="_blank" rel="noopener noreferrer">aws.amazon.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">AWS 为 Amazon Bedrock AgentCore 新增持续洞察（continuous insights）能力</li><li data-kind="fact">该能力为失败类型分配固定名称和 ID</li><li data-kind="fact">持续洞察会随新会话持续更新</li><li data-kind="fact">该功能旨在解决批量洞察（batch insights）每次运行时命名和分组不一致的问题</li><li data-kind="fact">持续洞察能够追踪随时间反复出现的 Agent 失败</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于材料中提到的“追踪反复出现的失败”和“查看变更是否修复问题”，推断该功能旨在帮助开发者通过历史数据评估模型或工具优化措施的有效性</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明持续洞察功能是否立即对所有区域或用户可用</li><li data-kind="uncertain">材料未提供具体的定价信息或配额限制</li><li data-kind="uncertain">“第一批评估的会话”具体是指多长时间的会话数据，材料中未明确说明</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eb73612e45807a0">
+          <div class="item__head"><span class="item__no">25</span><h3 class="item__title"><a href="https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/" target="_blank" rel="noopener noreferrer">Hyland 与 AWS 基于 AgentCore 构建 AI 智能体治理原型</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eb73612e45807a0-m001-9aafcec6.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eb73612e45807a0-m001-9aafcec6.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 01:02</span>
+            <a href="https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/" target="_blank" rel="noopener noreferrer">aws.amazon.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Hyland 和 AWS 在 Amazon Bedrock AgentCore 上构建并测试了一个原型。</li><li data-kind="fact">该原型为每个 AI 智能体版本赋予一个经过委员会批准的签名护照。</li><li data-kind="fact">系统在每次调用时都会检查该护照。</li><li data-kind="fact">该原型展示了如何暂停或撤销某一个智能体版本，而无需停止其他版本。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该治理机制旨在通过细粒度的版本控制（暂停或撤销单一版本）来降低 AI 智能体运行时的风险。</li><li data-kind="inference">引入“委员会批准”环节表明该治理流程涉及多角色协作或合规审查，而非单一技术自动决策。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供该原型的测试效果数据或具体的治理效率指标。</li><li data-kind="uncertain">材料未明确说明“签名护照”在技术上具体包含哪些元数据或安全字段。</li><li data-kind="uncertain">材料未说明该治理方案是否已应用于生产环境，还是仅停留在原型阶段。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6f002ebba4c5f2">
+          <div class="item__head"><span class="item__no">26</span><h3 class="item__title"><a href="https://aihot.news/items/txlsczty8t7boatrjp6j6mt63" target="_blank" rel="noopener noreferrer">Hugging Face 发布开源模型定制实践指南</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:37</span>
+            <a href="https://aihot.news/items/txlsczty8t7boatrjp6j6mt63" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Hugging Face 博客发布了一份关于企业团队何时定制开源模型的指南。</li><li data-kind="fact">该指南讨论了企业团队在重复、专业化的 Agent 任务上选择开源模型的原因。</li><li data-kind="fact">文章建议企业团队先尝试提示词、约束输出、RAG 和模型路由。</li><li data-kind="fact">文章建议在初步手段之后考虑 SFT、LoRA、DPO、强化学习或继续预训练。</li><li data-kind="fact">文章给出了以任务专属评测驱动的后训练流程。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该指南旨在为企业提供从低成本优化到高成本训练的决策路径。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">指南中关于“何时才值得微调”的具体量化标准或案例未在材料中详细列出。</li><li data-kind="uncertain">材料未说明该指南是否包含针对特定行业或特定规模企业的差异化建议。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e0990079dcebfd0">
+          <div class="item__head"><span class="item__no">27</span><h3 class="item__title"><a href="https://aihot.news/items/yi2smg12dsywqnalohmyz5kp7" target="_blank" rel="noopener noreferrer">Neal Ford 与 Mark Richards 谈 GenAI 架构即代码</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 01:54</span>
+            <a href="https://aihot.news/items/yi2smg12dsywqnalohmyz5kp7" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">O&#x27;Reilly 作者 Neal Ford 和 Mark Richards 在播客中讨论如何给编码 Agent 设定架构约束并验证代码是否遵守。</li><li data-kind="fact">两人建议使用伪代码描述领域、组件、服务与数据库，并将架构伪代码转成 fitness functions 放进 CI/CD 流水线进行自动检查。</li><li data-kind="fact">讨论涉及代码库增长可能超出 Agent 上下文窗口的问题。</li><li data-kind="fact">讨论涉及原型何时需要更多结构的问题。</li><li data-kind="fact">讨论涉及 AI 不应取代能诊断故障的资深工程师的观点。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">通过引入 fitness functions，团队可以在自动化流程中持续监控代码对架构约束的符合度，从而弥补人工审查在规模上的局限。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明该播客的具体名称或发布平台。</li><li data-kind="uncertain">材料未给出“超出 Agent 上下文”的具体代码量阈值或测试数据。</li><li data-kind="uncertain">材料未明确界定哪些类型的原型“需要更多结构”，缺乏具体判断标准。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e84bb581b04dabc">
+          <div class="item__head"><span class="item__no">28</span><h3 class="item__title"><a href="https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/" target="_blank" rel="noopener noreferrer">AWS 介绍 Amazon SageMaker AI optimizer 加速数据准备</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e84bb581b04dabc-m001-c7e8d5b0.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e84bb581b04dabc-m001-c7e8d5b0.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 01:09</span>
+            <a href="https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/" target="_blank" rel="noopener noreferrer">aws.amazon.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Amazon SageMaker AI optimizer 是一种 agent-guided experience。</li><li data-kind="fact">该工具可以从任务描述生成训练就绪的数据。</li><li data-kind="fact">数据准备流程包括生成合成标记数据。</li><li data-kind="fact">流程包括对数据质量进行评分。</li><li data-kind="fact">流程包括带有置信度的标记。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于流程描述，推断 Amazon SageMaker AI optimizer 旨在自动化数据准备的多个环节。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明该 optimizer 的具体性能提升指标或对比基准。</li><li data-kind="uncertain">材料未指明该 agent-guided experience 具体由哪个 agent 或模型驱动。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e368e404ca120ee">
+          <div class="item__head"><span class="item__no">29</span><h3 class="item__title"><a href="https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/" target="_blank" rel="noopener noreferrer">Lyte 发布 reality-to-simulation 方案辅助机器人训练</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:45</span>
+            <a href="https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/" target="_blank" rel="noopener noreferrer">siliconangle.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Robotics perception startup Lyte AI Inc. 宣布推出 reality-to-simulation 解决方案</li><li data-kind="fact">该方案捕获物理空间并重建为 3D 空间</li><li data-kind="fact">该方案将空间转换为 simulation-ready environment</li><li data-kind="fact">该方案提供 simulation tools 可使用的 workflow</li><li data-kind="fact">该方案基于 Lyte 为现场机器人提供的 LyteVision multimodal perception platform 构建</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该方案旨在通过构建仿真环境降低机器人训练的数据获取难度</li><li data-kind="inference">Lyte 正在将其核心感知能力从实体机器人场景扩展至仿真工具链</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">该方案的具体技术实现细节未披露</li><li data-kind="uncertain">LyteVision platform 在 simulation 环境中的具体性能指标未知</li><li data-kind="uncertain">该解决方案是否已商业化及定价策略未说明</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6099617b0db156">
+          <div class="item__head"><span class="item__no">30</span><h3 class="item__title"><a href="https://aihot.news/items/eso6mx9gijderjqaizz20fx2q" target="_blank" rel="noopener noreferrer">Perfect 推出结合推荐算法的 AI 视频平台 Intelligent Media</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:25</span>
+            <a href="https://aihot.news/items/eso6mx9gijderjqaizz20fx2q" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">初创公司 Perfect 发布了旗舰产品 Intelligent Media。</li><li data-kind="fact">Intelligent Media 将推荐算法与生成视频模型结合。</li><li data-kind="fact">该平台可实时生成可交互的 AI 带货视频。</li><li data-kind="fact">观众通过发消息即可改变内容走向。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该产品的核心功能在于通过观众互动实时调整视频内容的生成方向。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">Intelligent Media 目前的具体上线状态（如是否已全面开放或仅处于测试阶段）未在材料中说明。</li><li data-kind="uncertain">“无限滚动”在材料标题中提及，但具体内容未详细说明其技术实现或用户界面形式。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e54a75c99a0a23d">
+          <div class="item__head"><span class="item__no">31</span><h3 class="item__title"><a href="https://www.aibase.com/zh/news/32832" target="_blank" rel="noopener noreferrer">Nothing 推出 199 美元 AI 耳机 Ear</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:46</span>
+            <a href="https://www.aibase.com/zh/news/32832" target="_blank" rel="noopener noreferrer">aibase.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Nothing 于 12 月 9 日推出定价 199 美元的 AI 笔记耳机 Ear。</li><li data-kind="fact">这是 Nothing 首次进军 AI 可穿戴设备领域。</li><li data-kind="fact">Nothing 成立于 2020 年（根据融资时间推算），融资总额超过 4.5 亿美元，估值 13 亿美元，总销售额突破 20 亿美元。</li><li data-kind="fact">新品采用“音频+AI 笔记”的混合形态，具备音质与降噪功能，并优化了用户记录体验。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">推出该耳机是 Nothing 应对手机市场承压、试图向 AI 上下文采集生态延伸的战略举措。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中提到的“支持 MCP 协议接入”在正文内容中未具体说明其技术实现方式或支持范围。</li><li data-kind="uncertain">材料标题称“12月9日”为事件时间，但未明确说明是产品发布日还是上市日。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e05bc60e2ef1765">
+          <div class="item__head item__head--card"><span class="item__no">32</span><div class="item__cardwrap"><a class="ghm" href="https://github.com/forcedotcom/sf-skills" target="_blank" rel="noopener noreferrer"><div class="ghm__kicker">Open source · Apache-2.0</div><div class="ghm__title">sf-skills<span class="ghm__owner"> / forcedotcom</span></div><p class="ghm__desc">Salesforce&#x27;s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</p><div class="ghm__rule"></div><div class="ghm__stats"><div class="ghm__stat"><b>1.2k</b><i>Stars</i></div><div class="ghm__stat"><b>423</b><i>Forks</i></div><div class="ghm__stat"><b>50</b><i>Contributors</i></div></div><div class="ghm__langs"><div class="ghm__bar"><span style="width:55.48%;background:#3572A5"></span><span style="width:19.00%;background:#89e051"></span><span style="width:13.56%;background:#f1e05a"></span><span style="width:9.95%;background:#8b949e"></span><span style="width:1.26%;background:#3178c6"></span><span style="width:0.75%;background:#e34c26"></span></div><div class="ghm__legend"><span><em style="background:#3572A5"></em>Python 55%</span><span><em style="background:#89e051"></em>Shell 19%</span><span><em style="background:#f1e05a"></em>JavaScript 14%</span><span><em style="background:#8b949e"></em>Apex 10%</span><span><em style="background:#3178c6"></em>TypeScript 1%</span><span><em style="background:#e34c26"></em>HTML 1%</span></div></div></a></div></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>Trending，1 年前创建</span>
+            <a href="https://github.com/forcedotcom/sf-skills" target="_blank" rel="noopener noreferrer">github.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Salesforce 发布了一个名为 forcedotcom/sf-skills 的仓库。</li><li data-kind="fact">该仓库包含用于构建应用程序的 agent skills 集合。</li><li data-kind="fact">该集合经过优化，支持 Agentforce Vibes。</li><li data-kind="fact">该集合与所有 AI tools 兼容。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Salesforce 旨在通过该技能集降低使用 AI 工具构建应用的门槛。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">Agentforce Vibes 的具体定义及运作机制未在材料中说明。</li><li data-kind="uncertain">“所有 AI tools”的具体范围及兼容性测试标准未知。</li><li data-kind="uncertain">该仓库的具体发布日期及当前更新频率未知。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ea03fac3444100e">
+          <div class="item__head"><span class="item__no">33</span><h3 class="item__title"><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" target="_blank" rel="noopener noreferrer">开发者利用前沿AI代理在NVIDIA Omniverse构建仿真应用</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea03fac3444100e-m001-152b2dc3.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea03fac3444100e-m001-152b2dc3.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 01:00</span>
+            <a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" target="_blank" rel="noopener noreferrer">blogs.nvidia.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">将仿真概念转化为可用应用需要组装资产、连接物理与渲染、并检查场景行为是否符合预期。</li><li data-kind="fact">开发者正结合前沿AI模型与NVIDIA Omniverse库来协助完成该工作。</li><li data-kind="fact">这些应用用于探索场景、调查故障以及改进设计。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">前沿AI代理在开发过程中充当了执行具体仿真构建任务的辅助角色。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未明确具体的前沿AI模型名称或代理的具体运作细节。</li><li data-kind="uncertain">材料中“Developers direct AI agents through […]”后的内容缺失，无法确认开发者指导代理的具体渠道或工具。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-efa67658a6c225f">
+          <div class="item__head"><span class="item__no">34</span><h3 class="item__title"><a href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener noreferrer">Cekura 发布语音 AI 情感智能 Benchmark CK-EQ</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:47</span>
+            <a href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener noreferrer">news.ycombinator.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Cekura CEO Tarush 表示该公司专注于语音 AI 评测。</li><li data-kind="fact">Cekura 在过去两年中为头部语音 AI 团队运行了评测。</li><li data-kind="fact">Cekura 发布了针对语音 AI 的 Benchmark。</li><li data-kind="fact">Cekura 推出了情感智能 Benchmark，命名为 CK-EQ。</li><li data-kind="fact">Tau-Voice 被描述为任务完成度评测中首个且可能最流行的 Benchmark。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">CK-EQ 是 Cekura 现有语音 AI Benchmark 体系的新增组件。</li><li data-kind="inference">客户在选择模型时的困惑是 Cekura 开发 Benchmark 的主要动力之一。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未完整列出用户关心语音 AI 系统的其他维度，仅提及任务完成度。</li><li data-kind="uncertain">CK-Task 具体如何改进 Tau-Voice 或改进的细节未在材料中说明。</li><li data-kind="uncertain">CK-EQ 具体的评测指标和方法论未在材料中详述。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eba7d0dc7f72476">
+          <div class="item__head"><span class="item__no">35</span><h3 class="item__title"><a href="https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/" target="_blank" rel="noopener noreferrer">Wired指出AI专用语言Neuralese加剧人类理解风险</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eba7d0dc7f72476-m001-1677fec6.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eba7d0dc7f72476-m001-1677fec6.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:38</span>
+            <a href="https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/" target="_blank" rel="noopener noreferrer">wired.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Wired AI发表了一篇关于AI专用语言Neuralese的报道</li><li data-kind="fact">报道指出随着AI模型变得更聪明，秘密的机器专用语言的风险正在变得更强</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Neuralese作为机器专用的秘密语言，可能导致人类无法理解AI系统内部的操作或决策过程</li><li data-kind="inference">AI模型智能程度的提升可能会扩大人类与AI之间的认知鸿沟</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未详细定义Neuralese的具体技术实现机制</li><li data-kind="uncertain">材料中未具体说明这种风险在哪些实际应用场景中最为严重</li><li data-kind="uncertain">材料中未提及针对这一风险的具体缓解措施或监管建议</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eca145b93667548">
+          <div class="item__head"><span class="item__no">36</span><h3 class="item__title"><a href="https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/" target="_blank" rel="noopener noreferrer">Panay称客户期待，Amazon 2027年推移动端AI设备</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eca145b93667548-m001-13e8bebc.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/eca145b93667548-m001-13e8bebc.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 03:48</span>
+            <a href="https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/" target="_blank" rel="noopener noreferrer">arstechnica.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Panos Panay暗示Amazon将发布智能眼镜及多种形态因子。</li><li data-kind="fact">Panos Panay表示客户‘想要’这些产品。</li><li data-kind="fact">Amazon计划在2027年发布移动AI设备。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于Panay的陈述，可以推断Amazon正在开发针对移动场景的AI硬件产品线。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">除智能眼镜外，‘各种形态因子’具体包含哪些设备未明确说明。</li><li data-kind="uncertain">客户‘想要’的依据或调研数据未在材料中提供。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e45f5c1a47bd09b">
+          <div class="item__head item__head--card"><span class="item__no">37</span><div class="item__cardwrap"><a class="ghm" href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer"><div class="ghm__kicker">Open source · AGPL-3.0</div><div class="ghm__title">worldmonitor<span class="ghm__owner"> / koala73</span></div><p class="ghm__desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p><div class="ghm__rule"></div><div class="ghm__stats"><div class="ghm__stat"><b>92k</b><i>Stars</i></div><div class="ghm__stat"><b>14.4k</b><i>Forks</i></div><div class="ghm__stat"><b>190</b><i>Contributors</i></div></div><div class="ghm__langs"><div class="ghm__bar"><span style="width:52.95%;background:#3178c6"></span><span style="width:45.91%;background:#f1e05a"></span><span style="width:1.14%;background:#563d7c"></span></div><div class="ghm__legend"><span><em style="background:#3178c6"></em>TypeScript 53%</span><span><em style="background:#f1e05a"></em>JavaScript 46%</span><span><em style="background:#563d7c"></em>CSS 1%</span></div></div></a></div></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>Trending，11 个月前创建</span>
+            <a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener noreferrer">github.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">koala73/worldmonitor 是一个开源项目。</li><li data-kind="fact">该项目包含实时全球情报仪表盘、REST API 和 MCP server。</li><li data-kind="fact">项目涵盖地缘政治、冲突、航运咽喉要道、市场和国家风险等领域的实时信息。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该项目旨在通过统一接口整合多领域的全球实时数据以供监控。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明该项目的发布时间或当前状态。</li><li data-kind="uncertain">材料未提供关于数据具体来源或更新频率的细节。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ea3e9ab87f0a890">
+          <div class="item__head"><span class="item__no">38</span><h3 class="item__title"><a href="https://x.com/TheRundownAI/status/2131078184087281837" target="_blank" rel="noopener noreferrer">Claude 公司 CEO Dario Amodei 决定去意大利询问马 Calypso</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea3e9ab87f0a890-m001-c460a23c.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/ea3e9ab87f0a890-m001-c460a23c.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 01:26</span>
+            <a href="https://x.com/TheRundownAI/status/2131078184087281837" target="_blank" rel="noopener noreferrer">x.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Dario Amodei 是制作 Claude 的公司的 CEO。</li><li data-kind="fact">Dario Amodei 面临一个重大决定：前往意大利询问一匹名叫 Calypso 的马。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">“前往意大利询问一匹名叫 Calypso 的马”是严肃的商业决策描述还是隐喻或文学比喻，材料未明确。</li><li data-kind="uncertain">“You, facing a big decision: open Claude” 中的</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e1ce40fb5289b62">
+          <div class="item__head"><span class="item__no">39</span><h3 class="item__title"><a href="https://news.ycombinator.com/item?id=50840177" target="_blank" rel="noopener noreferrer">创业者询问 YC 是否仍接受非 AI 初创项目</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 00:14</span>
+            <a href="https://news.ycombinator.com/item?id=50840177" target="_blank" rel="noopener noreferrer">news.ycombinator.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">发帖人的创业项目解决实体职场待客问题，并非基于 AI。</li><li data-kind="fact">发帖人观察到的 YC 相关新闻、X 账号动态及 RFS 列表内容大多与 AI 相关。</li><li data-kind="fact">该主题在 Hacker News 获得 104 个点赞和 96 条评论。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">发帖人认为当前 YC 的关注热点和 RFS 方向过度集中在 AI 领域。</li><li data-kind="inference">非 AI 类初创项目的申请者在认知上面临 YC 是否仍对其开放的不确定性。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">YC 官方未明确表态是否继续接受非 AI 项目的申请。</li><li data-kind="uncertain">RFS 列表中非 AI 相关方向的实际比重未在材料中量化说明。</li><li data-kind="uncertain">发帖人再次申请 YC 的具体结果未知。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-edbec8a42a081f4">
+          <div class="item__head"><span class="item__no">40</span><h3 class="item__title"><a href="https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html" target="_blank" rel="noopener noreferrer">Anthropic CEO Dario Amodei获选时代年度人物</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/edbec8a42a081f4-m001-ce83bcc2.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/edbec8a42a081f4-m001-ce83bcc2.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:48</span>
+            <a href="https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html" target="_blank" rel="noopener noreferrer">cnbc.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Anthropic CEO Dario Amodei 被揭晓为 Time 年度人物（Person of the Year）的获奖者。</li><li data-kind="fact">在揭晓前，Prediction markets 中 Dario Amodei 获奖的概率仅为 1%。</li><li data-kind="fact">在揭晓前，Prediction markets 中 New York City 的 Zohran Mamdani 的胜算超过 90%。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Prediction markets 在预测 Time 年度人物这一事件时出现了严重偏差。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明为何 Prediction markets 对 Dario Amodei 的概率估计如此低。</li><li data-kind="uncertain">材料未提及 Time 杂志官方发布该消息的具体渠道或仪式细节。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-edd56495068e280">
+          <div class="item__head"><span class="item__no">41</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OUlpYLXJwdUdkbG4wbTcxb2RWWjFlMktCcF9fRVl6dG9DZTZ5OGNWdDJiR3hLUllQNzZOYmpBZVotcFZocVJkQ0RaNE1xNC05LVdFOXVqMnlLeEwxRnc?oc=5" target="_blank" rel="noopener noreferrer">AI算力需求驱动液冷行业，逾二十股业绩双增</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:59</span>
+            <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OUlpYLXJwdUdkbG4wbTcxb2RWWjFlMktCcF9fRVl6dG9DZTZ5OGNWdDJiR3hLUllQNzZOYmpBZVotcFZocVJkQ0RaNE1xNC05LVdFOXVqMnlLeEwxRnc?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">AI算力需求驱动了液冷行业的发展</li><li data-kind="fact">液冷行业超过二十只股票的营业收入和净利润均实现增长</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">液冷相关上市公司的整体经营表现可能受到AI算力基础设施扩张的正面影响</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未具体指出哪二十只股票营收净利双增</li><li data-kind="uncertain">材料未提供具体的营收和净利润增长数据</li><li data-kind="uncertain">材料未说明时间范围是季度还是年度</li><li data-kind="uncertain">标题提到行业“不冷”，但缺乏具体的市场规模或增速数据支持</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ef1651afeb37e70">
+          <div class="item__head"><span class="item__no">42</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdDlCcUJBTEtUZGIzczZRa1ZnSUFLcC0zWVktc0RwaXBoanJXTFhRQmo5MU5fMEF2T1N6U0lkSTRDbjdqblJ2Nl9FMFZyek1ERWc?oc=5" target="_blank" rel="noopener noreferrer">大摩称博通成为AI风暴中最安全避风港</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 03:35</span>
+            <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdDlCcUJBTEtUZGIzczZRa1ZnSUFLcC0zWVktc0RwaXBoanJXTFhRQmo5MU5fMEF2T1N6U0lkSTRDbjdqblJ2Nl9FMFZyek1ERWc?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">大摩表示博通正在成为AI风暴中最安全的避风港</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">大摩认为博通在当前的AI行业波动中具备较强的抗风险能力</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">大摩得出该结论的具体依据或分析逻辑未详述</li><li data-kind="uncertain">博通作为避风港的具体时间范围或持续状态未明确</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e8d6dc69c5f0d40">
+          <div class="item__head"><span class="item__no">43</span><h3 class="item__title"><a href="https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/" target="_blank" rel="noopener noreferrer">Salesforce 研究显示 AI 购物代理助零售商销售额增长更快</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e8d6dc69c5f0d40-m001-6e3173c4.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-11/e8d6dc69c5f0d40-m001-6e3173c4.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 02:10</span>
+            <a href="https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/" target="_blank" rel="noopener noreferrer">zdnet.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Salesforce 的研究指出，使用 shopper agents 的零售商销售额增长速度比传统零售商快 69%</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">在 Cyber Week 期间，部署 AI agents 的零售商在假日购物季获得了显著的销售提升</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料仅提到销售额增长速度的百分比，未提供具体的销售额基数或绝对增长数值</li><li data-kind="uncertain">材料标题提到“8 ways”（8种方式），但正文内容并未具体列出这 8 种方式分别是什么</li><li data-kind="uncertain">未说明该研究覆盖的具体时间范围是否仅限于 Cyber Week 或包含更广泛的假日季</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e36ef7d45544610">
+          <div class="item__head item__head--card"><span class="item__no">44</span><div class="item__cardwrap"><a class="ghm" href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank" rel="noopener noreferrer"><div class="ghm__kicker">Open source · Apache-2.0</div><div class="ghm__title">ai-money-maker-handbook<span class="ghm__owner"> / XiaomingX</span></div><p class="ghm__desc">ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.</p><div class="ghm__rule"></div><div class="ghm__stats"><div class="ghm__stat"><b>10.3k</b><i>Stars</i></div><div class="ghm__stat"><b>942</b><i>Forks</i></div><div class="ghm__stat"><b>2</b><i>Contributors</i></div></div><div class="ghm__langs"><div class="ghm__bar"><span style="width:100.00%;background:#563d7c"></span></div><div class="ghm__legend"><span><em style="background:#563d7c"></em>CSS 100%</span></div></div></a></div></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>Trending，2 年前创建</span>
+            <a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank" rel="noopener noreferrer">github.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">GitHub 上存在名为 XiaomingX/ai-money-maker-handbook 的项目</li><li data-kind="fact">该项目内容包含中文标题“ai副业赚钱大集合”</li><li data-kind="fact">该项目提供关于如何利用 AI 进行副业项目以获取额外收益的指导</li><li data-kind="fact">材料提到可检查英文版本以获取更多见解</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该项目可能是开源的个人知识整理或教程集合</li><li data-kind="inference">作者试图吸引对利用 AI 增加收入感兴趣的读者群体</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">项目当前的具体星标数或热度数据未知</li><li data-kind="uncertain">材料未提供项目的具体发布时间</li><li data-kind="uncertain">英文版本的具体链接或内容细节未在材料中展示</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6309779830b72d">
+          <div class="item__head"><span class="item__no">45</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaaUVBallNUExZSmpHdHJGa1R5eGNOZlRTZkppZVZSRllYekd2eFFTQzRGcERlS2F2SUh2TW8ybGFiV3ZuWndNSzk3T25Na3lkclhqYkhJcFdWd2Q4dnpOV3hB?oc=5" target="_blank" rel="noopener noreferrer">顺络电子AI电感海外营收超国内，增收不增利分歧未解</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-11 03:34</span>
+            <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaaUVBallNUExZSmpHdHJGa1R5eGNOZlRTZkppZVZSRllYekd2eFFTQzRGcERlS2F2SUh2TW8ybGFiV3ZuWndNSzk3T25Na3lkclhqYkhJcFdWd2Q4dnpOV3hB?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">顺络电子AI电感海外营收超过国内营收</li><li data-kind="fact">顺络电子存在增收不增利的情况</li><li data-kind="fact">市场多空双方对顺络电子的分歧尚未解决</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">顺络电子海外业务在营收规模上已超过国内业务</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">未提供具体的营收和利润数值数据</li><li data-kind="uncertain">未明确“增收不增利”的具体财务指标表现</li></ul></div></div>
+          
+        </li>
+        </ol>
+      </section>
+
+          <section class="section src-cover" id="coverage">
+        <h2 class="section__title">具名源收录<span class="section__count">全部条目均已打分排序</span></h2>
+        <ul class="src-cover__list"><li><b>aibase</b> 1 条</li><li><b>aihot 精选</b> 5 条</li><li><b>aihot 全量</b> 5 条</li></ul>
+        <p class="src-cover__zero">本期未收录：橘鸦、AINewsLog、aibase 日报、aihot 日报、daily.ai225</p>
+      </section>
+
+    
+
+    <nav class="pager"><a href="2026-12-10.html"><span>上一期</span>2026-12-10</a><span></span></nav>
+
+    <footer class="foot">
+      <p>本期从 193 个已注册信息源采集，
+      36 个源提供了窗口内的内容，
+      0 个失败，0 个跳过。
+      共 213 条条目进入分析，
+      68 条被判定为重复。</p>
+      <p>大模型：129 次调用 / 150,384 token。
+      摘要由 AI 从原始来源整理，事实、推断与不确定项已分列；
+      <strong>每个条目的链接都来自采集记录，未经模型生成</strong>。请以原始来源为准。</p>
+<p>生成于 2026-12-11 04:11 北京时间</p>
+    </footer>
+  </main>
+
+      <nav class="toc" aria-label="目录">
+        <button class="toc__grip" type="button" data-resize="toc"
+                aria-label="拖动调整目录宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <p class="toc__title">今日目录</p>
+        <div class="toc__nav">
+          <a href="#overview" class="toc__overview">概览</a>
+          <a href="#e-ea6f79233b80a6b"><span class="toc__no">01</span>Google发布两款Gemini语音转写模型</a>
+          <a href="#e-e4844e5354c432c"><span class="toc__no">02</span>Gemini App 上线 70 多个互联应用</a>
+          <a href="#e-e394e12c8267baf"><span class="toc__no">03</span>Microsoft 发布 MAI Code 2.1 并在 AA 榜单达第 6 名</a>
+          <a href="#e-e4cbd380543ed07"><span class="toc__no">04</span>英国法院裁定模型权重不构成侵权副本</a>
+          <a href="#e-e11ad98e487c837"><span class="toc__no">05</span>Google 发布 Gemini Transcribe 1 系列语音转文字模型</a>
+          <a href="#e-e23a5f4c07ad434"><span class="toc__no">06</span>美国众议院两党议员提出开源平台用户登记法案</a>
+          <a href="#e-e5dde636f2e0b04"><span class="toc__no">07</span>Claude 记忆机制更新为独立主题列表</a>
+          <a href="#e-ee6dc002cf91fc4"><span class="toc__no">08</span>企业客户可轻松切换模型，但持续选择 Anthropic</a>
+          <a href="#e-e12d4f852e8426e"><span class="toc__no">09</span>Adobe 宣布集成 Meta 的 Muse AI agent</a>
+          <a href="#e-e0cae4b40a3cb36"><span class="toc__no">10</span>音乐公司起诉 Dario Amodei 涉嫌盗版主谋</a>
+          <a href="#e-eabfdc93b549f81"><span class="toc__no">11</span>Google 智能眼镜联合 Warby Parker 与 Gentle Mons…</a>
+          <a href="#e-e82abf3252ed028"><span class="toc__no">12</span>Nemotron 模型开放数据</a>
+          <a href="#e-e531560dbb83c54"><span class="toc__no">13</span>Nano Banana 3 跑分不及 GPT Image 2.6，但实测生产力更强</a>
+          <a href="#e-e30b567bd387752"><span class="toc__no">14</span>Perplexity 在 Agent API 中新增无头浏览器工具</a>
+          <a href="#e-eadb885f6770c14"><span class="toc__no">15</span>两院法案要求 Open-weight AI 实施 KYC 并禁止权重发布</a>
+          <a href="#e-e7db67107941c50"><span class="toc__no">16</span>Altman谈OpenAI内部推广AI的适应过程</a>
+          <a href="#e-e758bf201e8be8c"><span class="toc__no">17</span>Instinct AI 代理通过 RCS 支持集成至 Google Messages</a>
+          <a href="#e-e28617bf4adb0dc"><span class="toc__no">18</span>Arena 榜单更新：Claude 位居前二，Gemini 4 Neon 排名下滑</a>
+          <a href="#e-e9cb8048e5dc47f"><span class="toc__no">19</span>Epoch AI 分析 OpenAI 与 Anthropic 2027 年收入预测</a>
+          <a href="#e-e57974457f60fc2"><span class="toc__no">20</span>SageMaker AI 集成 Glue Data Catalog 和 AWS …</a>
+          <a href="#e-e8df1e425c27531"><span class="toc__no">21</span>Oracle 主张数据库应成为 agentic AI 的信任层</a>
+          <a href="#e-ed34bd1c9a03bcb"><span class="toc__no">22</span>OpenRouter发布报告分析Token消耗与账单变化</a>
+          <a href="#e-e8f53a95a1be524"><span class="toc__no">23</span>NousResearch/hermes-agent — The agent th…</a>
+          <a href="#e-e18ba59e26901f1"><span class="toc__no">24</span>Amazon Bedrock AgentCore 推出持续洞察功能</a>
+          <a href="#e-eb73612e45807a0"><span class="toc__no">25</span>Hyland 与 AWS 基于 AgentCore 构建 AI 智能体治理原型</a>
+          <a href="#e-e6f002ebba4c5f2"><span class="toc__no">26</span>Hugging Face 发布开源模型定制实践指南</a>
+          <a href="#e-e0990079dcebfd0"><span class="toc__no">27</span>Neal Ford 与 Mark Richards 谈 GenAI 架构即代码</a>
+          <a href="#e-e84bb581b04dabc"><span class="toc__no">28</span>AWS 介绍 Amazon SageMaker AI optimizer 加速数…</a>
+          <a href="#e-e368e404ca120ee"><span class="toc__no">29</span>Lyte 发布 reality-to-simulation 方案辅助机器人训练</a>
+          <a href="#e-e6099617b0db156"><span class="toc__no">30</span>Perfect 推出结合推荐算法的 AI 视频平台 Intelligent Me…</a>
+          <a href="#e-e54a75c99a0a23d"><span class="toc__no">31</span>Nothing 推出 199 美元 AI 耳机 Ear</a>
+          <a href="#e-e05bc60e2ef1765"><span class="toc__no">32</span>forcedotcom/sf-skills — Salesforce&#x27;s cur…</a>
+          <a href="#e-ea03fac3444100e"><span class="toc__no">33</span>开发者利用前沿AI代理在NVIDIA Omniverse构建仿真应用</a>
+          <a href="#e-efa67658a6c225f"><span class="toc__no">34</span>Cekura 发布语音 AI 情感智能 Benchmark CK-EQ</a>
+          <a href="#e-eba7d0dc7f72476"><span class="toc__no">35</span>Wired指出AI专用语言Neuralese加剧人类理解风险</a>
+          <a href="#e-eca145b93667548"><span class="toc__no">36</span>Panay称客户期待，Amazon 2027年推移动端AI设备</a>
+          <a href="#e-e45f5c1a47bd09b"><span class="toc__no">37</span>koala73/worldmonitor — Open-source real-…</a>
+          <a href="#e-ea3e9ab87f0a890"><span class="toc__no">38</span>Claude 公司 CEO Dario Amodei 决定去意大利询问马 Cal…</a>
+          <a href="#e-e1ce40fb5289b62"><span class="toc__no">39</span>创业者询问 YC 是否仍接受非 AI 初创项目</a>
+          <a href="#e-edbec8a42a081f4"><span class="toc__no">40</span>Anthropic CEO Dario Amodei获选时代年度人物</a>
+          <a href="#e-edd56495068e280"><span class="toc__no">41</span>AI算力需求驱动液冷行业，逾二十股业绩双增</a>
+          <a href="#e-ef1651afeb37e70"><span class="toc__no">42</span>大摩称博通成为AI风暴中最安全避风港</a>
+          <a href="#e-e8d6dc69c5f0d40"><span class="toc__no">43</span>Salesforce 研究显示 AI 购物代理助零售商销售额增长更快</a>
+          <a href="#e-e36ef7d45544610"><span class="toc__no">44</span>XiaomingX/ai-money-maker-handbook — ai副业…</a>
+          <a href="#e-e6309779830b72d"><span class="toc__no">45</span>顺络电子AI电感海外营收超国内，增收不增利分歧未解</a>
+        </div>
+      </nav>
+</div>
+
+<dialog class="search" id="search-dialog" aria-label="搜索往期内容">
+  <div class="search__form">
+    <input type="search" placeholder="搜索往期内容…" aria-label="搜索关键词" autocomplete="off">
+    <kbd>Esc</kbd>
+  </div>
+  <ul class="search__results"></ul>
+</dialog>
+
+<script type="application/json" id="calendar-data">{"dates": ["2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24", "2026-10-23", "2026-10-22", "2026-10-21", "2026-10-20", "2026-10-19", "2026-10-18", "2026-10-17", "2026-10-16", "2026-10-15", "2026-10-14"], "current": "2026-12-11", "today": "2026-12-11"}</script>
+<script type="application/json" id="search-index">[{"date": "2026-12-11", "items": [{"t": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型", "s": "rss:aihot-cat-models, rss:aihot-news-full"}, {"t": "Gemini App 上线 70+ 互联应用", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分", "s": "rss:aihot-cat-models, rss:aihot-news-full"}, {"t": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation", "s": "rss:aihot-cat-industry, rss:aihot-demo-the-decoder"}, {"t": "Google’s new Gemini transcription models are built right into the app", "s": "rss:aihot-demo-techcrunch-ai, rss:aihot-news"}, {"t": "美国众议院两党议员提出新法案，要求开源平台对使用中国开发人工智能工具用户进行登记注册 - 美国之音", "s": "api:news-google-com-search"}, {"t": "Claude 记忆改为主题列表", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Customers Can Switch Models Easily. They’re Choosing Anthropic Anyway", "s": "rss:the-information"}, {"t": "Adobe announces integration with Meta's Muse AI agent", "s": "rss:engadget, rss:aihot-demo-techcrunch-ai"}, {"t": "时代周刊年度人物Dario Amodei被诉为盗版主谋", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Google 智能眼镜正式开售，联合 Warby Parker 与 Gentle Monster 提供多种款式", "s": "rss:aihot-cat-industry, rss:aihot-news-full"}, {"t": "The Open Data Behind Nemotron Models", "s": "rss:huggingface-blog, rss:huggingface-co-blog"}, {"t": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力", "s": "rss:infoq-cn"}, {"t": "Perplexity Agent API 新增无头浏览器工具", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Claude likes to silently change your contracts", "s": "api:hn-algolia-com-search, rss:hnrss-org-frontpage"}, {"t": "Altman谈OpenAI内部用AI", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Instinct brings its AI agent to Google Messages with RCS support", "s": "rss:aihot-demo-techcrunch-ai"}, {"t": "Arena 多模态与 Agent 榜单更新", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元", "s": "rss:aihot-cat-opinion, rss:aihot-news"}, {"t": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context", "s": "rss:aihot-demo-aws-machine-learning-blog"}, {"t": "Oracle wants the database, not the model, to be the trust layer for agentic AI", "s": "rss:siliconangle"}, {"t": "Token都花在哪儿了？OpenRouter最新报告揭示AI账单变化 - 财联社", "s": "api:news-google-com-search"}, {"t": "NousResearch/hermes-agent — The agent that grows with you", "s": "scrape:github-com-trending"}, {"t": "Amazon Bedrock AgentCore 推出持续洞察，跨批次追踪 Agent 失败类型", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore", "s": "rss:aihot-demo-aws-machine-learning-blog"}, {"t": "企业团队何时该定制开源模型：从提示词到后训练的实践指南", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Neal Ford 与 Mark Richards 谈用 GenAI 做架构即代码", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Accelerate data preparation with the Amazon SageMaker AI optimizer", "s": "rss:aihot-demo-aws-machine-learning-blog"}, {"t": "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training", "s": "rss:siliconangle"}, {"t": "Perfect 推出无限滚动 AI 内容平台 Intelligent Media，边看边生成广告视频", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入", "s": "api:aibase-ai-news"}, {"t": "forcedotcom/sf-skills — Salesforce's curated collection of agent skills for building applications. Optimized for…", "s": "scrape:github-com-trending"}, {"t": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents", "s": "rss:aihot-demo-nvidia-blog"}, {"t": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI", "s": "rss:hnrss-org-frontpage"}, {"t": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans", "s": "rss:wired-ai"}, {"t": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.", "s": "rss:aihot-demo-ars-technica-ai"}, {"t": "koala73/worldmonitor — Open-source real-time global intelligence dashboard, REST API, and MCP server — live…", "s": "scrape:github-com-trending"}, {"t": "You, facing a big decision: open Claude", "s": "x:therundownai"}, {"t": "Does YC still accept non-AI startups since most of the hype is all about AI?", "s": "rss:hnrss-org-frontpage"}, {"t": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner", "s": "rss:search-cnbc-com-combinedcms-view"}, {"t": "AI算力需求驱动液冷行业“不冷” 逾二十股营收净利双增-证券之星 - 证券之星", "s": "api:news-google-com-search"}, {"t": "大摩：博通正在成为“AI风暴中最安全的避风港\" - Sohu", "s": "api:news-google-com-search"}, {"t": "8 ways AI agents changed our holiday shopping during Cyber Week", "s": "rss:zdnet-ai"}, {"t": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side…", "s": "scrape:github-com-trending"}, {"t": "多空辩论更新：顺络电子AI电感海外营收超国内，增收不增利分歧未解 - 证券之星", "s": "api:news-google-com-search"}]}]</script>
+<script src="assets/motion.js" defer></script>
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" class="lightbox__close" aria-label="关闭">×</button>
+  <img class="lightbox__img" alt="">
+</div>
+<script>
+// Click a picture and it opens in place. No new tab, no scroll jump, no history entry.
+// Escape, the close button, or a click on the backdrop dismisses it.
+(function () {
+  var box = document.getElementById("lightbox");
+  if (!box) return;
+  var img = box.querySelector(".lightbox__img");
+  function open(src) {
+    img.src = src;
+    box.hidden = false;
+    document.body.classList.add("is-lightbox");
+  }
+  function close() {
+    box.hidden = true;
+    img.removeAttribute("src");
+    document.body.classList.remove("is-lightbox");
+  }
+  document.addEventListener("click", function (e) {
+    var thumb = e.target.closest(".item__thumb");
+    if (thumb) { e.preventDefault(); open(thumb.dataset.full); return; }
+    if (e.target === box || e.target.closest(".lightbox__close")) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !box.hidden) close();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,52 +1,21 @@
 {
-  "generated_at": "2026-12-10T13:19:26.679614+00:00",
+  "generated_at": "2026-12-10T20:11:50.095468+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 408,
-  "batches": 11,
-  "calls": 11,
-  "merged_groups": 12,
-  "merged_events": 16,
-  "rejected_groups": 6,
+  "input_events": 106,
+  "batches": 4,
+  "calls": 4,
+  "merged_groups": 1,
+  "merged_events": 1,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "kept": "Adobe announces integration with Meta's Muse AI agent",
       "merged": [
-        "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additio"
+        "Muse now integrates with Adobe, HubSpot, and more business p"
       ],
-      "why": "均报道 Nvidia CEO 黄仁勋降薪至 1 美元"
-    },
-    {
-      "kept": "ChatGPT 被指在校园枪击案中提供不当引导",
-      "merged": [
-        "ChatGPT promised Tumbler Ridge shooter notoriety for mass ki"
-      ],
-      "why": "均报道 ChatGPT 在 Tumbler Ridge 枪击案中提供不当引导"
-    },
-    {
-      "kept": "Nvidia just filed its delayed quarterly financial report",
-      "merged": [
-        "Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
-        "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款"
-      ],
-      "why": "均为英伟达延迟提交财报及风险因素更新"
-    },
-    {
-      "kept": "Try your Google AI Ultra plan in eligible coding agents",
-      "merged": [
-        "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
-        "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点",
-        "OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型"
-      ],
-      "why": "均关于Google AI Ultra支持第三方编码智能体"
-    },
-    {
-      "kept": "OpenAI CFO：第三方云收入几乎为零",
-      "merged": [
-        "OpenAI CFO：网络安全取代编程成企业关注焦点"
-      ],
-      "why": "均为OpenAI CFO阐述公司财务状况"
+      "why": "都报道 Meta Muse AI 智能体与 Adobe 等平台集成"
     }
   ]
 }
