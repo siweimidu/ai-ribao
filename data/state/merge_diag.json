@@ -1,51 +1,50 @@
 {
-  "generated_at": "2026-12-10T05:16:19.527374+00:00",
+  "generated_at": "2026-12-10T08:43:56.839021+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 307,
-  "batches": 9,
-  "calls": 9,
+  "input_events": 346,
+  "batches": 10,
+  "calls": 10,
   "merged_groups": 10,
-  "merged_events": 13,
-  "rejected_groups": 5,
+  "merged_events": 14,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "微软总裁警告：AI智能体开始用人类无法理解的语言互相交流 - 华尔街日报中文网",
+      "kept": "Nvidia just filed its delayed quarterly financial report",
       "merged": [
-        "微软总裁警告：新型AI语言难以解读且监控困难 - 新浪网"
+        "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+        "NVIDIA 披露因 Megaspeed 遭传票"
       ],
-      "why": "均为微软总裁警告AI智能体使用难懂语言交流"
+      "why": "均涉及英伟达10-Q补交及出口合规/走私调查披露"
     },
     {
-      "kept": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+      "kept": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
       "merged": [
-        "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品"
+        "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端内协同"
       ],
-      "why": "均为Anthropic推出Claude探索页面支持共享复用"
+      "why": "同一作者开源Agent Cast Skill协同工具"
     },
     {
-      "kept": "Nvidia warns of 'material' fines, issues top brass $15 million apiece",
+      "kept": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
       "merged": [
-        "Nvidia Warns Investors of Potential Financial Fallout From J"
+        "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低 9.3%"
       ],
-      "why": "均为英伟达就黄仁勋丑闻警告财务影响及高管薪酬"
+      "why": "OpenAI与马自达合作优化汽车设计"
     },
     {
-      "kept": "上海临港举办AI出海服务合作大会，加快构建全链路服务体系 - 上观新闻",
+      "kept": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Ret",
       "merged": [
-        "临港AI产品出海矩阵持续壮大，一站式合规服务加速前置 - 上观新闻",
-        "适配AI大模型出海新需求，临港新片区数据跨境合规服务迈入2.0版 - 上观新闻",
-        "从数据跨境1.0到2.0：临港打造AI出海全链条服务体系 - 上观新闻"
+        "Meta 的 Muse AI 智能体登陆台湾"
       ],
-      "why": "均报道上海临港地区构建AI产品出海合规与服务体系的相关动态"
+      "why": "Meta Muse AI智能体相关进展"
     },
     {
       "kept": "AI Infra 的下一场效率革命：从极致优化到自我进化",
       "merged": [
         "AI Infra 的下一场效率革命：从极致优化到自我进化 - InfoQ.cn"
       ],
-      "why": "均为InfoQ发布的关于AI Infra效率革命的相同文章"
+      "why": "完全相同的标题，来源不同但内容一致"
     }
   ]
 }
