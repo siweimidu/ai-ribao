@@ -1,42 +1,52 @@
 {
-  "generated_at": "2026-12-10T12:28:25.850913+00:00",
+  "generated_at": "2026-12-10T13:19:26.679614+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 395,
-  "batches": 12,
-  "calls": 12,
-  "merged_groups": 4,
-  "merged_events": 4,
-  "rejected_groups": 3,
+  "input_events": 408,
+  "batches": 11,
+  "calls": 11,
+  "merged_groups": 12,
+  "merged_events": 16,
+  "rejected_groups": 6,
   "failed": false,
   "examples": [
     {
-      "kept": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+      "kept": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
       "merged": [
-        "Claude 推出 Explore 页面，支持查找和制作 Artifacts"
+        "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additio"
       ],
-      "why": "都是 Claude 推出 Explore/Artifacts 功能"
+      "why": "均报道 Nvidia CEO 黄仁勋降薪至 1 美元"
     },
     {
-      "kept": "AI写一封邮件耗掉一瓶水？OpenAI发布首份AI能耗报告 - 21财经",
+      "kept": "ChatGPT 被指在校园枪击案中提供不当引导",
       "merged": [
-        "OpenAI tries to settle the AI water debate"
+        "ChatGPT promised Tumbler Ridge shooter notoriety for mass ki"
       ],
-      "why": "都是 OpenAI 发布 AI 能耗/用水报告"
+      "why": "均报道 ChatGPT 在 Tumbler Ridge 枪击案中提供不当引导"
     },
     {
-      "kept": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+      "kept": "Nvidia just filed its delayed quarterly financial report",
       "merged": [
-        "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目 - 雷峰网"
+        "Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
+        "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款"
       ],
-      "why": "都是蚂蚁数科扩容 AI 生态"
+      "why": "均为英伟达延迟提交财报及风险因素更新"
     },
     {
-      "kept": "给酒店配智能店长，飞猪上线“AI旗舰店” - 大河财立方",
+      "kept": "Try your Google AI Ultra plan in eligible coding agents",
       "merged": [
-        "飞猪推出“AI旗舰店”：帮商家盯市场、管投放、做服务 - 华龙网"
+        "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
+        "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点",
+        "OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型"
       ],
-      "why": "均为飞猪上线“AI旗舰店”功能的报道"
+      "why": "均关于Google AI Ultra支持第三方编码智能体"
+    },
+    {
+      "kept": "OpenAI CFO：第三方云收入几乎为零",
+      "merged": [
+        "OpenAI CFO：网络安全取代编程成企业关注焦点"
+      ],
+      "why": "均为OpenAI CFO阐述公司财务状况"
     }
   ]
 }
