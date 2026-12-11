@@ -33,8 +33,9 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/siweimidu/x-post2image.git xp2i
           cd xp2i
-          (npm install --no-audit --no-fund || npm ci || true)
-          (npx --yes playwright install --with-deps chromium || true)
+          npm install --no-audit --no-fund || true
+          npm install playwright --no-audit --no-fund || true
+          npx playwright install --with-deps chromium || true
           node -e "try{require('playwright');console.log('playwright OK')}catch(e){console.log('playwright MISSING '+e.message)}"
 
       - name: 采集并渲卡（xmon RSS → 原生推特卡）
