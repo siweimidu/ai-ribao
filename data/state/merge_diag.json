@@ -1,50 +1,49 @@
 {
-  "generated_at": "2026-12-11T04:13:15.726590+00:00",
+  "generated_at": "2026-12-11T12:25:00.868702+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 296,
-  "batches": 8,
-  "calls": 8,
-  "merged_groups": 8,
-  "merged_events": 11,
-  "rejected_groups": 6,
+  "input_events": 352,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 5,
+  "merged_events": 5,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei reveale",
+      "kept": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning sys",
       "merged": [
-        "《时代》将 Dario Amodei 选为 2026 年度人物"
+        "Black Forest Labs 收购 mimic robotics"
       ],
-      "why": "均为《时代》杂志将 Dario Amodei 选为年度人物的报道"
+      "why": "都是Black Forest收购Mimic机器人实验室"
     },
     {
-      "kept": "Google’s new Gemini transcription models are built right into the app",
+      "kept": "Google 为 Chrome 中的 Gemini 推出三项 Skills 更新",
       "merged": [
-        "Gemini Transcribe 1",
-        "Google 推出两款 Gemini 语音转写模型"
+        "Gemini Notebook 的 Comics 功能向所有网页端用户开放"
       ],
-      "why": "均为谷歌发布 Gemini 语音转写模型"
+      "why": "都是Gemini Notebook功能向网页端开放"
     },
     {
-      "kept": "e chi 分析 Claude 编造的语言 Gaberil",
+      "kept": "小米发布 AI 眼镜 Pro：支持 4K 录像与眼动追踪",
       "merged": [
-        "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代"
+        "派早报：小米推出多款新品等"
       ],
-      "why": "均为 Anthropic 模型自创语言 Gaberil"
+      "why": "小米发布AI眼镜Pro的单品新闻与派早报汇总稿"
     },
     {
-      "kept": "16岁上海高中生用AI手搓游戏，粉丝超60万，对话UP主“土豆味小哲” - 上观新闻",
+      "kept": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课",
       "merged": [
-        "这个16岁的上海名校高中生，用AI手搓出了450万人次玩的爆款游戏 - 上观新闻"
+        "香港明年4月将推出为期18个月全民免费AI技能提升计划"
       ],
-      "why": "均报道16岁上海高中生用AI做游戏"
+      "why": "均报道香港明年推出18个月免费AI技能提升计划"
     },
     {
-      "kept": "英伟达股价完全回吐黄仁勋回归带来的涨幅",
+      "kept": "微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni",
       "merged": [
-        "谁引爆美股AI抛售？英伟达跌超5%成“震中”，科技七巨头集体收跌；存储芯片全线重挫，闪迪跌超8% - 中国经营网"
+        "微信视觉团队发布并开源 WeMM-Embedding-Omni"
       ],
-      "why": "均涉及英伟达股价下跌及AI抛售"
+      "why": "均报道微信视觉团队开源WeMM-Embedding-Omni"
     }
   ]
 }
