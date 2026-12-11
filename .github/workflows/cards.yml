@@ -1,0 +1,60 @@
+name: AI Daily · Tweet Cards (推文→原生卡→云端)
+
+# 云端自动跑：拉 xmon RSS(355号/分钟/带图) → 逐条用 x-post2image 渲原生推特卡 → 推 ai-daily-media + manifest 到 Pages。
+# 一天三次（北京时间）：06:00 / 10:00 / 16:00。也可在 Actions 页面点「Run workflow」手动触发（= 软件里的手动按钮的云端侧）。
+
+on:
+  schedule:
+    - cron: '0 22 * * *'   # UTC 22:00 = 北京 06:00
+    - cron: '0 2 * * *'    # UTC 02:00 = 北京 10:00
+    - cron: '0 8 * * *'    # UTC 08:00 = 北京 16:00
+  workflow_dispatch: {}
+
+concurrency:
+  group: tweet-cards
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: 克隆你的 x-post2image（原生卡渲染器）
+        run: |
+          git clone --depth 1 https://github.com/siweimidu/x-post2image.git xp2i
+          cd xp2i
+          (npm install --no-audit --no-fund || npm ci || true)
+          (npx --yes puppeteer browsers install chrome || true)
+
+      - name: 采集并渲卡（xmon RSS → 原生推特卡）
+        env:
+          XMON_FEED: ${{ vars.XMON_FEED || 'https://siweimidu.github.io/ai-daily-xmon/feed.xml' }}
+          LIMIT: '16'
+          XP2I_DIR: xp2i
+          MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
+          MEDIA_REPO: ${{ vars.MEDIA_REPO || 'siweimidu/ai-daily-media' }}
+        run: node cards/tweet_cards_cloud.mjs
+
+      - name: 提交 manifest 到站点（供本地 pull）
+        continue-on-error: true
+        run: |
+          git config user.name ai-ribao-bot
+          git config user.email bot@local
+          git add data/digests/site/api 2>/dev/null || true
+          git commit -m "cards manifest $(date -u +%F)" || echo "no change"
+          git push || echo "push skipped"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tweet-cards
+          path: cards/out/
