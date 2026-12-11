@@ -25,14 +25,16 @@ list.sort((a, b) => b.ts - a.ts); list = list.slice(0, LIMIT);
 const manifest = { date: DATE, generatedAt: new Date().toISOString(), items: [] };
 for (const x of list) {
   const png = path.resolve(OUT, 'tw-' + x.sid + '.png');
-  try {
-    execFileSync('node', ['scripts/x-post2image.mjs', x.link, '--out', png, '--theme', 'light', '--translate', 'zh-CN', '--layout', 'auto', '--width', '1200', '--scale', '1', '--json'], { cwd: path.resolve(XP2I), stdio: 'pipe', timeout: 150000 });
-  } catch (e) { const er = String((e.stderr || e.stdout || e.message || '')).replace(/\s+/g, ' ').slice(-600); console.log('skip ' + x.sid + ' :: ' + er); try { fs.rmSync(png, { force: true }); } catch { } continue; }
+  let translated = true, serr = '';
+  const runX = (extra, tmo) => execFileSync('node', ['scripts/x-post2image.mjs', x.link, '--out', png, '--theme', 'light', '--layout', 'auto', '--width', '1200', '--scale', '1', '--json', ...extra], { cwd: path.resolve(XP2I), stdio: 'pipe', timeout: tmo });
+  try { runX(['--translate', 'zh-CN', '--translation-provider', 'google'], 240000); }
+  catch (e) { translated = false; serr = String((e.stderr || e.stdout || e.message || '')).replace(/\s+/g, ' ').slice(-300); try { fs.rmSync(png, { force: true }); } catch { }
+    try { runX([], 120000); console.log('  untranslated-fallback ' + x.sid); } catch (e2) { console.log('skip ' + x.sid + ' :: ' + serr); try { fs.rmSync(png, { force: true }); } catch { } continue; } }
   if (!fs.existsSync(png)) { console.log('skip ' + x.sid + ' (no png)'); continue; }
   // 1.26:1 上片版
   const pngV = path.join(OUT, 'tw-' + x.sid + '-video.png');
   try { execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', png, '-vf', 'crop=iw:min(ih\\,iw/1.26):0:0,scale=1260:-2', pngV], { stdio: 'ignore' }); } catch { fs.copyFileSync(png, pngV); }
-  manifest.items.push({ event_id: 'tw-' + x.sid, title: x.title, statusId: x.sid, original_url: x.link, published: x.pub, card_png: 'tw-' + x.sid + '.png', card_video_png: 'tw-' + x.sid + '-video.png', via: ['xmon-rss', 'x-post2image'] });
+  manifest.items.push({ event_id: 'tw-' + x.sid, title: x.title, statusId: x.sid, original_url: x.link, published: x.pub, translated, card_png: 'tw-' + x.sid + '.png', card_video_png: 'tw-' + x.sid + '-video.png', via: ['xmon-rss', 'x-post2image'] });
   console.log('ok ' + x.sid);
 }
 fs.writeFileSync(path.join(OUT, 'cards-' + DATE + '.json'), JSON.stringify(manifest, null, 2));
