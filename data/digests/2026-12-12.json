@@ -1,0 +1,2536 @@
+{
+ "digest": {
+  "date": "2026-12-12",
+  "kind": "deep",
+  "generated_at": "2026-12-11T20:37:47.762167Z",
+  "window_start": "2026-12-10T08:37:47.762167Z",
+  "window_end": "2026-12-11T20:37:47.762167Z",
+  "headline": "Claude Code v2.1.346 发布并新增沙箱权限选项",
+  "top_events": [
+   {
+    "event_id": "ec1600319633dc7",
+    "title": "Claude Code v2.1.346 发布：新增 macOS 沙箱仓库权限与 OTEL 追踪选项",
+    "member_item_ids": [
+     "1457172ea0fa90f2",
+     "5fe8c1bbb3e9dd32"
+    ],
+    "primary_item_id": "5fe8c1bbb3e9dd32",
+    "source_ids": [
+     "rss:aihot-news",
+     "rss:aihot-news-all"
+    ],
+    "all_urls": [
+     "https://aihot.news/items/q7ajlheinb0jiv9xz9xdxn962"
+    ],
+    "independent_source_count": 2,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T19:54:56Z",
+     "2026-12-11T19:54:56Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "multi_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 18.955199,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.268,
+     "substance_chars": 161.0,
+     "substance_factor": 0.699,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.25,
+     "heat": 0.307946,
+     "h_corroboration": 0.5646,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.4025,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9851,
+     "significance": 1.0,
+     "not_ai": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 1.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 18.955199,
+     "rubric_score": 5.5,
+     "rubric_multiplier": 0.685,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "开发生态"
+    }
+   },
+   {
+    "event_id": "e25b16cf8b4293b",
+    "title": "Midjourney 发布 V9 图像模型并改版网站",
+    "member_item_ids": [
+     "965cacbe4210c68e",
+     "b1d3e38e68f2e57f",
+     "daab23ca8ce4506c"
+    ],
+    "primary_item_id": "b1d3e38e68f2e57f",
+    "source_ids": [
+     "rss:aihot-news",
+     "rss:aihot-news-all",
+     "rss:aihot-demo-the-decoder"
+    ],
+    "all_urls": [
+     "https://aihot.news/items/o75v4whpa5ysiofaq32nu07ga",
+     "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+    ],
+    "independent_source_count": 3,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T19:43:33Z",
+     "2026-12-11T19:43:33Z"
+    ],
+    "unique_facts": {
+     "merged_titles": [
+      "Midjourney is back with a major V9 update to its AI image generator"
+     ]
+    },
+    "confidence": 1.0,
+    "evidence_level": "multi_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 42.31134,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.727,
+     "substance_chars": 436.0,
+     "substance_factor": 1.0,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.25,
+     "heat": 0.425118,
+     "h_corroboration": 0.7124,
+     "h_magnitude": 0.0744,
+     "h_engagement": 0.0,
+     "h_reach": 0.6826,
+     "h_substance": 1.0,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9812,
+     "significance": 1.6,
+     "widely_reported": 1.6,
+     "sig_model": 0.0,
+     "sig_release": 1.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.2727,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 42.31134,
+     "rubric_score": 8.5,
+     "rubric_multiplier": 0.895,
+     "rubric_band": "高价值",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": false,
+     "section": "模型发布"
+    }
+   },
+   {
+    "event_id": "e6337d277728130",
+    "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+    "member_item_ids": [
+     "ae29b90d66030531"
+    ],
+    "primary_item_id": "ae29b90d66030531",
+    "source_ids": [
+     "rss:aihot-demo-the-decoder"
+    ],
+    "all_urls": [
+     "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T17:47:29Z",
+     "2026-12-11T17:47:29Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6337d277728130-m001-532f4b41.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 37.878982,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.878,
+     "substance_chars": 527.0,
+     "substance_factor": 1.0,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.422776,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.2975,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 1.0,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9431,
+     "significance": 2.2,
+     "lab_announcement": 2.2,
+     "sig_model": 0.0,
+     "sig_release": 1.0,
+     "sig_lab": 1.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.5455,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.15,
+     "vendor_subject": "qwen",
+     "score": 37.878982,
+     "rubric_score": 8.5,
+     "rubric_multiplier": 0.895,
+     "rubric_band": "高价值",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": false,
+     "section": "模型发布"
+    }
+   },
+   {
+    "event_id": "ecabf4c829ca308",
+    "title": "Congress is trying to govern AI with blunt instruments",
+    "member_item_ids": [
+     "f0f58e9f3a3d2c95"
+    ],
+    "primary_item_id": "f0f58e9f3a3d2c95",
+    "source_ids": [
+     "rss:semafor"
+    ],
+    "all_urls": [
+     "https://www.semafor.com/article/12/11/2026/congress-is-trying-to-govern-ai-with-blunt-instruments"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T17:11:07Z",
+     "2026-12-11T17:11:07Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ecabf4c829ca308-m001-dc97c3ec.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 12.714183,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 1.0,
+     "substance_chars": 2207.0,
+     "substance_factor": 1.0,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.303085,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 1.0,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9317,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 12.714183,
+     "rubric_score": 7.0,
+     "rubric_multiplier": 0.79,
+     "rubric_band": "高价值",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": false,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "e375e2876e1f5e2",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "member_item_ids": [
+     "b6a7782beea9bb29"
+    ],
+    "primary_item_id": "b6a7782beea9bb29",
+    "source_ids": [
+     "rss:aihot-demo-techcrunch-ai"
+    ],
+    "all_urls": [
+     "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T16:05:06Z",
+     "2026-12-11T16:05:06Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e375e2876e1f5e2-m001-831c9653.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 9.896738,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.387,
+     "substance_chars": 232.0,
+     "substance_factor": 0.853,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.276687,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.58,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9117,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 9.896738,
+     "rubric_score": 7.0,
+     "rubric_multiplier": 0.79,
+     "rubric_band": "高价值",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": false,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "e6c3acd8298014f",
+    "title": "Companies torn on who takes the blame for rogue AI agents",
+    "member_item_ids": [
+     "3aa0a142c0e179f1"
+    ],
+    "primary_item_id": "3aa0a142c0e179f1",
+    "source_ids": [
+     "rss:semafor"
+    ],
+    "all_urls": [
+     "https://www.semafor.com/article/12/11/2026/companies-torn-on-who-takes-the-blame-for-rogue-ai-agents"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T17:09:05Z",
+     "2026-12-11T17:09:05Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6c3acd8298014f-m001-2465ed71.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 19.917071,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 1.0,
+     "substance_chars": 1034.0,
+     "substance_factor": 1.0,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.303048,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 1.0,
+     "h_velocity": 1.0,
+     "h_freshness": 0.931,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 19.917071,
+     "rubric_score": 6.5,
+     "rubric_multiplier": 0.755,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "e549d7109469d8e",
+    "title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
+    "member_item_ids": [
+     "3c8f23957614dd5a"
+    ],
+    "primary_item_id": "3c8f23957614dd5a",
+    "source_ids": [
+     "rss:siliconangle"
+    ],
+    "all_urls": [
+     "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T20:24:25Z",
+     "2026-12-11T20:24:25Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 11.733581,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.902,
+     "substance_chars": 541.0,
+     "substance_factor": 1.0,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.306903,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 1.0,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9953,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 11.733581,
+     "rubric_score": 6.0,
+     "rubric_multiplier": 0.72,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "e50a67b88dfa1ab",
+    "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+    "member_item_ids": [
+     "c7fe7bb3c9858688"
+    ],
+    "primary_item_id": "c7fe7bb3c9858688",
+    "source_ids": [
+     "api:aibase-ai-news"
+    ],
+    "all_urls": [
+     "https://www.aibase.com/zh/news/32859"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T17:34:52Z",
+     "2026-12-11T17:34:52Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 6.259146,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.202,
+     "substance_chars": 121.0,
+     "substance_factor": 0.612,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.261679,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.3025,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9391,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 6.259146,
+     "rubric_score": 6.0,
+     "rubric_multiplier": 0.72,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "ed2e2fed5fd59c5",
+    "title": "Altman 回应 GPT-7 期待",
+    "member_item_ids": [
+     "a4bdf1ef1d88e260",
+     "e245fb0ff98c5d1f"
+    ],
+    "primary_item_id": "e245fb0ff98c5d1f",
+    "source_ids": [
+     "rss:aihot-news",
+     "rss:aihot-news-all"
+    ],
+    "all_urls": [
+     "https://aihot.news/items/xfbvqdrel6q7dj36ylu6wqud4"
+    ],
+    "independent_source_count": 2,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T19:31:10Z",
+     "2026-12-11T19:31:10Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "multi_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 12.432774,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.153,
+     "substance_chars": 92.0,
+     "substance_factor": 0.549,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.25,
+     "heat": 0.29711,
+     "h_corroboration": 0.5646,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.23,
+     "h_velocity": 1.0,
+     "h_freshness": 0.977,
+     "significance": 1.0,
+     "sig_model": 1.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 12.432774,
+     "rubric_score": 5.5,
+     "rubric_multiplier": 0.685,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "技术与洞察"
+    }
+   },
+   {
+    "event_id": "e918f8654e98cf2",
+    "title": "马斯克：未来两至三年内，AI智能体消耗的Token数量将达到人类用户的1000倍 - 大河财立方",
+    "member_item_ids": [
+     "2fac5e6ea00a5a93"
+    ],
+    "primary_item_id": "2fac5e6ea00a5a93",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTDFXRWhwZlhsSFM5NmRYVlJCclpZMEIzcFlhNldkQkJTTFNaM1p3MnRLUlVkNlhGTkNUNHZxcjlHd0VFRHJWSWNfb2dzX2U4R3dv?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T20:16:28Z",
+     "2026-12-11T20:16:28Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 4.645619,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.077,
+     "substance_chars": 46.0,
+     "substance_factor": 0.45,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.253636,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.115,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9925,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5938,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.6831,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 4.645619,
+     "rubric_score": 5.5,
+     "rubric_multiplier": 0.685,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "技术与洞察"
+    }
+   },
+   {
+    "event_id": "ec06bc01fe9bdd9",
+    "title": "cloudflare/security-audit-skill — A coding-agent skill for multi-phase security audits with independently verified…",
+    "member_item_ids": [
+     "3f2211fca1a8ba8b"
+    ],
+    "primary_item_id": "3f2211fca1a8ba8b",
+    "source_ids": [
+     "scrape:github-com-trending"
+    ],
+    "all_urls": [
+     "https://github.com/cloudflare/security-audit-skill"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": null,
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ec06bc01fe9bdd9-m001-e6c570ec.webp",
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ec06bc01fe9bdd9-m001-9783be3b.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 4.632205,
+    "rank_components": {
+     "source_weight": 1.0,
+     "source_damped": 1.0,
+     "substance": 0.178,
+     "substance_chars": 107.0,
+     "substance_factor": 0.582,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.136735,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.2675,
+     "h_velocity": 0.0,
+     "h_freshness": 0.225,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.35,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 4.632205,
+     "rubric_score": 5.5,
+     "rubric_multiplier": 0.685,
+     "rubric_band": "有趣",
+     "tier": "T1_5",
+     "tier_threshold": 60.0,
+     "tier_shortfall": true,
+     "section": "开发生态"
+    }
+   },
+   {
+    "event_id": "ec1779f0f060476",
+    "title": "从AI到“SI”：NIST《风险管理框架2.0》草案对您的AI治理计划意味着什么 - Foley & Lardner LLP",
+    "member_item_ids": [
+     "83be7ede4d2924cc"
+    ],
+    "primary_item_id": "83be7ede4d2924cc",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVEdKSmU4WGQ5MTQxSjVYNzZNV0U0Qy1YRzBDa2N5ZHpfWkNXckdRTHZvOTFVYlZwMFRwNnhaRnc5dWlpeTJpeGZEcVVfZkhRcnZCczlqUUMtWWxmM01WVldJdVRGRUtDWHNQYlpaQWNKREVmTzdEYTAzaE05dVdsYVc2cE1TZ1Q5Yml6TlpIZjduQ1hDaWdlSmZWOTZFX0swLUdkYjBINzRwcUZBMnFpby1NOHB4WEN3dnNxWmNVZm9mQ3hSVVQyTWdzMkV3eXJEc19Lc0dkSndSRlFobXhIUnQ1S1JLek1S?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T18:55:44Z",
+     "2026-12-11T18:55:44Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 4.436305,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.1,
+     "substance_chars": 60.0,
+     "substance_factor": 0.48,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.254093,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.15,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9651,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 4.436305,
+     "rubric_score": 5.5,
+     "rubric_multiplier": 0.685,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "ef6c963b0f99491",
+    "title": "黄仁勋承诺收紧AI芯片管控 外交部回应 - 东方财富网",
+    "member_item_ids": [
+     "38dc57587124ce35"
+    ],
+    "primary_item_id": "38dc57587124ce35",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZVFoVmVseVc5ZGtrNEh0eEtqVVdwcFdkWlR3ZTRmYTd1WXVZTHVfS3BEMWZ3NjBSTUZBV293dDdWclFpRWJiZ3l3amJsVEtyQWpUUG1RVEFjejM4T3NudA?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T16:18:45Z",
+     "2026-12-11T16:18:45Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 3.614691,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.042,
+     "substance_chars": 25.0,
+     "substance_factor": 0.404,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.24588,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.0625,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9158,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 3.614691,
+     "rubric_score": 5.5,
+     "rubric_multiplier": 0.685,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "ee3df30abd50409",
+    "title": "Anthropic 经济学家预测 AI 两年内超越人类",
+    "member_item_ids": [
+     "034f370c986821dc",
+     "069175778d9769b9",
+     "0bfcc6f9e777a4bb",
+     "86ba73b5cf073029",
+     "a9595ab314446422",
+     "ebac39066d918a18",
+     "f2930d18477e1495"
+    ],
+    "primary_item_id": "ebac39066d918a18",
+    "source_ids": [
+     "rss:aihot-news",
+     "rss:aihot-news-all",
+     "rss:aihot-demo-the-decoder"
+    ],
+    "all_urls": [
+     "https://aihot.news/items/lf93pmzgeafjoiw5rqortdgkc",
+     "https://aihot.news/items/yhe9nw2f7euk762l32pkhtxj1",
+     "https://aihot.news/items/ymsry13mdd4ba6fufsa5nje2p",
+     "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+    ],
+    "independent_source_count": 3,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T19:04:21Z",
+     "2026-12-11T19:34:23Z"
+    ],
+    "unique_facts": {
+     "merged_titles": [
+      "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
+     ]
+    },
+    "confidence": 0.9,
+    "evidence_level": "multi_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ee3df30abd50409-m001-8f7ea4c5.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 30.671658,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.788,
+     "substance_chars": 473.0,
+     "substance_factor": 1.0,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.25,
+     "heat": 0.424326,
+     "h_corroboration": 0.7124,
+     "h_magnitude": 0.0744,
+     "h_engagement": 0.0,
+     "h_reach": 0.6826,
+     "h_substance": 1.0,
+     "h_velocity": 1.0,
+     "h_freshness": 0.968,
+     "significance": 1.6,
+     "widely_reported": 1.6,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 1.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.2727,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 30.671658,
+     "rubric_score": 5.0,
+     "rubric_multiplier": 0.65,
+     "rubric_band": "有趣",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "技术与洞察"
+    }
+   },
+   {
+    "event_id": "ed446577416cbba",
+    "title": "DietrichGebert/ponytail — Makes your AI agent think like the laziest senior dev in the room. The best code is the…",
+    "member_item_ids": [
+     "aff5a5cb182ebff1"
+    ],
+    "primary_item_id": "aff5a5cb182ebff1",
+    "source_ids": [
+     "scrape:github-com-trending"
+    ],
+    "all_urls": [
+     "https://github.com/DietrichGebert/ponytail"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": null,
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ed446577416cbba-m001-27e6e192.webp",
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ed446577416cbba-m001-5134bbd1.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 4.437976,
+    "rank_components": {
+     "source_weight": 1.0,
+     "source_damped": 1.0,
+     "substance": 0.182,
+     "substance_chars": 109.0,
+     "substance_factor": 0.586,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.137035,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.2725,
+     "h_velocity": 0.0,
+     "h_freshness": 0.225,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.35,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 4.437976,
+     "rubric_score": 5.0,
+     "rubric_multiplier": 0.65,
+     "rubric_band": "有趣",
+     "tier": "T1_5",
+     "tier_threshold": 60.0,
+     "tier_shortfall": true,
+     "section": "开发生态"
+    }
+   },
+   {
+    "event_id": "ef114c54bab41b1",
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "member_item_ids": [
+     "f5c664b8c73ba0ae"
+    ],
+    "primary_item_id": "f5c664b8c73ba0ae",
+    "source_ids": [
+     "rss:aihot-demo-google-research"
+    ],
+    "all_urls": [
+     "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T17:00:02Z",
+     "2026-12-11T17:00:02Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [
+     "https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ef114c54bab41b1-m001-f79049a0.webp"
+    ],
+    "needs_review": false,
+    "rank_score": 3.585145,
+    "rank_components": {
+     "source_weight": 1.5,
+     "source_damped": 1.1067,
+     "substance": 0.032,
+     "substance_chars": 19.0,
+     "substance_factor": 0.391,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.245731,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.0475,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9283,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 1.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 1.0,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 3.585145,
+     "rubric_score": 5.0,
+     "rubric_multiplier": 0.65,
+     "rubric_band": "有趣",
+     "tier": "T1",
+     "tier_threshold": 55.0,
+     "tier_shortfall": true,
+     "section": "其他"
+    }
+   },
+   {
+    "event_id": "ec06fe3b55067a5",
+    "title": "Claude 工具调用优先级",
+    "member_item_ids": [
+     "0fe0f30c2448c472",
+     "a85f1e21d8f109c9"
+    ],
+    "primary_item_id": "a85f1e21d8f109c9",
+    "source_ids": [
+     "rss:aihot-news",
+     "rss:aihot-news-all"
+    ],
+    "all_urls": [
+     "https://aihot.news/items/frij7k21o42fvselscb7umb7w"
+    ],
+    "independent_source_count": 2,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T20:00:02Z",
+     "2026-12-11T20:00:02Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "multi_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 16.633506,
+    "rank_components": {
+     "source_weight": 1.2,
+     "source_damped": 1.0466,
+     "substance": 0.285,
+     "substance_chars": 171.0,
+     "substance_factor": 0.72,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.25,
+     "heat": 0.309551,
+     "h_corroboration": 0.5646,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.4275,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9868,
+     "significance": 1.0,
+     "not_ai": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 16.633506,
+     "rubric_score": 4.0,
+     "rubric_multiplier": 0.58,
+     "rubric_band": "低优先",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "产品应用"
+    }
+   },
+   {
+    "event_id": "ef5fdddb642f9ee",
+    "title": "AI如何成为公共产品？专家热议：需技术突破和安全治理双线并重 - 东方财富网",
+    "member_item_ids": [
+     "eeed42d9af627f8c"
+    ],
+    "primary_item_id": "eeed42d9af627f8c",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Z2xucWlFalY0Vk9vQ25KWVhMTUlCcmtIMDhVc0FLRS1VaWdzTDFldFRublpUZEFFNGZJNGNWTWlwVE5wNV9LQjBEZVhDREctMUlxbXU0NUN1ajdyY3FwdlZZZmhkUQ?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T16:18:49Z",
+     "2026-12-11T16:18:49Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 3.065974,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.06,
+     "substance_chars": 36.0,
+     "substance_factor": 0.428,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.247532,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.09,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9158,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 3.065974,
+     "rubric_score": 3.5,
+     "rubric_multiplier": 0.545,
+     "rubric_band": "低优先",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "ee9ffca538d62a5",
+    "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+    "member_item_ids": [
+     "57716b6174f7aa3b"
+    ],
+    "primary_item_id": "57716b6174f7aa3b",
+    "source_ids": [
+     "api:hn-algolia-com-search"
+    ],
+    "all_urls": [
+     "https://twitter.com/jcenters/status/2131159012800626885"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T16:36:22Z",
+     "2026-12-11T16:36:22Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 8.962431,
+    "rank_components": {
+     "source_weight": 0.9,
+     "source_damped": 0.974,
+     "substance": 0.133,
+     "substance_chars": 80.0,
+     "substance_factor": 0.523,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.350778,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.8027,
+     "h_reach": 0.4307,
+     "h_substance": 0.2,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9211,
+     "significance": 1.0,
+     "not_ai": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.35,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 8.962431,
+     "rubric_score": 3.0,
+     "rubric_multiplier": 0.51,
+     "rubric_band": "低优先",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "产品应用"
+    }
+   },
+   {
+    "event_id": "ef6bcc7a2412fa6",
+    "title": "一条AI新赛道 何以在太湖之滨加速成形 - 东方财富网",
+    "member_item_ids": [
+     "1085b8033498d8d2"
+    ],
+    "primary_item_id": "1085b8033498d8d2",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RSXFmeVlsZXN0cld3eEo3dW5LN2tzSVFmMDZHdlliVmI0ZlBPRHpkN1EyOFY5NFE5LVhfblp2Z2RwQVZ4alFsSHhVUVd4NnZ6N1BaWGpqS2JQcG8tUFY5cTNoWXJrQQ?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T16:17:38Z",
+     "2026-12-11T16:17:38Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 2.691011,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.042,
+     "substance_chars": 25.0,
+     "substance_factor": 0.404,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.24586,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.0625,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9154,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 2.691011,
+     "rubric_score": 3.0,
+     "rubric_multiplier": 0.51,
+     "rubric_band": "低优先",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "e449219c8e28c49",
+    "title": "What to expect during ‘The AI Cloud Built for Human Discovery’ event: Join theCUBE Dec. 17",
+    "member_item_ids": [
+     "fc91dd69ba14adb9"
+    ],
+    "primary_item_id": "fc91dd69ba14adb9",
+    "source_ids": [
+     "rss:siliconangle"
+    ],
+    "all_urls": [
+     "https://siliconangle.com/2026/12/11/what-expect-ai-cloud-built-human-discovery-join-thecube-dec-17-coreweavecloud/"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T18:21:32Z",
+     "2026-12-11T18:21:32Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 7.112555,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.922,
+     "substance_chars": 553.0,
+     "substance_factor": 1.0,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.304422,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 1.0,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9539,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 7.112555,
+     "rubric_score": 2.0,
+     "rubric_multiplier": 0.44,
+     "rubric_band": "噪音",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "其他"
+    }
+   },
+   {
+    "event_id": "e4bd42dc3c20d22",
+    "title": "多空辩论更新：江波龙端侧AI新品列举未附量化，毛利率上移与周期峰值之争延续 - 证券之星",
+    "member_item_ids": [
+     "f61e09d256d90a26"
+    ],
+    "primary_item_id": "f61e09d256d90a26",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IS1hRdHJ5X3ZtaXd0ekY5VGFTSGJOc2hFUUlac1cxR2l1UlJxeFVIVGo1WTc4R19LVi1xaUlERFozR0RSQWs2ZGE4cUVUQjdja3p0akZOTVdVZEVsSXRmLUFB?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T19:41:34Z",
+     "2026-12-11T19:41:34Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 4.63793,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.07,
+     "substance_chars": 42.0,
+     "substance_factor": 0.441,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.252315,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.105,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9805,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 1.0,
+     "focus_headline": 1.0,
+     "focus_source": 0.75,
+     "focus_multiplier": 1.0,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 4.63793,
+     "rubric_score": 2.0,
+     "rubric_multiplier": 0.44,
+     "rubric_band": "噪音",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "e656bfe8254b36b",
+    "title": "多空辩论更新：道通科技H股审核推进、AI续费率70%，利润下滑归因分歧未消 - 证券之星",
+    "member_item_ids": [
+     "bd8bf25ef75a46d1"
+    ],
+    "primary_item_id": "bd8bf25ef75a46d1",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NRVdtRnU5OXRfVEFuYlV6blNvTzlWY0xpbGJrZ3NPNFExSWNvOEhwSnRSOUFNTWJMam85bGc2YlFDVk1SSUlScHpjWEhWb19iaDBBWnhkb0ZxeDNLdkhRRjBn?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T18:07:53Z",
+     "2026-12-11T18:07:53Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 2.808315,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.07,
+     "substance_chars": 42.0,
+     "substance_factor": 0.441,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.250458,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.105,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9495,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 2.808315,
+     "rubric_score": 2.0,
+     "rubric_multiplier": 0.44,
+     "rubric_band": "噪音",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   },
+   {
+    "event_id": "ee3ed953c978796",
+    "title": "拒绝模式化：于和伟这句话，适合 AI 时代的任何行业、任何人 - 新浪网",
+    "member_item_ids": [
+     "164f59b39118c108"
+    ],
+    "primary_item_id": "164f59b39118c108",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMickFVX3lxTE5WdHZVN1pLdXduaG4taHdaZVI2d2pCcnRGTFkxTlRVeHpydDVDZ3RkNE1XZUY1YUpQWTk5a3JuYk5hcjZlQ0p6cUNlMkxGZnhrQ1RmaXdaOFBLTEVaaU4xYXQwTlplU2FVMHU2aGM1eFAydw?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T19:35:32Z",
+     "2026-12-11T19:35:32Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 2.48447,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.057,
+     "substance_chars": 34.0,
+     "substance_factor": 0.424,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.250992,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.085,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9785,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 2.48447,
+     "rubric_score": 2.0,
+     "rubric_multiplier": 0.44,
+     "rubric_band": "噪音",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "其他"
+    }
+   },
+   {
+    "event_id": "eb96f98a31906b1",
+    "title": "AI味儿，到底是什么味儿？ - 京报网",
+    "member_item_ids": [
+     "f1b16f46cfa9b112"
+    ],
+    "primary_item_id": "f1b16f46cfa9b112",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02ZHB0QjBzSGtDWWpqTEQ0MlVwQVRHNVFKTlRsZ29HR1dERHc5MnY3NjhLcjVHZmwwY0txZ2xLa1JCRGx3VFdnMk9BUGxhMmRKWTlPcFhXcHpqN3ZhbUE?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T16:17:55Z",
+     "2026-12-11T16:17:55Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 2.211288,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.028,
+     "substance_chars": 17.0,
+     "substance_factor": 0.387,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.244665,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.0425,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9155,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 2.211288,
+     "rubric_score": 2.0,
+     "rubric_multiplier": 0.44,
+     "rubric_band": "噪音",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "其他"
+    }
+   },
+   {
+    "event_id": "e18630afc856551",
+    "title": "引力传媒获评即创AI年度优秀案例 人机协同激活AI营销价值 - 东方财富网",
+    "member_item_ids": [
+     "3249c51f1750da43"
+    ],
+    "primary_item_id": "3249c51f1750da43",
+    "source_ids": [
+     "api:news-google-com-search"
+    ],
+    "all_urls": [
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4S3Z3NTRFVnBObTlLa2VULU9LWWRCODJjZHlYTHRSYmJFb2wwdlVzTDR2b2pEcUQxdE1vYlpoWDB6VGZKbWJjbl9ZaUJnd1I5YUpwMGo4QTdRRXNrZ0xkY0ZFdGNtZw?oc=5"
+    ],
+    "independent_source_count": 1,
+    "first_seen_at": "2026-12-11T20:28:03.690726Z",
+    "last_updated_at": "2026-12-11T20:28:03.690726Z",
+    "published_range": [
+     "2026-12-11T17:17:33Z",
+     "2026-12-11T17:17:33Z"
+    ],
+    "unique_facts": {},
+    "confidence": 1.0,
+    "evidence_level": "single_source",
+    "image_urls": [],
+    "needs_review": false,
+    "rank_score": 2.275304,
+    "rank_components": {
+     "source_weight": 1.1,
+     "source_damped": 1.0241,
+     "substance": 0.058,
+     "substance_chars": 35.0,
+     "substance_factor": 0.426,
+     "title_quality": 1.0,
+     "source_boost": 1.0,
+     "aihot_boost": 1.0,
+     "heat": 0.248455,
+     "h_corroboration": 0.3562,
+     "h_magnitude": 0.0,
+     "h_engagement": 0.0,
+     "h_reach": 0.4307,
+     "h_substance": 0.0875,
+     "h_velocity": 1.0,
+     "h_freshness": 0.9337,
+     "significance": 1.0,
+     "sig_model": 0.0,
+     "sig_release": 0.0,
+     "sig_lab": 0.0,
+     "sig_first_party": 0.0,
+     "magnitude_linear": 0.0,
+     "focus": 0.5,
+     "focus_headline": 0.5,
+     "focus_source": 0.75,
+     "focus_multiplier": 0.61,
+     "vendor_priority": 1.0,
+     "vendor_subject": "",
+     "score": 2.275304,
+     "rubric_score": 1.5,
+     "rubric_multiplier": 0.405,
+     "rubric_band": "噪音",
+     "tier": "T2",
+     "tier_threshold": 68.0,
+     "tier_shortfall": true,
+     "section": "行业动态"
+    }
+   }
+  ],
+  "trend_notes": [],
+  "source_coverage": {
+   "total": 193,
+   "active": 30,
+   "failed": 0,
+   "degraded": 0,
+   "blocked": 0,
+   "skipped": 0
+  },
+  "llm_usage": {
+   "calls": 94,
+   "prompt_tokens": 86381,
+   "completion_tokens": 14243,
+   "tokens": 100624,
+   "max_calls": 400,
+   "max_tokens": 2000000,
+   "dead_providers": {
+    "relay:apihub.agnes-ai.com#1": "auth: relay:apihub.agnes-ai.com#1: HTTP 403",
+    "relay:apihub.agnes-ai.com#2": "auth: relay:apihub.agnes-ai.com#2: HTTP 403",
+    "relay:apihub.agnes-ai.com#3": "auth: relay:apihub.agnes-ai.com#3: HTTP 403",
+    "relay:apihub.agnes-ai.com#0": "auth: relay:apihub.agnes-ai.com#0: HTTP 403",
+    "relay:apihub.agnes-ai.com#4": "auth: relay:apihub.agnes-ai.com#4: HTTP 403",
+    "relay:apihub.agnes-ai.com#5": "auth: relay:apihub.agnes-ai.com#5: HTTP 403",
+    "relay:apihub.agnes-ai.com#6": "auth: relay:apihub.agnes-ai.com#6: HTTP 403",
+    "relay:apihub.agnes-ai.com#7": "auth: relay:apihub.agnes-ai.com#7: HTTP 403",
+    "relay:apihub.agnes-ai.com#8": "auth: relay:apihub.agnes-ai.com#8: HTTP 403",
+    "relay:apihub.agnes-ai.com#9": "auth: relay:apihub.agnes-ai.com#9: HTTP 403",
+    "relay:apihub.agnes-ai.com#10": "auth: relay:apihub.agnes-ai.com#10: HTTP 403",
+    "relay:apihub.agnes-ai.com#11": "auth: relay:apihub.agnes-ai.com#11: HTTP 403",
+    "relay:apihub.agnes-ai.com#12": "auth: relay:apihub.agnes-ai.com#12: HTTP 403",
+    "relay:apihub.agnes-ai.com#13": "auth: relay:apihub.agnes-ai.com#13: HTTP 403",
+    "relay:apihub.agnes-ai.com#14": "auth: relay:apihub.agnes-ai.com#14: HTTP 403",
+    "relay:apihub.agnes-ai.com#15": "auth: relay:apihub.agnes-ai.com#15: HTTP 403",
+    "relay:apihub.agnes-ai.com#16": "auth: relay:apihub.agnes-ai.com#16: HTTP 403",
+    "relay:apihub.agnes-ai.com#17": "auth: relay:apihub.agnes-ai.com#17: HTTP 403",
+    "relay:apihub.agnes-ai.com#18": "auth: relay:apihub.agnes-ai.com#18: HTTP 403",
+    "relay:api.groq.com#0": "rate_limited(daily=True): relay:api.groq.com#0: HTTP 429",
+    "relay:api.groq.com#1": "rate_limited(daily=True): relay:api.groq.com#1: HTTP 429",
+    "relay:api.groq.com#2": "rate_limited(daily=True): relay:api.groq.com#2: HTTP 429",
+    "relay:api.groq.com#3": "rate_limited(daily=True): relay:api.groq.com#3: HTTP 429",
+    "relay:api.groq.com#4": "rate_limited(daily=True): relay:api.groq.com#4: HTTP 429"
+   },
+   "provider_failures": {
+    "relay:api.agnes-ai.cn#1": "rate_limited: relay:api.agnes-ai.cn#1: HTTP 429",
+    "relay:api.agnes-ai.cn#2": "rate_limited: relay:api.agnes-ai.cn#2: HTTP 429",
+    "relay:api.agnes-ai.cn#3": "rate_limited: relay:api.agnes-ai.cn#3: HTTP 429",
+    "relay:api.agnes-ai.cn#0": "rate_limited: relay:api.agnes-ai.cn#0: HTTP 429",
+    "groq": "rate_limited: groq: HTTP 429"
+   },
+   "calls_per_provider": {
+    "relay:api.agnes-ai.cn#2": 35,
+    "relay:api.agnes-ai.cn#0": 27,
+    "relay:api.agnes-ai.cn#1": 2,
+    "relay:api.agnes-ai.cn#3": 27,
+    "groq": 2,
+    "gemini": 1
+   }
+  },
+  "warnings": [
+   "中转密钥已读取：28 条",
+   "模型供应商 30 个（gemini, groq, relay:api.groq.com#0, relay:api.groq.com#1…）",
+   "配对复核合并 2 条",
+   "rubric 评分 29 条已打分 / 6 次调用 / 29 条打了两次（均差 2.03）（标准来源：/home/runner/work/ai-ribao/ai-ribao/config/profiles/ai-daily）",
+   "模型判定与 AI 无关并剔除 1 条：XiaomingX/ai-money-maker（公式 0.61）",
+   "跨天语义去重剔除 2 条（与 7 天内重复）",
+   "搜索引擎索引时间不可信，剔除 11 条单源搜索命中"
+  ],
+  "counts": {
+   "events": 26,
+   "events_considered": 65,
+   "multi_source_events": 5,
+   "items_after_window": 212,
+   "items_merged_away": 87,
+   "distinct_sources_in_head": 11,
+   "head_max_source_share": 30,
+   "dropped_unknown": 95,
+   "dropped_no_url": 1,
+   "late_or_ignored": 8835
+  }
+ },
+ "sections": {
+  "community": [
+   "ee9ffca538d62a5"
+  ],
+  "dev": [
+   "ec06bc01fe9bdd9",
+   "ed446577416cbba",
+   "e02dd5c06e99c81",
+   "e03ab3da77ec592",
+   "e05bc60e2ef1765",
+   "e06935f7a6edf40",
+   "e237e85d43354aa",
+   "e275e88cd2b9555",
+   "e35f5c2fb46e1d1",
+   "e45f5c1a47bd09b",
+   "e47e809715dc439",
+   "e647031d541f055",
+   "e9f88c2f42bb597",
+   "ec55c9d95d062a6",
+   "eeacd8a6cf41e9b"
+  ],
+  "digest": [
+   "ee3df30abd50409",
+   "ec1600319633dc7",
+   "e314040c43b7acb",
+   "e53e293af0fcbf0",
+   "ede43250dd8629e"
+  ],
+  "lab-official": [
+   "ef114c54bab41b1",
+   "e450d8db50bea4b"
+  ],
+  "media": [
+   "e6337d277728130",
+   "e6c3acd8298014f",
+   "ecabf4c829ca308",
+   "e549d7109469d8e",
+   "e375e2876e1f5e2",
+   "e449219c8e28c49",
+   "edc5c49f0fe018f",
+   "e0f847fda472722",
+   "e16de883fe5e115",
+   "e19cf7062fc9635",
+   "e204c0d17a891c0",
+   "e2897da25aa5955",
+   "e3d703f37397824",
+   "e434c3fc4ab779a",
+   "e45c8408a2e920c",
+   "e4a70f4d16800db",
+   "e53e546719af8eb",
+   "e694c537ebffe19",
+   "e82c0336d0654b7",
+   "e82d9f5cd1b84da",
+   "eade794de9b0efa",
+   "ec2ea49b85cba64",
+   "ec5f58b8d0f687b",
+   "ede3a75edaf8457",
+   "ee219b5f1659475",
+   "ee802368deced0c",
+   "ef369323144f841"
+  ],
+  "mixed": [
+   "e8e89b6cadbb618",
+   "e0b8e228222959d",
+   "e1b97f2ad786747",
+   "e1fa387374c85f1",
+   "e5fbbdbe650bb79",
+   "ec300920c5a7f73",
+   "eeeece712827591"
+  ],
+  "zh-media": [
+   "e25b16cf8b4293b",
+   "e6c73f5f3806f44",
+   "ec06fe3b55067a5",
+   "ee4e30e3fa5c9c8",
+   "ed2e2fed5fd59c5",
+   "e50a67b88dfa1ab",
+   "ed0a922d9a45cbe",
+   "e359ccf7a61814e"
+  ]
+ },
+ "insights": {
+  "e375e2876e1f5e2": {
+   "event_id": "e375e2876e1f5e2",
+   "title": "美国官员探索AI“软国有化”，安保审查存难题",
+   "facts": [
+    "美国官员正在探索AI的“软国有化”",
+    "一些硅谷前沿AI研究者的外国国籍、吸毒行为和非传统生活方式可能会使安保审查变得复杂"
+   ],
+   "inferences": [
+    "AI人才的国籍和生活方式可能是实施“软国有化”政策时面临的实际操作障碍"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "“软国有化”具体包含哪些政策或措施"
+   ],
+   "key_points": [
+    "美国探索AI“软国有化”",
+    "部分前沿AI研究者的安保审查可能因个人背景而受阻"
+   ],
+   "rule_based": false
+  },
+  "e50a67b88dfa1ab": {
+   "event_id": "e50a67b88dfa1ab",
+   "title": "英伟达拟将部分云服务商改为AI设备租赁模式",
+   "facts": [
+    "英伟达CEO黄仁勋提出调整AI硬件业务模式。",
+    "英伟达拟将部分区域云服务商从直接销售改为设备租赁。",
+    "英伟达保留设备所有权并严密追踪设备流向。",
+    "云服务商未经许可不得转售设备。",
+    "美国大型科技巨头暂不受此模式调整影响。"
+   ],
+   "inferences": [
+    "该租赁模式调整旨在通过所有权保留和流向追踪防止设备被转卖。",
+    "英伟达此举意在强化对AI基础设施的控制力。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "具体受影响的客户规模未公布。",
+    "租赁设备在总业务中的占比未公布。"
+   ],
+   "key_points": [
+    "英伟达拟调整部分区域云服务商合作模式，由直接销售转为租赁。",
+    "新模式下英伟达保留设备所有权并追踪流向，限制云服务商转售。",
+    "美国大型科技巨头暂不涉及此模式变更。"
+   ],
+   "rule_based": false
+  },
+  "ed446577416cbba": {
+   "event_id": "ed446577416cbba",
+   "title": "GitHub 项目 ponytail 让 AI agent 模拟懒惰资深开发者思考",
+   "facts": [
+    "项目 DietrichGebert/ponytail 的描述为让 AI agent 像房间里最懒的资深开发者一样思考。",
+    "项目理念表述为最好的代码是你从未编写的代码。"
+   ],
+   "inferences": [
+    "该项目可能通过改变 AI agent 的代码生成策略，鼓励减少代码输出或简化实现逻辑。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未提供具体的发布日期或最新版本时间。",
+    "“懒的资深开发者”具体指代何种行为模式或技术实现细节未明确。",
+    "“最好的代码是你从未编写的代码”在实际工程中的适用边界和评估标准未说明。"
+   ],
+   "key_points": [
+    "DietrichGebert/ponytail 项目旨在优化 AI agent 的代码生成思路。",
+    "核心观点推崇极简主义，主张通过减少代码编写来体现最佳实践。"
+   ],
+   "rule_based": false
+  },
+  "ed2e2fed5fd59c5": {
+   "event_id": "ed2e2fed5fd59c5",
+   "title": "Altman 回应 GPT-7 期待",
+   "facts": [
+    "Altman 回应了关于 GPT-7 的期待。",
+    "回应内容为“想想真正用上 GPT-7 时你会多开心”。"
+   ],
+   "inferences": [
+    "Altman 在回应中暗示 GPT-7 将具备显著的使用体验。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "GPT-7 的具体功能、发布时间及性能指标未被提及。",
+    "Altman 回应背后的具体战略考量或内部研发进度未知。"
+   ],
+   "key_points": [
+    "Altman 公开回应 GPT-7 相关期待。",
+    "回应强调未来使用 GPT-7 时的积极情绪体验。"
+   ],
+   "rule_based": false
+  },
+  "ef6c963b0f99491": {
+   "event_id": "ef6c963b0f99491",
+   "title": "外交部回应黄仁勋关于AI芯片管控的承诺",
+   "facts": [
+    "标题显示黄仁勋承诺收紧AI芯片管控",
+    "标题显示外交部对此进行了回应",
+    "新闻来源标注为东方财富网",
+    "材料发布时间为2026年12月12日"
+   ],
+   "inferences": [
+    "该事件涉及中国外交部与英伟达CEO黄仁勋之间的外交互动",
+    "AI芯片管控成为双方讨论或回应的核心议题"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料仅包含标题和来源信息，未提供外交部具体回应内容",
+    "材料未说明黄仁勋是在何种场合、针对何种具体情况做出承诺",
+    "材料未描述“收紧AI芯片管控”的具体措施或范围",
+    "材料未提供事件背景及相关时间线细节"
+   ],
+   "key_points": [
+    "黄仁勋承诺收紧AI芯片管控",
+    "中国外交部对黄仁勋的承诺作出回应"
+   ],
+   "rule_based": false
+  },
+  "ec06bc01fe9bdd9": {
+   "event_id": "ec06bc01fe9bdd9",
+   "title": "Cloudflare 发布多阶段安全审计 coding-agent skill",
+   "facts": [
+    "Cloudflare 推出了名为 security-audit-skill 的项目",
+    "该项目是一个 coding-agent skill",
+    "该 skill 支持多阶段（multi-phase）安全审计",
+    "审计结果具有独立性验证（independently verified）特性",
+    "审计结果是机器可读的（machine-readable）"
+   ],
+   "inferences": [
+    "该 skill 旨在自动化安全审计流程，通过机器可读的输出便于后续集成或分析"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "具体支持哪些 coding agent 平台未说明",
+    "“多阶段”具体包含哪几个阶段未详细列出",
+    "“独立性验证”的具体实现机制未说明",
+    "项目的发布时间未提供"
+   ],
+   "key_points": [
+    "Cloudflare 发布 security-audit-skill",
+    "功能定位为 coding-agent 的安全审计工具",
+    "特性包括多阶段审计、独立验证及机器可读输出"
+   ],
+   "rule_based": false
+  },
+  "ec1600319633dc7": {
+   "event_id": "ec1600319633dc7",
+   "title": "Claude Code v2.1.346 发布并新增沙箱权限选项",
+   "facts": [
+    "Claude Code v2.1.346 已发布。",
+    "该版本新增了 macOS 的 sandbox.allowNewRepositories 选项。",
+    "开启 sandbox.allowNewRepositories 后，沙箱命令可在项目内克隆或创建 git 仓库。"
+   ],
+   "inferences": [
+    "开发者可能需要根据项目安全策略调整沙箱的仓库操作权限。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "OTEL 追踪选项的具体配置方式和功能细节未在材料中说明。",
+    "其他操作系统是否也支持该仓库权限选项未提及。"
+   ],
+   "key_points": [
+    "Claude Code v2.1.346 支持在沙箱环境中管理 git 仓库。",
+    "新增了 OTEL 追踪选项。"
+   ],
+   "rule_based": false
+  },
+  "e549d7109469d8e": {
+   "event_id": "e549d7109469d8e",
+   "title": "企业 AI 支出推动 FinOps 从云账单转向自动化护栏",
+   "facts": [
+    "企业人工智能支出已悄然超出传统云计费模型",
+    "财务运营团队在模型提供商、网关和自主智能体方面存在盲点",
+    "随着组织从孤立的 AI 试点转向生产部署，通过每月超大规模云服务商账单追踪支出已无法捕捉完整情况"
+   ],
+   "inferences": [
+    "传统的月度超大规模云服务商账单不足以反映生产环境中 AI 支出的全貌"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料中提到的“每个美元”（Every dollar spent on AI）后的具体内容被截断，无法确认具体细节"
+   ],
+   "key_points": [
+    "企业 AI 支出结构已发生变化，不再局限于传统云计费",
+    "FinOps 团队面临新的监控挑战，需覆盖模型提供商、网关及自主智能体",
+    "AI 从试点走向生产部署阶段，现有账单追踪方式存在局限性"
+   ],
+   "rule_based": false
+  },
+  "ef114c54bab41b1": {
+   "event_id": "ef114c54bab41b1",
+   "title": "AI 眼科筛查达百万例",
+   "facts": [
+    "AI 眼科筛查数量达到一百万",
+    "相关标志性论文发布已 10 年",
+    "该领域属于 Health & Bioscience"
+   ],
+   "inferences": [
+    "AI 技术在眼科筛查领域的应用在过去 10 年间实现了规模化落地"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "具体是哪篇标志性论文未提及",
+    "发布该新闻的具体机构或团队未明确",
+    "一百万次筛查的具体时间跨度及地域分布未说明"
+   ],
+   "key_points": [
+    "AI 眼科筛查从论文研究走向大规模应用",
+    "10 年时间跨度见证技术里程碑"
+   ],
+   "rule_based": false
+  },
+  "ec1779f0f060476": {
+   "event_id": "ec1779f0f060476",
+   "title": "NIST发布风险管理框架2.0草案并涉及AI治理",
+   "facts": [
+    "NIST发布了风险管理框架2.0草案。",
+    "该草案的讨论主题涉及AI治理计划。",
+    "信息来源于Foley & Lardner LLP。",
+    "发布时间为2026年12月12日02:55（北京时间）。"
+   ],
+   "inferences": [
+    "NIST的风险管理框架2.0草案中包含了关于“SI”（可能是System Integrity或类似概念，原文标题提及从AI到SI）的内容。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料正文缺失，仅提供了标题，无法确认“SI”具体指代什么概念。",
+    "无法确认该草案对AI治理计划的具体影响细节。",
+    "无法确认Foley & Lardner LLP是否参与了该框架的制定或仅为解读方。"
+   ],
+   "key_points": [
+    "NIST风险管理框架升级至2.0版本。",
+    "草案内容从AI扩展至SI领域。",
+    "该框架与AI治理计划相关。"
+   ],
+   "rule_based": false
+  },
+  "e6337d277728130": {
+   "event_id": "e6337d277728130",
+   "title": "阿里 Qwen 团队发布 Qwen-SVG 代码生成模型",
+   "facts": [
+    "Alibaba 的 Qwen 团队发布了名为 Qwen-SVG 的 AI 模型。",
+    "该模型能够以代码形式生成包含视觉、动画、字幕和声音的卡通场景。",
+    "模型使用 SVG 和一种名为 CodeAudio 的自定义音频格式，而非内部数值表示。",
+    "生成的所有元素均保持可编辑状态。",
+    "目前团队尚未分享关于该模型本身的基准测试（Benchmarks）或详细技术信息。"
+   ],
+   "inferences": [
+    "由于团队未公布基准测试（Benchmarks），目前无法量化评估 Qwen-SVG 在图像、动画或音频生成任务上的性能表现。",
+    "使用 SVG 和自定义代码格式而非内部数值表示，意味着该模型的输出具有更高的结构化程度和用户修改灵活性。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "CodeAudio 自定义音频格式的具体技术实现细节和文件结构未说明。",
+    "该模型生成内容的具体适用场景及商业可用性未知。",
+    "该模型参数量、训练数据规模等核心架构参数未披露。"
+   ],
+   "key_points": [
+    "Alibaba 的 Qwen 团队发布 Qwen-SVG，通过代码生成多模态卡通场景。",
+    "Qwen-SVG 采用 SVG 和 CodeAudio 格式，确保生成元素可编辑。",
+    "官方暂未公布该模型的 Benchmark 数据及技术细节。"
+   ],
+   "rule_based": false
+  },
+  "ecabf4c829ca308": {
+   "event_id": "ecabf4c829ca308",
+   "title": "Warren称出口管制措施将拖慢美国AI发展",
+   "facts": [
+    "Sen. Elizabeth Warren 在本周早些时候就出口管制问题发表了言论。",
+    "Warren 认为出口管制会在国内给AI发展装上一只“刹车”。"
+   ],
+   "inferences": [
+    "Warren 对当前的出口管制政策持负面态度。"
+   ],
+   "opinions": [
+    "材料指出 Warren 的观点是“misguided tone”（误导性基调）。"
+   ],
+   "uncertainties": [
+    "Warren 言论的具体发布时间在材料中仅提及为“本周早些时候”。",
+    "出口管制政策的具体细节及影响程度未在材料中详细说明。"
+   ],
+   "key_points": [
+    "Warren 批评出口管制政策。",
+    "Warren 认为该政策会阻碍美国本土AI发展。",
+    "材料来源认为 Warren 的言论具有误导性。"
+   ],
+   "rule_based": false
+  },
+  "ec06fe3b55067a5": {
+   "event_id": "ec06fe3b55067a5",
+   "title": "Claude 确立工具调用优先级以适配无 API 工具",
+   "facts": [
+    "Claude 的工具调用优先级中，connector 排在首位",
+    "Claude 将浏览器操作排在第二位",
+    "Claude 最后才动用屏幕操作在应用里点击",
+    "材料列举了标签打印机工具、老式库存程序、手机模拟器作为无 API 的冷门工具"
+   ],
+   "inferences": [
+    "因为 connector 更快，所以 Claude 优先选择 connector 而非浏览器或屏幕操作",
+    "该优先级策略使 Claude 能够处理那些没有 API 接口的冷门工具"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料中未明确 connector 的具体技术定义或协议",
+    "材料未说明 Claude 在何种具体条件下会从浏览器降级到屏幕操作"
+   ],
+   "key_points": [
+    "Claude 工具调用顺序为：connector > 浏览器 > 屏幕操作",
+    "该策略旨在解决无 API 的冷门工具集成问题"
+   ],
+   "rule_based": false
+  },
+  "ee9ffca538d62a5": {
+   "event_id": "ee9ffca538d62a5",
+   "title": "Claude 怀疑用户移除 DRM 而自行关闭",
+   "facts": [
+    "Claude 怀疑用户在移除 Kindle 书籍的 DRM",
+    "用户声称拥有这些 Kindle 书籍",
+    "Claude 随后自行关闭"
+   ],
+   "inferences": [
+    "Claude 的自行关闭行为可能是基于其对移除 DRM 动作的负面判定触发的安全机制或拒绝执行策略"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "用户是否实际执行了移除 DRM 的操作无法从材料中确认",
+    "Claude 自行关闭的具体技术机制或内部逻辑未在材料中说明",
+    "该事件是否为个案或具有普遍性未知"
+   ],
+   "key_points": [
+    "AI 模型可能因检测到敏感行为（如 DRM 移除）而主动终止运行",
+    "用户对自有版权内容的 DRM 操作与 AI 模型的判断逻辑之间可能存在冲突"
+   ],
+   "rule_based": false
+  },
+  "eb96f98a31906b1": {
+   "event_id": "eb96f98a31906b1",
+   "title": "京报网发布文章探讨 AI 特征",
+   "facts": [
+    "京报网发布了一篇标题为「AI味儿，到底是什么味儿？」的文章"
+   ],
+   "inferences": [
+    "基于文章标题，推测该文章内容可能涉及对「AI 风格」或「AI 生成内容特征」的分析与讨论"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料中未包含文章的具体正文，无法确认其详细论点、案例或具体定义"
+   ],
+   "key_points": [
+    "京报网发布文章，主题围绕「AI 味儿」展开"
+   ],
+   "rule_based": false
+  },
+  "e656bfe8254b36b": {
+   "event_id": "e656bfe8254b36b",
+   "title": "道通科技H股审核推进，AI续费率达70%",
+   "facts": [
+    "道通科技H股审核正在推进",
+    "道通科技AI续费率为70%"
+   ],
+   "inferences": [
+    "市场多空双方对道通科技利润下滑的归因仍存在分歧"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "道通科技利润下滑的具体原因未明确"
+   ],
+   "key_points": [
+    "道通科技H股审核进度更新",
+    "AI业务续费率数据披露",
+    "多空辩论焦点集中在利润下滑归因"
+   ],
+   "rule_based": false
+  },
+  "ef6bcc7a2412fa6": {
+   "event_id": "ef6bcc7a2412fa6",
+   "title": "文章探讨 AI 新赛道在太湖之滨加速成形的原因",
+   "facts": [
+    "文章标题为《一条AI新赛道 何以在太湖之滨加速成形》",
+    "文章来源为东方财富网",
+    "文章发布时间为 2026-12-12"
+   ],
+   "inferences": [
+    "该文章可能分析了特定地区（太湖之滨）在 AI 领域的发展优势或政策背景"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未提供文章正文，无法确认具体的 AI 赛道细节",
+    "材料未提供关于该赛道成形的具体数据或案例",
+    "无法确定“太湖之滨”具体指代的地域范围"
+   ],
+   "key_points": [
+    "文章主题聚焦于 AI 新赛道的发展",
+    "文章关注地点为太湖之滨"
+   ],
+   "rule_based": false
+  },
+  "ee3ed953c978796": {
+   "event_id": "ee3ed953c978796",
+   "title": "于和伟提出拒绝模式化观点",
+   "facts": [
+    "标题显示该观点由演员于和伟提出",
+    "标题指出该观点适用于 AI 时代的任何行业和任何人"
+   ],
+   "inferences": [
+    "于和伟将演艺行业的经验或观点延伸到了 AI 时代的通用场景"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未提供于和伟具体的原话内容",
+    "材料未说明该观点是在何种场合或具体时间点提出的",
+    "材料未提供具体的行业应用案例"
+   ],
+   "key_points": [
+    "于和伟",
+    "拒绝模式化",
+    "AI 时代"
+   ],
+   "rule_based": false
+  },
+  "e918f8654e98cf2": {
+   "event_id": "e918f8654e98cf2",
+   "title": "马斯克预计AI智能体Token消耗将达人类1000倍",
+   "facts": [
+    "马斯克表示未来两至三年内AI智能体消耗的Token数量将达到人类用户的1000倍。",
+    "该信息来源于2026年12月12日发布的新闻报道。"
+   ],
+   "inferences": [
+    "AI智能体在未来几年内对计算资源的需求可能会显著增加。",
+    "AI应用的重心可能逐渐从人类直接交互转向智能体自主运行。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "该预测的具体时间基准是否明确指代当前日期或未来特定时间点。",
+    "AI智能体消耗Token的具体技术背景或应用场景未详细说明。"
+   ],
+   "key_points": [
+    "马斯克对AI发展速度做出量化预测。",
+    "预测核心指标为AI智能体与人类用户的Token消耗比例。"
+   ],
+   "rule_based": false
+  },
+  "e449219c8e28c49": {
+   "event_id": "e449219c8e28c49",
+   "title": "SiliconANGLE 预告 12 月 17 日 Join theCUBE 活动",
+   "facts": [
+    "SiliconANGLE 发布了一篇关于 Join theCUBE 12 月 17 日活动的预告文章",
+    "文章指出 AI 云基础设施正承担更广泛的角色，企业正从实验阶段转向生产规模工作负载",
+    "提供可靠且可扩展的应用程序，越来越取决于组织如何有效地连接计算资源、数据和开发环境",
+    "30% 的组织在推进 AI 时面临准备度差距",
+    "该文章首发于 SiliconANGLE"
+   ],
+   "inferences": [
+    "该活动预计将讨论企业如何克服 AI 云基础设施在从实验到生产阶段转型中的挑战"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料中未说明 Join theCUBE 活动的具体主办方",
+    "材料中未列出该活动将邀请的演讲嘉宾名单",
+    "30% 的组织面临准备度差距的具体统计数据来源未标明"
+   ],
+   "key_points": [
+    "活动名称为 Join theCUBE，时间为 12 月 17 日",
+    "活动主题涉及 AI 云基础设施与企业生产规模工作负载",
+    "当前挑战包括连接计算资源、数据与开发环境的有效性"
+   ],
+   "rule_based": false
+  },
+  "e25b16cf8b4293b": {
+   "event_id": "e25b16cf8b4293b",
+   "title": "Midjourney 发布 V9 图像模型并同步改版网站",
+   "facts": [
+    "Midjourney 将所有用户迁移至 V9 图像模型",
+    "V9 可处理更长且更复杂的提示词",
+    "V9 支持生成排版文字、整段文本及简单示意图",
+    "V9 新增 Thinking 模式",
+    "V9 包含提升跨场景角色一致性的编辑模型",
+    "V9 提供 4K 放大功能以替代 2K 版本",
+    "新版网站界面支持输入提示词时的实时预览",
+    "用户可随时切换回 V8.2 模型或旧版界面"
+   ],
+   "inferences": [
+    "Thinking 模式的引入可能是为了优化处理复杂任务时的生成逻辑",
+    "网站改版及实时预览功能的上线旨在提升用户生成图像的交互体验"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "V9 模型在处理特定类型示意图或文本时的具体生成质量与准确性",
+    "4K 放大功能在处理 2K 版本原有支持但 V9 可能不支持的特定场景下的表现",
+    "切回 V8.2 或旧界面后，是否仍保留 Thinking 模式等新功能的使用权限"
+   ],
+   "key_points": [
+    "Midjourney 全面切换至支持长提示词及文本、图表生成的 V9 模型",
+    "新增 Thinking 模式、角色一致性编辑模型及 4K 放大功能",
+    "全新网页端提供实时预览并保留对旧版本模型及界面的兼容切换"
+   ],
+   "rule_based": false
+  },
+  "e6c3acd8298014f": {
+   "event_id": "e6c3acd8298014f",
+   "title": "风险管理公司 Aravo 调研显示企业 AI 风险责任归属存在分歧",
+   "facts": [
+    "风险管理公司 Aravo 的数据显示，约三分之一的受访企业认为风险与合规负责人应拥有 AI 风险责任。",
+    "技术领导者和数据领导者的责任归属比例紧随风险与合规负责人之后。",
+    "该信息来源于 2026 年 12 月 12 日 01:09 北京时间发布的 Semafor 报道。"
+   ],
+   "inferences": [
+    "由于不同职能部门对 AI 风险的认知和责任分配存在差异，企业在处理 rogue AI agents 引发的后果时可能会面临内部协调难题。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未提供 Aravo 调研的具体样本量或行业分布细节。",
+    "材料未说明“约三分之一”的具体数值范围。",
+    "材料未详细列出技术领导者或数据领导者各自的具体占比数据。",
+    "“Rogue AI agents”在文中未给出明确定义或具体案例，仅作为标题主题出现。"
+   ],
+   "key_points": [
+    "风险与合规负责人在 AI 风险责任归属中占比最高，约为三分之一。",
+    "技术与数据领导者紧随其后，成为次主要的责任承担方认知群体。",
+    "企业界对于 rogue AI agents 的责任主体尚未形成统一共识。"
+   ],
+   "rule_based": false
+  },
+  "ef5fdddb642f9ee": {
+   "event_id": "ef5fdddb642f9ee",
+   "title": "专家热议AI成为公共产品需技术与安全治理并重",
+   "facts": [
+    "该新闻发布于2026年12月12日北京时间",
+    "新闻来源为东方财富网",
+    "主题涉及专家热议AI如何成为公共产品",
+    "讨论核心观点是需技术突破和安全治理双线并重"
+   ],
+   "inferences": [
+    "专家普遍认为AI作为公共产品的实现路径包含两个主要维度"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未提供具体的专家姓名或所属机构",
+    "材料未展示热议的具体内容细节",
+    "材料未说明所谓技术突破和安全治理的具体指代"
+   ],
+   "key_points": [
+    "探讨AI成为公共产品的可行性",
+    "强调技术突破与安全治理并重"
+   ],
+   "rule_based": false
+  },
+  "ee3df30abd50409": {
+   "event_id": "ee3df30abd50409",
+   "title": "Anthropic 经济学家预测 AI 两年内远超最优秀人类",
+   "facts": [
+    "Anthropic 经济学家认为 AI 很可能在两年内于多数认知任务上远超最优秀的人类。",
+    "Anthropic 经济学家测算显示，到 2028 年底，AI 可能承担耗时超过 10 万人类年的软件任务。",
+    "如今最前沿的 AI 只能处理人类约一周工作量的软件任务。",
+    "Anthropic 网站发布的研究使用 219 个模拟情景推演递归自我改进。",
+    "绝大多数模拟情景显示 AI 能力在 2028 或 2029 年前急剧加速。",
+    "多数情景在 2028 年底前突破 300 AECI 分。",
+    "Anthropic 的 AECI 指数目前约为 186。",
+    "模型预测到 2028 年底有 69% 的概率突破 300 AECI 分。"
+   ],
+   "inferences": [
+    "基于 AECI 指数翻倍及 69% 的突破概率，AI 能力跃升的速度可能快于此前预期。",
+    "AI 自动化自身研究可能是导致能力急剧加速的关键驱动因素之一。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未说明 219 个模拟情景中剩余未显示急剧加速的具体比例及对应条件。",
+    "材料未定义 300 AECI 分具体对应的算力规模、模型参数量或具体基准测试指标。",
+    "材料未说明“10 万人类年”软件任务的具体类型、复杂度及评估标准。",
+    "材料未明确 AI 在两年内“远超”最优秀人类的判定指标，如具体 Benchmark 或任务成功率阈值。"
+   ],
+   "key_points": [
+    "Anthropic 经济学家预测 AI 将在两年内于多数认知任务上超越最优秀的人类。",
+    "219 个模拟情景显示 AI 能力预计在 2028 或 2029 年前发生急剧加速。",
+    "AECI 指数年增幅在 2025 年 10 月后翻倍，主要归因于投入增长和 AI 自动化研究。",
+    "到 2028 年底，AI 处理软件任务的能力可能从一周工作量跃升至超过 10 万人类年。"
+   ],
+   "rule_based": false
+  },
+  "e4bd42dc3c20d22": {
+   "event_id": "e4bd42dc3c20d22",
+   "title": "江波龙端侧AI新品未附量化，毛利率周期之争延续",
+   "facts": [
+    "江波龙列举了端侧AI新品，但未提供量化数据。",
+    "关于毛利率上移与周期峰值的争论仍在延续。"
+   ],
+   "inferences": [
+    "由于缺乏量化数据，投资者可能难以准确评估江波龙端侧AI新品的实际市场表现。"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未说明未附量化数据的具体原因。",
+    "材料未提供关于毛利率走势或周期峰值的具体分析依据。"
+   ],
+   "key_points": [
+    "江波龙端侧AI新品信息缺乏量化支持。",
+    "多空双方对毛利率及周期位置的争议持续。"
+   ],
+   "rule_based": false
+  },
+  "e18630afc856551": {
+   "event_id": "e18630afc856551",
+   "title": "引力传媒获评即创AI年度优秀案例",
+   "facts": [
+    "引力传媒获评即创AI年度优秀案例"
+   ],
+   "inferences": [
+    "引力传媒在AI营销领域的人机协同实践获得了即创AI的认可"
+   ],
+   "opinions": [],
+   "uncertainties": [
+    "材料未提供评选的具体标准、时间或颁奖机构详情",
+    "材料未说明具体的营销活动名称或效果数据"
+   ],
+   "key_points": [
+    "引力传媒获得即创AI年度优秀案例奖项",
+    "该案例强调人机协同激活AI营销价值"
+   ],
+   "rule_based": false
+  }
+ },
+ "factcheck": {
+  "ok": true,
+  "checked_events": 75,
+  "checked_urls": 123,
+  "violations": 0,
+  "by_kind": {}
+ }
+}

@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="claude-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code v2.1.346 发布并新增沙箱权限选项 · AI 日报</title>
+<meta name="description" content="Claude Code v2.1.346 已发布。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0065fd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1530 1530'%3E%3Cstyle%3E:root{color-scheme:light dark}rect{fill:%23FEFEFE}g{fill:%23231A15}@media(prefers-color-scheme:dark){rect{fill:%230B0D10}g{fill:%23F2F4F7}}%3C/style%3E%3Crect width='1530' height='1530' rx='765'/%3E%3Cg transform='translate(765 765) scale(2.65) translate(-765 -765)'%3E%3Cpath fill-rule='evenodd' d='M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z'/%3E%3Cpath d='M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://siweimidu.github.io/ai-ribao/2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude Code v2.1.346 发布并新增沙箱权限选项">
+<meta property="og:description" content="Claude Code v2.1.346 已发布。">
+<link rel="image_src" href="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6337d277728130-m001-532f4b41.webp">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6337d277728130-m001-532f4b41.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="AI 日报" href="feed/zh.xml">
+<link rel="alternate" type="application/feed+json" title="AI 日报" href="feed/zh.json">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
+  <!-- Theme read before first paint.
+       `motion.js` is deferred, so it runs after the document parses -- which means the
+       browser has already painted the default light theme and then repaints with the saved
+       one. That repaint is the flash seen on every navigation. This inline block runs while
+       the head is still parsing, so the attribute is set before anything is drawn. It is
+       intentionally duplicated by motion.js (which owns the UI); here it only needs to be
+       fast and to survive JS being disabled afterwards. -->
+  <script>(function(){try{var t=localStorage.getItem('aidaily-theme');if(t&&t!=='auto'&&t!=='default'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<div class="shell">
+      <aside class="rail" aria-label="站点导航">
+        <button class="rail__grip" type="button" data-resize="rail"
+                aria-label="拖动调整左栏宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <div class="rail__head">
+          <a class="rail__brand" href="index.html">
+            <span class="rail__mark" aria-hidden="true"><svg viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(9 9) scale(0.0314) translate(-765 -765)" fill="currentColor"><path fill-rule="evenodd" d="M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z"/><path d="M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z"/></g></svg></span>
+            <span>AI 日报</span>
+          </a>
+          <button class="rail__toggle rail__item" type="button" aria-expanded="false"
+                  aria-controls="rail-body" style="width:auto">
+            <span class="sr">展开导航</span>
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+
+        <div class="rail__body" id="rail-body">
+          <!-- 1. 搜索往期内容 -->
+          <div class="rail__group">
+            <button class="rail__item" type="button" data-open-search>
+              <span>搜索往期内容</span>
+            </button>
+          </div>
+
+          <!-- 2. 首页 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <a class="rail__item" href="index.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 9 3l6 5.5V15H3z"/><path d="M7.5 15v-4h3v4"/></svg><span>首页</span></a>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 3. 日历 -->
+          <div class="cal" aria-label="按日期浏览">
+            <div class="cal__head">
+              <span class="cal__month">—</span>
+              <span class="cal__nav">
+                <button type="button" data-nav="prev" aria-label="上个月">‹</button>
+                <button type="button" data-nav="next" aria-label="下个月">›</button>
+              </span>
+            </div>
+            <div class="cal__grid" role="grid">
+              <span class="cal__dow">日</span><span class="cal__dow">一</span>
+              <span class="cal__dow">二</span><span class="cal__dow">三</span>
+              <span class="cal__dow">四</span><span class="cal__dow">五</span>
+              <span class="cal__dow">六</span>
+            </div>
+            <div class="cal__legend">
+              <span><i data-k="today"></i>今天</span>
+              <span><i data-k="has"></i>有日报</span>
+            </div>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 4. Tibo 重置监控 -->
+          <div class="rail__group">
+            <a class="rail__item" href="tibo.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5V9l2.5 1.5"/></svg><span>Tibo 重置监控</span></a>
+            <a class="rail__item" href="leaderboard.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15V9"/><path d="M7.5 15V5"/><path d="M12 15V7.5"/><path d="M16 15H2"/></svg><span>模型榜</span></a>
+          </div>
+
+          <!-- 微信公众号：暂无账号，先不放入口。留一个不能用的按钮比没有更糟。 -->
+
+          <!-- 6. 订阅 RSS -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>订阅 RSS</span></summary>
+              <div class="rail__sub rail__sub--rss" role="menu">
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.xml">
+                  <span class="rail__btn-k">RSS</span>复制订阅地址
+                </button>
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.json">
+                  <span class="rail__btn-k">JSON</span>复制订阅地址
+                </button>
+                <p class="rail__fine">
+                  或在浏览器中查看
+                  <a href="feed/zh.xml">RSS</a>
+                  <a href="feed/zh.json">JSON</a>
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- 7. 主题 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item">
+                <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M9 3v12"/><path d="M9 3a6 6 0 0 1 0 12"/></svg><span>主题</span>
+                <span class="rail__hint" data-theme-summary>自动</span>
+              </summary>
+              <div class="rail__sub" role="menu"><button type="button" data-theme-choice="claude-light" aria-checked="false">Claude 亮色</button><button type="button" data-theme-choice="claude-dark" aria-checked="false">Claude 暗色</button><button type="button" data-theme-choice="light" aria-checked="false">标准亮色</button><button type="button" data-theme-choice="dark" aria-checked="false">标准暗色</button><button type="button" data-theme-choice="cinnabar" aria-checked="false">宣纸朱砂</button><button type="button" data-theme-choice="indigo" aria-checked="false">冷白靛紫</button><button type="button" data-theme-choice="midnight" aria-checked="false">深蓝冷青</button></div>
+            </details>
+          </div>
+
+          <!-- 8. 下载 markdown（仅在有具体日期的页面上显示）
+               首页的 rail 用的是最新一期，在这里放下载按钮等于让读者先猜自己要看哪一天。
+               先把日期选出来，日期页再给出那一天的 markdown。 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)"><a class="rail__item" href="2026-12-12.md" download><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8"/><path d="M5.5 8 9 11.5 12.5 8"/><path d="M3.5 13.5h11"/></svg><span>下载 Markdown</span></a></div>
+
+          <hr class="rail__sep">
+
+          <div class="rail__group">
+            <a class="rail__item" href="sources.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>信息源</span></a>
+            <a class="rail__item" href="https://github.com/siweimidu/ai-ribao" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5a6.5 6.5 0 0 0-2 12.7c-.1-.5-.1-1.2 0-1.7.2-.8 1.4-5 1.4-5s-.3-.7-.3-1.7c0-1.6.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.8-.3 1 .5 1.9 1.6 1.9 1.9 0 3.3-2.5 3.3-5.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.1 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4C5.3 3.4 7.5 2.5 9 2.5z"/></svg><span>源码与说明</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+  <main class="content" id="main">
+    <header class="issue__head">
+      <p class="issue__date enter">2026-12-12　第 60 期</p>
+      <h1 class="issue__title enter">Claude Code v2.1.346 发布并新增沙箱权限选项</h1>
+      <p class="issue__lead enter">Claude Code v2.1.346 已发布。</p>
+      <div class="stats enter"><div><b class="count-up" data-to="26">26</b><span>事件</span></div><div><b class="count-up" data-to="30">30</b><span>有内容的源</span></div><div><b class="count-up" data-to="5">5</b><span>多源验证</span></div><div><b class="count-up" data-to="11">11</b><span>头条覆盖来源</span></div></div>
+    </header>
+
+    
+
+          <section class="section overview" id="overview">
+        <h2 class="section__title">概览<span class="section__count">今日要闻</span></h2>
+        <ol class="ov"><li><a href="#e-ec1600319633dc7"><span class="ov__no">01</span><span><b>Claude Code v2.1.346 发布并新增沙箱权限选项</b><span class="ov__detail">Claude Code v2.1.346 已发布。</span></span></a></li><li><a href="#e-e25b16cf8b4293b"><span class="ov__no">02</span><span><b>Midjourney 发布 V9 图像模型并同步改版网站</b><span class="ov__detail">Midjourney 将所有用户迁移至 V9 图像模型</span></span></a></li><li><a href="#e-e6337d277728130"><span class="ov__no">03</span><span><b>阿里 Qwen 团队发布 Qwen-SVG 代码生成模型</b><span class="ov__detail">Alibaba 的 Qwen 团队发布了名为 Qwen-SVG 的 AI 模型。</span></span></a></li><li><a href="#e-ecabf4c829ca308"><span class="ov__no">04</span><span><b>Warren称出口管制措施将拖慢美国AI发展</b><span class="ov__detail">Sen. Elizabeth Warren 在本周早些时候就出口管制问题发表了言论。</span></span></a></li><li><a href="#e-e375e2876e1f5e2"><span class="ov__no">05</span><span><b>美国官员探索AI软国有化，安保审查存难题</b><span class="ov__detail">美国官员正在探索AI的“软国有化”</span></span></a></li><li><a href="#e-e6c3acd8298014f"><span class="ov__no">06</span><span><b>风险管理公司 Aravo 调研显示企业 AI 风险责任归属存在分歧</b><span class="ov__detail">风险管理公司 Aravo 的数据显示，约三分之一的受访企业认为风险与合规负责人应拥有 AI 风险责任。</span></span></a></li><li><a href="#e-e549d7109469d8e"><span class="ov__no">07</span><span><b>企业 AI 支出推动 FinOps 从云账单转向自动化护栏</b><span class="ov__detail">企业人工智能支出已悄然超出传统云计费模型</span></span></a></li><li><a href="#e-e50a67b88dfa1ab"><span class="ov__no">08</span><span><b>英伟达拟将部分云服务商改为AI设备租赁模式</b><span class="ov__detail">英伟达CEO黄仁勋提出调整AI硬件业务模式。</span></span></a></li></ol>
+        <p class="ov__foot">今日共 26 条事件，
+        其中 5 条经多个独立来源交叉验证。下面是完整列表。</p>
+      </section>
+
+    
+
+      <section class="section" id="all">
+        <h2 class="section__title">全部消息<span class="section__count">26 条</span></h2>
+        <ol class="stream">
+        <li class="item" id="e-ec1600319633dc7">
+          <div class="item__head"><span class="item__no">01</span><h3 class="item__title"><a href="https://aihot.news/items/q7ajlheinb0jiv9xz9xdxn962" target="_blank" rel="noopener noreferrer">Claude Code v2.1.346 发布并新增沙箱权限选项</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 03:54</span>
+            <a href="https://aihot.news/items/q7ajlheinb0jiv9xz9xdxn962" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Claude Code v2.1.346 已发布。</li><li data-kind="fact">该版本新增了 macOS 的 sandbox.allowNewRepositories 选项。</li><li data-kind="fact">开启 sandbox.allowNewRepositories 后，沙箱命令可在项目内克隆或创建 git 仓库。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">开发者可能需要根据项目安全策略调整沙箱的仓库操作权限。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">OTEL 追踪选项的具体配置方式和功能细节未在材料中说明。</li><li data-kind="uncertain">其他操作系统是否也支持该仓库权限选项未提及。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e25b16cf8b4293b">
+          <div class="item__head"><span class="item__no">02</span><h3 class="item__title"><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/" target="_blank" rel="noopener noreferrer">Midjourney 发布 V9 图像模型并同步改版网站</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 03:43</span>
+            <a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/" target="_blank" rel="noopener noreferrer">the-decoder.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Midjourney 将所有用户迁移至 V9 图像模型</li><li data-kind="fact">V9 可处理更长且更复杂的提示词</li><li data-kind="fact">V9 支持生成排版文字、整段文本及简单示意图</li><li data-kind="fact">V9 新增 Thinking 模式</li><li data-kind="fact">V9 包含提升跨场景角色一致性的编辑模型</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Thinking 模式的引入可能是为了优化处理复杂任务时的生成逻辑</li><li data-kind="inference">网站改版及实时预览功能的上线旨在提升用户生成图像的交互体验</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">V9 模型在处理特定类型示意图或文本时的具体生成质量与准确性</li><li data-kind="uncertain">4K 放大功能在处理 2K 版本原有支持但 V9 可能不支持的特定场景下的表现</li><li data-kind="uncertain">切回 V8.2 或旧界面后，是否仍保留 Thinking 模式等新功能的使用权限</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6337d277728130">
+          <div class="item__head"><span class="item__no">03</span><h3 class="item__title"><a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" target="_blank" rel="noopener noreferrer">阿里 Qwen 团队发布 Qwen-SVG 代码生成模型</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6337d277728130-m001-532f4b41.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6337d277728130-m001-532f4b41.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 01:47</span>
+            <a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" target="_blank" rel="noopener noreferrer">the-decoder.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Alibaba 的 Qwen 团队发布了名为 Qwen-SVG 的 AI 模型。</li><li data-kind="fact">该模型能够以代码形式生成包含视觉、动画、字幕和声音的卡通场景。</li><li data-kind="fact">模型使用 SVG 和一种名为 CodeAudio 的自定义音频格式，而非内部数值表示。</li><li data-kind="fact">生成的所有元素均保持可编辑状态。</li><li data-kind="fact">目前团队尚未分享关于该模型本身的基准测试（Benchmarks）或详细技术信息。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">由于团队未公布基准测试（Benchmarks），目前无法量化评估 Qwen-SVG 在图像、动画或音频生成任务上的性能表现。</li><li data-kind="inference">使用 SVG 和自定义代码格式而非内部数值表示，意味着该模型的输出具有更高的结构化程度和用户修改灵活性。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">CodeAudio 自定义音频格式的具体技术实现细节和文件结构未说明。</li><li data-kind="uncertain">该模型生成内容的具体适用场景及商业可用性未知。</li><li data-kind="uncertain">该模型参数量、训练数据规模等核心架构参数未披露。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ecabf4c829ca308">
+          <div class="item__head"><span class="item__no">04</span><h3 class="item__title"><a href="https://www.semafor.com/article/12/11/2026/congress-is-trying-to-govern-ai-with-blunt-instruments" target="_blank" rel="noopener noreferrer">Warren称出口管制措施将拖慢美国AI发展</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ecabf4c829ca308-m001-dc97c3ec.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ecabf4c829ca308-m001-dc97c3ec.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 01:11</span>
+            <a href="https://www.semafor.com/article/12/11/2026/congress-is-trying-to-govern-ai-with-blunt-instruments" target="_blank" rel="noopener noreferrer">semafor.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Sen. Elizabeth Warren 在本周早些时候就出口管制问题发表了言论。</li><li data-kind="fact">Warren 认为出口管制会在国内给AI发展装上一只“刹车”。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Warren 对当前的出口管制政策持负面态度。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">Warren 言论的具体发布时间在材料中仅提及为“本周早些时候”。</li><li data-kind="uncertain">出口管制政策的具体细节及影响程度未在材料中详细说明。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e375e2876e1f5e2">
+          <div class="item__head"><span class="item__no">05</span><h3 class="item__title"><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener noreferrer">美国官员探索AI软国有化，安保审查存难题</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e375e2876e1f5e2-m001-831c9653.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e375e2876e1f5e2-m001-831c9653.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 00:05</span>
+            <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener noreferrer">techcrunch.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">美国官员正在探索AI的“软国有化”</li><li data-kind="fact">一些硅谷前沿AI研究者的外国国籍、吸毒行为和非传统生活方式可能会使安保审查变得复杂</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">AI人才的国籍和生活方式可能是实施“软国有化”政策时面临的实际操作障碍</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">“软国有化”具体包含哪些政策或措施</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6c3acd8298014f">
+          <div class="item__head"><span class="item__no">06</span><h3 class="item__title"><a href="https://www.semafor.com/article/12/11/2026/companies-torn-on-who-takes-the-blame-for-rogue-ai-agents" target="_blank" rel="noopener noreferrer">风险管理公司 Aravo 调研显示企业 AI 风险责任归属存在分歧</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6c3acd8298014f-m001-2465ed71.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/e6c3acd8298014f-m001-2465ed71.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 01:09</span>
+            <a href="https://www.semafor.com/article/12/11/2026/companies-torn-on-who-takes-the-blame-for-rogue-ai-agents" target="_blank" rel="noopener noreferrer">semafor.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">风险管理公司 Aravo 的数据显示，约三分之一的受访企业认为风险与合规负责人应拥有 AI 风险责任。</li><li data-kind="fact">技术领导者和数据领导者的责任归属比例紧随风险与合规负责人之后。</li><li data-kind="fact">该信息来源于 2026 年 12 月 12 日 01:09 北京时间发布的 Semafor 报道。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">由于不同职能部门对 AI 风险的认知和责任分配存在差异，企业在处理 rogue AI agents 引发的后果时可能会面临内部协调难题。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供 Aravo 调研的具体样本量或行业分布细节。</li><li data-kind="uncertain">材料未说明“约三分之一”的具体数值范围。</li><li data-kind="uncertain">材料未详细列出技术领导者或数据领导者各自的具体占比数据。</li><li data-kind="uncertain">“Rogue AI agents”在文中未给出明确定义或具体案例，仅作为标题主题出现。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e549d7109469d8e">
+          <div class="item__head"><span class="item__no">07</span><h3 class="item__title"><a href="https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/" target="_blank" rel="noopener noreferrer">企业 AI 支出推动 FinOps 从云账单转向自动化护栏</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 04:24</span>
+            <a href="https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/" target="_blank" rel="noopener noreferrer">siliconangle.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">企业人工智能支出已悄然超出传统云计费模型</li><li data-kind="fact">财务运营团队在模型提供商、网关和自主智能体方面存在盲点</li><li data-kind="fact">随着组织从孤立的 AI 试点转向生产部署，通过每月超大规模云服务商账单追踪支出已无法捕捉完整情况</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">传统的月度超大规模云服务商账单不足以反映生产环境中 AI 支出的全貌</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中提到的“每个美元”（Every dollar spent on AI）后的具体内容被截断，无法确认具体细节</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e50a67b88dfa1ab">
+          <div class="item__head"><span class="item__no">08</span><h3 class="item__title"><a href="https://www.aibase.com/zh/news/32859" target="_blank" rel="noopener noreferrer">英伟达拟将部分云服务商改为AI设备租赁模式</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 01:34</span>
+            <a href="https://www.aibase.com/zh/news/32859" target="_blank" rel="noopener noreferrer">aibase.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">英伟达CEO黄仁勋提出调整AI硬件业务模式。</li><li data-kind="fact">英伟达拟将部分区域云服务商从直接销售改为设备租赁。</li><li data-kind="fact">英伟达保留设备所有权并严密追踪设备流向。</li><li data-kind="fact">云服务商未经许可不得转售设备。</li><li data-kind="fact">美国大型科技巨头暂不受此模式调整影响。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该租赁模式调整旨在通过所有权保留和流向追踪防止设备被转卖。</li><li data-kind="inference">英伟达此举意在强化对AI基础设施的控制力。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">具体受影响的客户规模未公布。</li><li data-kind="uncertain">租赁设备在总业务中的占比未公布。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ed2e2fed5fd59c5">
+          <div class="item__head"><span class="item__no">09</span><h3 class="item__title"><a href="https://aihot.news/items/xfbvqdrel6q7dj36ylu6wqud4" target="_blank" rel="noopener noreferrer">Altman 回应 GPT-7 期待</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 03:31</span>
+            <a href="https://aihot.news/items/xfbvqdrel6q7dj36ylu6wqud4" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Altman 回应了关于 GPT-7 的期待。</li><li data-kind="fact">回应内容为“想想真正用上 GPT-7 时你会多开心”。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Altman 在回应中暗示 GPT-7 将具备显著的使用体验。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">GPT-7 的具体功能、发布时间及性能指标未被提及。</li><li data-kind="uncertain">Altman 回应背后的具体战略考量或内部研发进度未知。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e918f8654e98cf2">
+          <div class="item__head"><span class="item__no">10</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTDFXRWhwZlhsSFM5NmRYVlJCclpZMEIzcFlhNldkQkJTTFNaM1p3MnRLUlVkNlhGTkNUNHZxcjlHd0VFRHJWSWNfb2dzX2U4R3dv?oc=5" target="_blank" rel="noopener noreferrer">马斯克预计AI智能体Token消耗将达人类1000倍</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 04:16</span>
+            <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTDFXRWhwZlhsSFM5NmRYVlJCclpZMEIzcFlhNldkQkJTTFNaM1p3MnRLUlVkNlhGTkNUNHZxcjlHd0VFRHJWSWNfb2dzX2U4R3dv?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">马斯克表示未来两至三年内AI智能体消耗的Token数量将达到人类用户的1000倍。</li><li data-kind="fact">该信息来源于2026年12月12日发布的新闻报道。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">AI智能体在未来几年内对计算资源的需求可能会显著增加。</li><li data-kind="inference">AI应用的重心可能逐渐从人类直接交互转向智能体自主运行。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">该预测的具体时间基准是否明确指代当前日期或未来特定时间点。</li><li data-kind="uncertain">AI智能体消耗Token的具体技术背景或应用场景未详细说明。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ec06bc01fe9bdd9">
+          <div class="item__head item__head--card"><span class="item__no">11</span><div class="item__cardwrap"><a class="ghm" href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer"><div class="ghm__kicker">Open source · MIT</div><div class="ghm__title">security-audit-skill<span class="ghm__owner"> / cloudflare</span></div><p class="ghm__desc">A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</p><div class="ghm__rule"></div><div class="ghm__stats"><div class="ghm__stat"><b>84.4k</b><i>Stars</i></div><div class="ghm__stat"><b>5.8k</b><i>Forks</i></div><div class="ghm__stat"><b>4</b><i>Contributors</i></div></div><div class="ghm__langs"><div class="ghm__bar"><span style="width:68.29%;background:#f1e05a"></span><span style="width:31.71%;background:#3572A5"></span></div><div class="ghm__legend"><span><em style="background:#f1e05a"></em>JavaScript 68%</span><span><em style="background:#3572A5"></em>Python 32%</span></div></div></a></div></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>Trending，5 个月前创建</span>
+            <a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">github.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Cloudflare 推出了名为 security-audit-skill 的项目</li><li data-kind="fact">该项目是一个 coding-agent skill</li><li data-kind="fact">该 skill 支持多阶段（multi-phase）安全审计</li><li data-kind="fact">审计结果具有独立性验证（independently verified）特性</li><li data-kind="fact">审计结果是机器可读的（machine-readable）</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该 skill 旨在自动化安全审计流程，通过机器可读的输出便于后续集成或分析</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">具体支持哪些 coding agent 平台未说明</li><li data-kind="uncertain">“多阶段”具体包含哪几个阶段未详细列出</li><li data-kind="uncertain">“独立性验证”的具体实现机制未说明</li><li data-kind="uncertain">项目的发布时间未提供</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ec1779f0f060476">
+          <div class="item__head"><span class="item__no">12</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVEdKSmU4WGQ5MTQxSjVYNzZNV0U0Qy1YRzBDa2N5ZHpfWkNXckdRTHZvOTFVYlZwMFRwNnhaRnc5dWlpeTJpeGZEcVVfZkhRcnZCczlqUUMtWWxmM01WVldJdVRGRUtDWHNQYlpaQWNKREVmTzdEYTAzaE05dVdsYVc2cE1TZ1Q5Yml6TlpIZjduQ1hDaWdlSmZWOTZFX0swLUdkYjBINzRwcUZBMnFpby1NOHB4WEN3dnNxWmNVZm9mQ3hSVVQyTWdzMkV3eXJEc19Lc0dkSndSRlFobXhIUnQ1S1JLek1S?oc=5" target="_blank" rel="noopener noreferrer">NIST发布风险管理框架2.0草案并涉及AI治理</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 02:55</span>
+            <a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVEdKSmU4WGQ5MTQxSjVYNzZNV0U0Qy1YRzBDa2N5ZHpfWkNXckdRTHZvOTFVYlZwMFRwNnhaRnc5dWlpeTJpeGZEcVVfZkhRcnZCczlqUUMtWWxmM01WVldJdVRGRUtDWHNQYlpaQWNKREVmTzdEYTAzaE05dVdsYVc2cE1TZ1Q5Yml6TlpIZjduQ1hDaWdlSmZWOTZFX0swLUdkYjBINzRwcUZBMnFpby1NOHB4WEN3dnNxWmNVZm9mQ3hSVVQyTWdzMkV3eXJEc19Lc0dkSndSRlFobXhIUnQ1S1JLek1S?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">NIST发布了风险管理框架2.0草案。</li><li data-kind="fact">该草案的讨论主题涉及AI治理计划。</li><li data-kind="fact">信息来源于Foley &amp; Lardner LLP。</li><li data-kind="fact">发布时间为2026年12月12日02:55（北京时间）。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">NIST的风险管理框架2.0草案中包含了关于“SI”（可能是System Integrity或类似概念，原文标题提及从AI到SI）的内容。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料正文缺失，仅提供了标题，无法确认“SI”具体指代什么概念。</li><li data-kind="uncertain">无法确认该草案对AI治理计划的具体影响细节。</li><li data-kind="uncertain">无法确认Foley &amp; Lardner LLP是否参与了该框架的制定或仅为解读方。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ef6c963b0f99491">
+          <div class="item__head"><span class="item__no">13</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZVFoVmVseVc5ZGtrNEh0eEtqVVdwcFdkWlR3ZTRmYTd1WXVZTHVfS3BEMWZ3NjBSTUZBV293dDdWclFpRWJiZ3l3amJsVEtyQWpUUG1RVEFjejM4T3NudA?oc=5" target="_blank" rel="noopener noreferrer">外交部回应黄仁勋关于AI芯片管控的承诺</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 00:18</span>
+            <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZVFoVmVseVc5ZGtrNEh0eEtqVVdwcFdkWlR3ZTRmYTd1WXVZTHVfS3BEMWZ3NjBSTUZBV293dDdWclFpRWJiZ3l3amJsVEtyQWpUUG1RVEFjejM4T3NudA?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">标题显示黄仁勋承诺收紧AI芯片管控</li><li data-kind="fact">标题显示外交部对此进行了回应</li><li data-kind="fact">新闻来源标注为东方财富网</li><li data-kind="fact">材料发布时间为2026年12月12日</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该事件涉及中国外交部与英伟达CEO黄仁勋之间的外交互动</li><li data-kind="inference">AI芯片管控成为双方讨论或回应的核心议题</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料仅包含标题和来源信息，未提供外交部具体回应内容</li><li data-kind="uncertain">材料未说明黄仁勋是在何种场合、针对何种具体情况做出承诺</li><li data-kind="uncertain">材料未描述“收紧AI芯片管控”的具体措施或范围</li><li data-kind="uncertain">材料未提供事件背景及相关时间线细节</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee3df30abd50409">
+          <div class="item__head"><span class="item__no">14</span><h3 class="item__title"><a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener noreferrer">Anthropic 经济学家预测 AI 两年内远超最优秀人类</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ee3df30abd50409-m001-8f7ea4c5.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ee3df30abd50409-m001-8f7ea4c5.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 03:04</span>
+            <a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener noreferrer">the-decoder.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Anthropic 经济学家认为 AI 很可能在两年内于多数认知任务上远超最优秀的人类。</li><li data-kind="fact">Anthropic 经济学家测算显示，到 2028 年底，AI 可能承担耗时超过 10 万人类年的软件任务。</li><li data-kind="fact">如今最前沿的 AI 只能处理人类约一周工作量的软件任务。</li><li data-kind="fact">Anthropic 网站发布的研究使用 219 个模拟情景推演递归自我改进。</li><li data-kind="fact">绝大多数模拟情景显示 AI 能力在 2028 或 2029 年前急剧加速。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于 AECI 指数翻倍及 69% 的突破概率，AI 能力跃升的速度可能快于此前预期。</li><li data-kind="inference">AI 自动化自身研究可能是导致能力急剧加速的关键驱动因素之一。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明 219 个模拟情景中剩余未显示急剧加速的具体比例及对应条件。</li><li data-kind="uncertain">材料未定义 300 AECI 分具体对应的算力规模、模型参数量或具体基准测试指标。</li><li data-kind="uncertain">材料未说明“10 万人类年”软件任务的具体类型、复杂度及评估标准。</li><li data-kind="uncertain">材料未明确 AI 在两年内“远超”最优秀人类的判定指标，如具体 Benchmark 或任务成功率阈值。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ed446577416cbba">
+          <div class="item__head item__head--card"><span class="item__no">15</span><div class="item__cardwrap"><a class="ghm" href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer"><div class="ghm__kicker">Open source · MIT</div><div class="ghm__title">ponytail<span class="ghm__owner"> / DietrichGebert</span></div><p class="ghm__desc">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p><div class="ghm__rule"></div><div class="ghm__stats"><div class="ghm__stat"><b>208.8k</b><i>Stars</i></div><div class="ghm__stat"><b>12.1k</b><i>Forks</i></div><div class="ghm__stat"><b>144</b><i>Contributors</i></div></div><div class="ghm__langs"><div class="ghm__bar"><span style="width:57.46%;background:#f1e05a"></span><span style="width:22.91%;background:#3178c6"></span><span style="width:19.63%;background:#3572A5"></span></div><div class="ghm__legend"><span><em style="background:#f1e05a"></em>JavaScript 57%</span><span><em style="background:#3178c6"></em>TypeScript 23%</span><span><em style="background:#3572A5"></em>Python 20%</span></div></div></a></div></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>Trending，6 个月前创建</span>
+            <a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">github.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">项目 DietrichGebert/ponytail 的描述为让 AI agent 像房间里最懒的资深开发者一样思考。</li><li data-kind="fact">项目理念表述为最好的代码是你从未编写的代码。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该项目可能通过改变 AI agent 的代码生成策略，鼓励减少代码输出或简化实现逻辑。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供具体的发布日期或最新版本时间。</li><li data-kind="uncertain">“懒的资深开发者”具体指代何种行为模式或技术实现细节未明确。</li><li data-kind="uncertain">“最好的代码是你从未编写的代码”在实际工程中的适用边界和评估标准未说明。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ef114c54bab41b1">
+          <div class="item__head"><span class="item__no">16</span><h3 class="item__title"><a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/" target="_blank" rel="noopener noreferrer">AI 眼科筛查达百万例</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ef114c54bab41b1-m001-f79049a0.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-12/ef114c54bab41b1-m001-f79049a0.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 01:00</span>
+            <a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/" target="_blank" rel="noopener noreferrer">research.google</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">AI 眼科筛查数量达到一百万</li><li data-kind="fact">相关标志性论文发布已 10 年</li><li data-kind="fact">该领域属于 Health &amp; Bioscience</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">AI 技术在眼科筛查领域的应用在过去 10 年间实现了规模化落地</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">具体是哪篇标志性论文未提及</li><li data-kind="uncertain">发布该新闻的具体机构或团队未明确</li><li data-kind="uncertain">一百万次筛查的具体时间跨度及地域分布未说明</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ec06fe3b55067a5">
+          <div class="item__head"><span class="item__no">17</span><h3 class="item__title"><a href="https://aihot.news/items/frij7k21o42fvselscb7umb7w" target="_blank" rel="noopener noreferrer">Claude 确立工具调用优先级以适配无 API 工具</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 04:00</span>
+            <a href="https://aihot.news/items/frij7k21o42fvselscb7umb7w" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Claude 的工具调用优先级中，connector 排在首位</li><li data-kind="fact">Claude 将浏览器操作排在第二位</li><li data-kind="fact">Claude 最后才动用屏幕操作在应用里点击</li><li data-kind="fact">材料列举了标签打印机工具、老式库存程序、手机模拟器作为无 API 的冷门工具</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">因为 connector 更快，所以 Claude 优先选择 connector 而非浏览器或屏幕操作</li><li data-kind="inference">该优先级策略使 Claude 能够处理那些没有 API 接口的冷门工具</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未明确 connector 的具体技术定义或协议</li><li data-kind="uncertain">材料未说明 Claude 在何种具体条件下会从浏览器降级到屏幕操作</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ef5fdddb642f9ee">
+          <div class="item__head"><span class="item__no">18</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Z2xucWlFalY0Vk9vQ25KWVhMTUlCcmtIMDhVc0FLRS1VaWdzTDFldFRublpUZEFFNGZJNGNWTWlwVE5wNV9LQjBEZVhDREctMUlxbXU0NUN1ajdyY3FwdlZZZmhkUQ?oc=5" target="_blank" rel="noopener noreferrer">专家热议AI成为公共产品需技术与安全治理并重</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 00:18</span>
+            <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Z2xucWlFalY0Vk9vQ25KWVhMTUlCcmtIMDhVc0FLRS1VaWdzTDFldFRublpUZEFFNGZJNGNWTWlwVE5wNV9LQjBEZVhDREctMUlxbXU0NUN1ajdyY3FwdlZZZmhkUQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">该新闻发布于2026年12月12日北京时间</li><li data-kind="fact">新闻来源为东方财富网</li><li data-kind="fact">主题涉及专家热议AI如何成为公共产品</li><li data-kind="fact">讨论核心观点是需技术突破和安全治理双线并重</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">专家普遍认为AI作为公共产品的实现路径包含两个主要维度</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供具体的专家姓名或所属机构</li><li data-kind="uncertain">材料未展示热议的具体内容细节</li><li data-kind="uncertain">材料未说明所谓技术突破和安全治理的具体指代</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee9ffca538d62a5">
+          <div class="item__head"><span class="item__no">19</span><h3 class="item__title"><a href="https://twitter.com/jcenters/status/2131159012800626885" target="_blank" rel="noopener noreferrer">Claude 怀疑用户移除 DRM 而自行关闭</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 00:36</span>
+            <a href="https://twitter.com/jcenters/status/2131159012800626885" target="_blank" rel="noopener noreferrer">twitter.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Claude 怀疑用户在移除 Kindle 书籍的 DRM</li><li data-kind="fact">用户声称拥有这些 Kindle 书籍</li><li data-kind="fact">Claude 随后自行关闭</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Claude 的自行关闭行为可能是基于其对移除 DRM 动作的负面判定触发的安全机制或拒绝执行策略</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">用户是否实际执行了移除 DRM 的操作无法从材料中确认</li><li data-kind="uncertain">Claude 自行关闭的具体技术机制或内部逻辑未在材料中说明</li><li data-kind="uncertain">该事件是否为个案或具有普遍性未知</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ef6bcc7a2412fa6">
+          <div class="item__head"><span class="item__no">20</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RSXFmeVlsZXN0cld3eEo3dW5LN2tzSVFmMDZHdlliVmI0ZlBPRHpkN1EyOFY5NFE5LVhfblp2Z2RwQVZ4alFsSHhVUVd4NnZ6N1BaWGpqS2JQcG8tUFY5cTNoWXJrQQ?oc=5" target="_blank" rel="noopener noreferrer">文章探讨 AI 新赛道在太湖之滨加速成形的原因</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 00:17</span>
+            <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RSXFmeVlsZXN0cld3eEo3dW5LN2tzSVFmMDZHdlliVmI0ZlBPRHpkN1EyOFY5NFE5LVhfblp2Z2RwQVZ4alFsSHhVUVd4NnZ6N1BaWGpqS2JQcG8tUFY5cTNoWXJrQQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">文章标题为《一条AI新赛道 何以在太湖之滨加速成形》</li><li data-kind="fact">文章来源为东方财富网</li><li data-kind="fact">文章发布时间为 2026-12-12</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该文章可能分析了特定地区（太湖之滨）在 AI 领域的发展优势或政策背景</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供文章正文，无法确认具体的 AI 赛道细节</li><li data-kind="uncertain">材料未提供关于该赛道成形的具体数据或案例</li><li data-kind="uncertain">无法确定“太湖之滨”具体指代的地域范围</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e449219c8e28c49">
+          <div class="item__head"><span class="item__no">21</span><h3 class="item__title"><a href="https://siliconangle.com/2026/12/11/what-expect-ai-cloud-built-human-discovery-join-thecube-dec-17-coreweavecloud/" target="_blank" rel="noopener noreferrer">SiliconANGLE 预告 12 月 17 日 Join theCUBE 活动</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 02:21</span>
+            <a href="https://siliconangle.com/2026/12/11/what-expect-ai-cloud-built-human-discovery-join-thecube-dec-17-coreweavecloud/" target="_blank" rel="noopener noreferrer">siliconangle.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">SiliconANGLE 发布了一篇关于 Join theCUBE 12 月 17 日活动的预告文章</li><li data-kind="fact">文章指出 AI 云基础设施正承担更广泛的角色，企业正从实验阶段转向生产规模工作负载</li><li data-kind="fact">提供可靠且可扩展的应用程序，越来越取决于组织如何有效地连接计算资源、数据和开发环境</li><li data-kind="fact">30% 的组织在推进 AI 时面临准备度差距</li><li data-kind="fact">该文章首发于 SiliconANGLE</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该活动预计将讨论企业如何克服 AI 云基础设施在从实验到生产阶段转型中的挑战</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未说明 Join theCUBE 活动的具体主办方</li><li data-kind="uncertain">材料中未列出该活动将邀请的演讲嘉宾名单</li><li data-kind="uncertain">30% 的组织面临准备度差距的具体统计数据来源未标明</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e4bd42dc3c20d22">
+          <div class="item__head"><span class="item__no">22</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IS1hRdHJ5X3ZtaXd0ekY5VGFTSGJOc2hFUUlac1cxR2l1UlJxeFVIVGo1WTc4R19LVi1xaUlERFozR0RSQWs2ZGE4cUVUQjdja3p0akZOTVdVZEVsSXRmLUFB?oc=5" target="_blank" rel="noopener noreferrer">江波龙端侧AI新品未附量化，毛利率周期之争延续</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 03:41</span>
+            <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IS1hRdHJ5X3ZtaXd0ekY5VGFTSGJOc2hFUUlac1cxR2l1UlJxeFVIVGo1WTc4R19LVi1xaUlERFozR0RSQWs2ZGE4cUVUQjdja3p0akZOTVdVZEVsSXRmLUFB?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">江波龙列举了端侧AI新品，但未提供量化数据。</li><li data-kind="fact">关于毛利率上移与周期峰值的争论仍在延续。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">由于缺乏量化数据，投资者可能难以准确评估江波龙端侧AI新品的实际市场表现。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明未附量化数据的具体原因。</li><li data-kind="uncertain">材料未提供关于毛利率走势或周期峰值的具体分析依据。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e656bfe8254b36b">
+          <div class="item__head"><span class="item__no">23</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NRVdtRnU5OXRfVEFuYlV6blNvTzlWY0xpbGJrZ3NPNFExSWNvOEhwSnRSOUFNTWJMam85bGc2YlFDVk1SSUlScHpjWEhWb19iaDBBWnhkb0ZxeDNLdkhRRjBn?oc=5" target="_blank" rel="noopener noreferrer">道通科技H股审核推进，AI续费率达70%</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 02:07</span>
+            <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NRVdtRnU5OXRfVEFuYlV6blNvTzlWY0xpbGJrZ3NPNFExSWNvOEhwSnRSOUFNTWJMam85bGc2YlFDVk1SSUlScHpjWEhWb19iaDBBWnhkb0ZxeDNLdkhRRjBn?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">道通科技H股审核正在推进</li><li data-kind="fact">道通科技AI续费率为70%</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">市场多空双方对道通科技利润下滑的归因仍存在分歧</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">道通科技利润下滑的具体原因未明确</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee3ed953c978796">
+          <div class="item__head"><span class="item__no">24</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5WdHZVN1pLdXduaG4taHdaZVI2d2pCcnRGTFkxTlRVeHpydDVDZ3RkNE1XZUY1YUpQWTk5a3JuYk5hcjZlQ0p6cUNlMkxGZnhrQ1RmaXdaOFBLTEVaaU4xYXQwTlplU2FVMHU2aGM1eFAydw?oc=5" target="_blank" rel="noopener noreferrer">于和伟提出拒绝模式化观点</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 03:35</span>
+            <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5WdHZVN1pLdXduaG4taHdaZVI2d2pCcnRGTFkxTlRVeHpydDVDZ3RkNE1XZUY1YUpQWTk5a3JuYk5hcjZlQ0p6cUNlMkxGZnhrQ1RmaXdaOFBLTEVaaU4xYXQwTlplU2FVMHU2aGM1eFAydw?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">标题显示该观点由演员于和伟提出</li><li data-kind="fact">标题指出该观点适用于 AI 时代的任何行业和任何人</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">于和伟将演艺行业的经验或观点延伸到了 AI 时代的通用场景</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供于和伟具体的原话内容</li><li data-kind="uncertain">材料未说明该观点是在何种场合或具体时间点提出的</li><li data-kind="uncertain">材料未提供具体的行业应用案例</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eb96f98a31906b1">
+          <div class="item__head"><span class="item__no">25</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE02ZHB0QjBzSGtDWWpqTEQ0MlVwQVRHNVFKTlRsZ29HR1dERHc5MnY3NjhLcjVHZmwwY0txZ2xLa1JCRGx3VFdnMk9BUGxhMmRKWTlPcFhXcHpqN3ZhbUE?oc=5" target="_blank" rel="noopener noreferrer">京报网发布文章探讨 AI 特征</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 00:17</span>
+            <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE02ZHB0QjBzSGtDWWpqTEQ0MlVwQVRHNVFKTlRsZ29HR1dERHc5MnY3NjhLcjVHZmwwY0txZ2xLa1JCRGx3VFdnMk9BUGxhMmRKWTlPcFhXcHpqN3ZhbUE?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">京报网发布了一篇标题为「AI味儿，到底是什么味儿？」的文章</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于文章标题，推测该文章内容可能涉及对「AI 风格」或「AI 生成内容特征」的分析与讨论</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未包含文章的具体正文，无法确认其详细论点、案例或具体定义</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e18630afc856551">
+          <div class="item__head"><span class="item__no">26</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4S3Z3NTRFVnBObTlLa2VULU9LWWRCODJjZHlYTHRSYmJFb2wwdlVzTDR2b2pEcUQxdE1vYlpoWDB6VGZKbWJjbl9ZaUJnd1I5YUpwMGo4QTdRRXNrZ0xkY0ZFdGNtZw?oc=5" target="_blank" rel="noopener noreferrer">引力传媒获评即创AI年度优秀案例</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-12 01:17</span>
+            <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4S3Z3NTRFVnBObTlLa2VULU9LWWRCODJjZHlYTHRSYmJFb2wwdlVzTDR2b2pEcUQxdE1vYlpoWDB6VGZKbWJjbl9ZaUJnd1I5YUpwMGo4QTdRRXNrZ0xkY0ZFdGNtZw?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">引力传媒获评即创AI年度优秀案例</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">引力传媒在AI营销领域的人机协同实践获得了即创AI的认可</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供评选的具体标准、时间或颁奖机构详情</li><li data-kind="uncertain">材料未说明具体的营销活动名称或效果数据</li></ul></div></div>
+          
+        </li>
+        </ol>
+      </section>
+
+          <section class="section src-cover" id="coverage">
+        <h2 class="section__title">具名源收录<span class="section__count">全部条目均已打分排序</span></h2>
+        <ul class="src-cover__list"><li><b>aibase</b> 1 条</li></ul>
+        <p class="src-cover__zero">本期未收录：橘鸦、AINewsLog、aibase 日报、aihot 精选、aihot 全量、aihot 日报、daily.ai225</p>
+      </section>
+
+    
+
+    <nav class="pager"><a href="2026-12-11.html"><span>上一期</span>2026-12-11</a><span></span></nav>
+
+    <footer class="foot">
+      <p>本期从 193 个已注册信息源采集，
+      30 个源提供了窗口内的内容，
+      0 个失败，0 个跳过。
+      共 212 条条目进入分析，
+      87 条被判定为重复。</p>
+      <p>大模型：94 次调用 / 100,624 token。
+      摘要由 AI 从原始来源整理，事实、推断与不确定项已分列；
+      <strong>每个条目的链接都来自采集记录，未经模型生成</strong>。请以原始来源为准。</p>
+<p>生成于 2026-12-12 04:37 北京时间</p>
+    </footer>
+  </main>
+
+      <nav class="toc" aria-label="目录">
+        <button class="toc__grip" type="button" data-resize="toc"
+                aria-label="拖动调整目录宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <p class="toc__title">今日目录</p>
+        <div class="toc__nav">
+          <a href="#overview" class="toc__overview">概览</a>
+          <a href="#e-ec1600319633dc7"><span class="toc__no">01</span>Claude Code v2.1.346 发布并新增沙箱权限选项</a>
+          <a href="#e-e25b16cf8b4293b"><span class="toc__no">02</span>Midjourney 发布 V9 图像模型并同步改版网站</a>
+          <a href="#e-e6337d277728130"><span class="toc__no">03</span>阿里 Qwen 团队发布 Qwen-SVG 代码生成模型</a>
+          <a href="#e-ecabf4c829ca308"><span class="toc__no">04</span>Warren称出口管制措施将拖慢美国AI发展</a>
+          <a href="#e-e375e2876e1f5e2"><span class="toc__no">05</span>美国官员探索AI软国有化，安保审查存难题</a>
+          <a href="#e-e6c3acd8298014f"><span class="toc__no">06</span>风险管理公司 Aravo 调研显示企业 AI 风险责任归属存在分歧</a>
+          <a href="#e-e549d7109469d8e"><span class="toc__no">07</span>企业 AI 支出推动 FinOps 从云账单转向自动化护栏</a>
+          <a href="#e-e50a67b88dfa1ab"><span class="toc__no">08</span>英伟达拟将部分云服务商改为AI设备租赁模式</a>
+          <a href="#e-ed2e2fed5fd59c5"><span class="toc__no">09</span>Altman 回应 GPT-7 期待</a>
+          <a href="#e-e918f8654e98cf2"><span class="toc__no">10</span>马斯克预计AI智能体Token消耗将达人类1000倍</a>
+          <a href="#e-ec06bc01fe9bdd9"><span class="toc__no">11</span>cloudflare/security-audit-skill — A codi…</a>
+          <a href="#e-ec1779f0f060476"><span class="toc__no">12</span>NIST发布风险管理框架2.0草案并涉及AI治理</a>
+          <a href="#e-ef6c963b0f99491"><span class="toc__no">13</span>外交部回应黄仁勋关于AI芯片管控的承诺</a>
+          <a href="#e-ee3df30abd50409"><span class="toc__no">14</span>Anthropic 经济学家预测 AI 两年内远超最优秀人类</a>
+          <a href="#e-ed446577416cbba"><span class="toc__no">15</span>DietrichGebert/ponytail — Makes your AI …</a>
+          <a href="#e-ef114c54bab41b1"><span class="toc__no">16</span>AI 眼科筛查达百万例</a>
+          <a href="#e-ec06fe3b55067a5"><span class="toc__no">17</span>Claude 确立工具调用优先级以适配无 API 工具</a>
+          <a href="#e-ef5fdddb642f9ee"><span class="toc__no">18</span>专家热议AI成为公共产品需技术与安全治理并重</a>
+          <a href="#e-ee9ffca538d62a5"><span class="toc__no">19</span>Claude 怀疑用户移除 DRM 而自行关闭</a>
+          <a href="#e-ef6bcc7a2412fa6"><span class="toc__no">20</span>文章探讨 AI 新赛道在太湖之滨加速成形的原因</a>
+          <a href="#e-e449219c8e28c49"><span class="toc__no">21</span>SiliconANGLE 预告 12 月 17 日 Join theCUBE 活动</a>
+          <a href="#e-e4bd42dc3c20d22"><span class="toc__no">22</span>江波龙端侧AI新品未附量化，毛利率周期之争延续</a>
+          <a href="#e-e656bfe8254b36b"><span class="toc__no">23</span>道通科技H股审核推进，AI续费率达70%</a>
+          <a href="#e-ee3ed953c978796"><span class="toc__no">24</span>于和伟提出拒绝模式化观点</a>
+          <a href="#e-eb96f98a31906b1"><span class="toc__no">25</span>京报网发布文章探讨 AI 特征</a>
+          <a href="#e-e18630afc856551"><span class="toc__no">26</span>引力传媒获评即创AI年度优秀案例</a>
+        </div>
+      </nav>
+</div>
+
+<dialog class="search" id="search-dialog" aria-label="搜索往期内容">
+  <div class="search__form">
+    <input type="search" placeholder="搜索往期内容…" aria-label="搜索关键词" autocomplete="off">
+    <kbd>Esc</kbd>
+  </div>
+  <ul class="search__results"></ul>
+</dialog>
+
+<script type="application/json" id="calendar-data">{"dates": ["2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24", "2026-10-23", "2026-10-22", "2026-10-21", "2026-10-20", "2026-10-19", "2026-10-18", "2026-10-17", "2026-10-16", "2026-10-15", "2026-10-14"], "current": "2026-12-12", "today": "2026-12-12"}</script>
+<script type="application/json" id="search-index">[{"date": "2026-12-12", "items": [{"t": "Claude Code v2.1.346 发布：新增 macOS 沙箱仓库权限与 OTEL 追踪选项", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Midjourney 发布 V9 图像模型并改版网站", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code", "s": "rss:aihot-demo-the-decoder"}, {"t": "Congress is trying to govern AI with blunt instruments", "s": "rss:semafor"}, {"t": "Sex, drugs, and security clearances: The trouble with nationalizing AI", "s": "rss:aihot-demo-techcrunch-ai"}, {"t": "Companies torn on who takes the blame for rogue AI agents", "s": "rss:semafor"}, {"t": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails", "s": "rss:siliconangle"}, {"t": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖", "s": "api:aibase-ai-news"}, {"t": "Altman 回应 GPT-7 期待", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "马斯克：未来两至三年内，AI智能体消耗的Token数量将达到人类用户的1000倍 - 大河财立方", "s": "api:news-google-com-search"}, {"t": "cloudflare/security-audit-skill — A coding-agent skill for multi-phase security audits with independently verified…", "s": "scrape:github-com-trending"}, {"t": "从AI到“SI”：NIST《风险管理框架2.0》草案对您的AI治理计划意味着什么 - Foley & Lardner LLP", "s": "api:news-google-com-search"}, {"t": "黄仁勋承诺收紧AI芯片管控 外交部回应 - 东方财富网", "s": "api:news-google-com-search"}, {"t": "Anthropic 经济学家预测 AI 两年内超越人类", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "DietrichGebert/ponytail — Makes your AI agent think like the laziest senior dev in the room. The best code is the…", "s": "scrape:github-com-trending"}, {"t": "10 years: From a landmark paper to one million AI eye screenings", "s": "rss:aihot-demo-google-research"}, {"t": "Claude 工具调用优先级", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "AI如何成为公共产品？专家热议：需技术突破和安全治理双线并重 - 东方财富网", "s": "api:news-google-com-search"}, {"t": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down", "s": "api:hn-algolia-com-search"}, {"t": "一条AI新赛道 何以在太湖之滨加速成形 - 东方财富网", "s": "api:news-google-com-search"}, {"t": "What to expect during ‘The AI Cloud Built for Human Discovery’ event: Join theCUBE Dec. 17", "s": "rss:siliconangle"}, {"t": "多空辩论更新：江波龙端侧AI新品列举未附量化，毛利率上移与周期峰值之争延续 - 证券之星", "s": "api:news-google-com-search"}, {"t": "多空辩论更新：道通科技H股审核推进、AI续费率70%，利润下滑归因分歧未消 - 证券之星", "s": "api:news-google-com-search"}, {"t": "拒绝模式化：于和伟这句话，适合 AI 时代的任何行业、任何人 - 新浪网", "s": "api:news-google-com-search"}, {"t": "AI味儿，到底是什么味儿？ - 京报网", "s": "api:news-google-com-search"}, {"t": "引力传媒获评即创AI年度优秀案例 人机协同激活AI营销价值 - 东方财富网", "s": "api:news-google-com-search"}]}]</script>
+<script src="assets/motion.js" defer></script>
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" class="lightbox__close" aria-label="关闭">×</button>
+  <img class="lightbox__img" alt="">
+</div>
+<script>
+// Click a picture and it opens in place. No new tab, no scroll jump, no history entry.
+// Escape, the close button, or a click on the backdrop dismisses it.
+(function () {
+  var box = document.getElementById("lightbox");
+  if (!box) return;
+  var img = box.querySelector(".lightbox__img");
+  function open(src) {
+    img.src = src;
+    box.hidden = false;
+    document.body.classList.add("is-lightbox");
+  }
+  function close() {
+    box.hidden = true;
+    img.removeAttribute("src");
+    document.body.classList.remove("is-lightbox");
+  }
+  document.addEventListener("click", function (e) {
+    var thumb = e.target.closest(".item__thumb");
+    if (thumb) { e.preventDefault(); open(thumb.dataset.full); return; }
+    if (e.target === box || e.target.closest(".lightbox__close")) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !box.hidden) close();
+  });
+})();
+</script>
+</body>
+</html>
