@@ -27,7 +27,7 @@ for (const x of list) {
   const png = path.join(OUT, 'tw-' + x.sid + '.png');
   try {
     execFileSync('node', [path.join(XP2I, 'scripts', 'x-post2image.mjs'), x.link, '--out', png, '--theme', 'light', '--translate', 'zh-CN', '--layout', 'auto', '--width', '1200', '--scale', '1', '--json'], { stdio: 'ignore', timeout: 90000 });
-  } catch (e) { console.log('skip ' + x.sid + ' (render fail)'); try { fs.rmSync(png, { force: true }); } catch { } continue; }
+  } catch (e) { const er = (((e.stderr || '') + ' ' + (e.stdout || '') + ' ' + (e.message || ''))).toString().slice(-320).replace(/\s+/g, ' '); console.log('skip ' + x.sid + ' :: ' + er); try { fs.rmSync(png, { force: true }); } catch { } continue; }
   if (!fs.existsSync(png)) { console.log('skip ' + x.sid + ' (no png)'); continue; }
   // 1.26:1 上片版
   const pngV = path.join(OUT, 'tw-' + x.sid + '-video.png');

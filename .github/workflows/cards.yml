@@ -35,6 +35,8 @@ jobs:
           cd xp2i
           (npm install --no-audit --no-fund || npm ci || true)
           (npx --yes puppeteer browsers install chrome || true)
+          echo "PUPPETEER_EXECUTABLE_PATH=$(node -e "try{console.log(require('puppeteer').executablePath())}catch(e){}" 2>/dev/null)" >> $GITHUB_ENV
+          ls -la scripts/ || true
 
       - name: 采集并渲卡（xmon RSS → 原生推特卡）
         env:
