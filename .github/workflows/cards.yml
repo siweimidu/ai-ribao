@@ -29,14 +29,13 @@ jobs:
       - name: ffmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
-      - name: 克隆你的 x-post2image（原生卡渲染器）
+      - name: 克隆你的 x-post2image（原生卡渲染器，Playwright 引擎）
         run: |
           git clone --depth 1 https://github.com/siweimidu/x-post2image.git xp2i
           cd xp2i
           (npm install --no-audit --no-fund || npm ci || true)
-          (npx --yes puppeteer browsers install chrome || true)
-          echo "PUPPETEER_EXECUTABLE_PATH=$(node -e "try{console.log(require('puppeteer').executablePath())}catch(e){}" 2>/dev/null)" >> $GITHUB_ENV
-          ls -la scripts/ || true
+          (npx --yes playwright install --with-deps chromium || true)
+          node -e "try{require('playwright');console.log('playwright OK')}catch(e){console.log('playwright MISSING '+e.message)}"
 
       - name: 采集并渲卡（xmon RSS → 原生推特卡）
         env:
