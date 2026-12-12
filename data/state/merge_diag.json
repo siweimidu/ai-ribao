@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-11T20:37:47.762167+00:00",
+  "generated_at": "2026-12-12T03:49:35.607938+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 77,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 1,
+  "input_events": 163,
+  "batches": 5,
+  "calls": 5,
+  "merged_groups": 1,
+  "merged_events": 1,
+  "rejected_groups": 0,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "闲鱼规范AI相关交易：禁售境外大模型账号、API密钥、Token等 - Sohu",
+      "merged": [
+        "闲鱼：禁止发布或交易境外大模型账号买卖、出租、代充值等服务 - Sohu"
+      ],
+      "why": "闲鱼禁止发布或交易境外大模型账号及API等服务"
+    }
+  ]
 }
