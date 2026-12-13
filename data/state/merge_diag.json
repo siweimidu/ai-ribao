@@ -1,42 +1,36 @@
 {
-  "generated_at": "2026-12-13T03:03:37.607355+00:00",
+  "generated_at": "2026-12-13T04:20:07.100208+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 94,
-  "batches": 3,
-  "calls": 3,
-  "merged_groups": 4,
+  "input_events": 174,
+  "batches": 6,
+  "calls": 6,
+  "merged_groups": 3,
   "merged_events": 4,
-  "rejected_groups": 1,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
-    {
-      "kept": "OpenAI公布ChatGPT单次查询能耗与用水数据，被指回避数据中心真实影响",
-      "merged": [
-        "OpenAI’s new water and power numbers are missing the big pic"
-      ],
-      "why": "均报道 OpenAI 披露能耗用水数据及其引发的争议"
-    },
-    {
-      "kept": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-      "merged": [
-        "AIHOT 日报 · 2026-12-13 — OpenAI 11月营收目标大面积未达成，增长明显放缓"
-      ],
-      "why": "内容相同，均为 OpenAI 11 月营收未达标及放缓"
-    },
-    {
-      "kept": "Arena 上线 Agent Arena 榜单",
-      "merged": [
-        "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,65"
-      ],
-      "why": "均涉及 Agent Arena 榜单及其排名变动"
-    },
     {
       "kept": "OpenAI reportedly sees major revenue slowdown",
       "merged": [
         "OpenAI 11月营收目标大面积未达成，增长明显放缓"
       ],
-      "why": "均报道 OpenAI 营收增长放缓"
+      "why": "都报道 OpenAI 11月营收增长放缓未达标"
+    },
+    {
+      "kept": "OpenAI 称内部模型解决多个数学难题，含广义黎曼猜想新证明",
+      "merged": [
+        "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 - ThePaper.cn",
+        "OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想"
+      ],
+      "why": "都指 OpenAI 发布12篇数学手稿涉及黎曼猜想等"
+    },
+    {
+      "kept": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+      "merged": [
+        "吴恩达：AI安全不该成打压开源借口 - 汽车之家"
+      ],
+      "why": "均为吴恩达关于AI安全与开源竞争的观点"
     }
   ]
 }
