@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T04:20:07.100208+00:00",
+  "generated_at": "2026-12-13T12:13:41.026896+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 174,
-  "batches": 6,
-  "calls": 6,
-  "merged_groups": 3,
-  "merged_events": 4,
+  "input_events": 228,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 5,
+  "merged_events": 6,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
@@ -15,22 +15,36 @@
       "merged": [
         "OpenAI 11月营收目标大面积未达成，增长明显放缓"
       ],
-      "why": "都报道 OpenAI 11月营收增长放缓未达标"
+      "why": "都报道 OpenAI 营收增长放缓"
     },
     {
-      "kept": "OpenAI 称内部模型解决多个数学难题，含广义黎曼猜想新证明",
+      "kept": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
       "merged": [
-        "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 - ThePaper.cn",
-        "OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想"
+        "OpenAI 称内部模型解决多个数学难题，含黎曼猜想新证明"
       ],
-      "why": "都指 OpenAI 发布12篇数学手稿涉及黎曼猜想等"
+      "why": "都报道 OpenAI 模型解决数学难题及黎曼猜想新证明"
     },
     {
-      "kept": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+      "kept": "OpenAI 首款 Jony Ive 硬件亮相推迟至 2027 年",
       "merged": [
-        "吴恩达：AI安全不该成打压开源借口 - 汽车之家"
+        "OpenAI 推迟公布首款消费级硬件，2027 年亮相"
       ],
-      "why": "均为吴恩达关于AI安全与开源竞争的观点"
+      "why": "都报道 OpenAI 推迟发布首款消费级硬件至 2027 年"
+    },
+    {
+      "kept": "OpenAI、Anthropic 前安全员工加入 Encode，推动前沿 AI 立法",
+      "merged": [
+        "前Anthropic、OpenAI研究员助拟加州AI法案",
+        "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to"
+      ],
+      "why": "都报道前 OpenAI/Anthropic 员工参与推动 AI 立法"
+    },
+    {
+      "kept": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "merged": [
+        "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,65"
+      ],
+      "why": "都报道 GPT-6.3 Astra 的发布及相关性能指标"
     }
   ]
 }
