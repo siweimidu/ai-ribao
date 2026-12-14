@@ -1,50 +1,53 @@
 {
-  "generated_at": "2026-12-13T12:13:41.026896+00:00",
+  "generated_at": "2026-12-14T03:15:19.906851+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 228,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 5,
-  "merged_events": 6,
+  "input_events": 208,
+  "batches": 6,
+  "calls": 6,
+  "merged_groups": 6,
+  "merged_events": 10,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "OpenAI reportedly sees major revenue slowdown",
+      "kept": "Anthropic 调查：49 万 Claude 用户中 21.5 万人主动担忧 AI 依赖",
       "merged": [
-        "OpenAI 11月营收目标大面积未达成，增长明显放缓"
+        "Anthropic CEO阿莫迪：研发AI模型时，我们并不清楚它们的运行机理 - 手机新浪网",
+        "Anthropic CEO 专访谈基因编辑进展与 AI 自加速研发风险"
       ],
-      "why": "都报道 OpenAI 营收增长放缓"
+      "why": "都是 Anthropic CEO 阿莫迪的访谈或言论"
     },
     {
-      "kept": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
+      "kept": "GPT-6.3 Astra 24小时3D建模实践",
       "merged": [
-        "OpenAI 称内部模型解决多个数学难题，含黎曼猜想新证明"
+        "作者用GPT-6.3 Astra跑24小时，交付三套Blender工程",
+        "Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力",
+        "GPT-6.3 Astra is a beast at video creation and 3D modeling"
       ],
-      "why": "都报道 OpenAI 模型解决数学难题及黎曼猜想新证明"
+      "why": "都是 GPT-6.3 Astra 在 3D/视频能力上的测试"
     },
     {
-      "kept": "OpenAI 首款 Jony Ive 硬件亮相推迟至 2027 年",
+      "kept": "Claude 移动端接入系统应用",
       "merged": [
-        "OpenAI 推迟公布首款消费级硬件，2027 年亮相"
+        "Claude 手机端可查地图日历"
       ],
-      "why": "都报道 OpenAI 推迟发布首款消费级硬件至 2027 年"
+      "why": "都是 Claude 移动端功能更新"
     },
     {
-      "kept": "OpenAI、Anthropic 前安全员工加入 Encode，推动前沿 AI 立法",
+      "kept": "Anthropic CEO称旗下没有任何AI模型危险到不宜发布 - Sohu",
       "merged": [
-        "前Anthropic、OpenAI研究员助拟加州AI法案",
-        "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to"
+        "AI灭绝人类风险“远低于10%”！Anthropic CEO最新发声 呼吁为AI开发限速 - 财联社",
+        "自家研究员称AI灭绝人类概率超10%！Anthropic CEO反驳：远没那么高 - 驱动之家"
       ],
-      "why": "都报道前 OpenAI/Anthropic 员工参与推动 AI 立法"
+      "why": "均报道 Anthropic CEO 关于 AI 灭绝风险及限速的最新发声"
     },
     {
-      "kept": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "kept": "2026-12-14 AI 日报 · OpenAI公开12篇数学手稿，AI芯片融资今年达2320亿美元",
       "merged": [
-        "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,65"
+        "AI芯片担保融资2320亿美元 预计2031年需求达数据中心四倍 - 观点网"
       ],
-      "why": "都报道 GPT-6.3 Astra 的发布及相关性能指标"
+      "why": "均报道 AI 芯片今年 2320 亿美元融资数据"
     }
   ]
 }
