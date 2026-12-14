@@ -1,53 +1,49 @@
 {
-  "generated_at": "2026-12-14T03:15:19.906851+00:00",
+  "generated_at": "2026-12-14T04:33:06.740587+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 208,
-  "batches": 6,
-  "calls": 6,
-  "merged_groups": 6,
-  "merged_events": 10,
-  "rejected_groups": 0,
+  "input_events": 224,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 9,
+  "merged_events": 14,
+  "rejected_groups": 5,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 调查：49 万 Claude 用户中 21.5 万人主动担忧 AI 依赖",
-      "merged": [
-        "Anthropic CEO阿莫迪：研发AI模型时，我们并不清楚它们的运行机理 - 手机新浪网",
-        "Anthropic CEO 专访谈基因编辑进展与 AI 自加速研发风险"
-      ],
-      "why": "都是 Anthropic CEO 阿莫迪的访谈或言论"
-    },
-    {
-      "kept": "GPT-6.3 Astra 24小时3D建模实践",
-      "merged": [
-        "作者用GPT-6.3 Astra跑24小时，交付三套Blender工程",
-        "Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 建模能力",
-        "GPT-6.3 Astra is a beast at video creation and 3D modeling"
-      ],
-      "why": "都是 GPT-6.3 Astra 在 3D/视频能力上的测试"
-    },
-    {
-      "kept": "Claude 移动端接入系统应用",
-      "merged": [
-        "Claude 手机端可查地图日历"
-      ],
-      "why": "都是 Claude 移动端功能更新"
-    },
-    {
-      "kept": "Anthropic CEO称旗下没有任何AI模型危险到不宜发布 - Sohu",
-      "merged": [
-        "AI灭绝人类风险“远低于10%”！Anthropic CEO最新发声 呼吁为AI开发限速 - 财联社",
-        "自家研究员称AI灭绝人类概率超10%！Anthropic CEO反驳：远没那么高 - 驱动之家"
-      ],
-      "why": "均报道 Anthropic CEO 关于 AI 灭绝风险及限速的最新发声"
-    },
-    {
       "kept": "2026-12-14 AI 日报 · OpenAI公开12篇数学手稿，AI芯片融资今年达2320亿美元",
       "merged": [
-        "AI芯片担保融资2320亿美元 预计2031年需求达数据中心四倍 - 观点网"
+        "OpenAI Posts New Math Solutions, Including Approach to Riema"
       ],
-      "why": "均报道 AI 芯片今年 2320 亿美元融资数据"
+      "why": "都是 OpenAI 公开数学研究成果"
+    },
+    {
+      "kept": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon 北京 - InfoQ.cn",
+      "merged": [
+        "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京"
+      ],
+      "why": "都是 AICon 北京 Agent 实践分享"
+    },
+    {
+      "kept": "英伟达AI芯片销售改为只租模式 华为昇腾年内发货量突破百万 - 观点网",
+      "merged": [
+        "防止英伟达AI芯片流入中国，美国议员提出“一毫秒测试” - 华尔街日报中文网"
+      ],
+      "why": "都是英伟达 AI 芯片销售模式"
+    },
+    {
+      "kept": "OpenAI 员工确认 GPT-6.3 Astra 三倍用量政策将长期生效",
+      "merged": [
+        "GPT-6.3 Astra震撼发布！心动公司涨超15%，AI降低游戏制作门槛！恒生科技ETF汇添富(513260)指数大"
+      ],
+      "why": "都是 GPT-6.3 Astra 发布"
+    },
+    {
+      "kept": "Google Fi adds Verizon as a second 5G network",
+      "merged": [
+        "Google Fi adds Verizon as a second 5G network"
+      ],
+      "why": "同一事件"
     }
   ]
 }
