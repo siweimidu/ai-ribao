@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-14T04:33:06.740587+00:00",
+  "generated_at": "2026-12-14T12:32:54.659179+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 224,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 9,
-  "merged_events": 14,
-  "rejected_groups": 5,
+  "input_events": 312,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 7,
+  "merged_events": 7,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
+    {
+      "kept": "openai/skills — Skills Catalog for Codex",
+      "merged": [
+        "Alishahryar1/free-claude-code — Use Claude Code, Codex, Anti"
+      ],
+      "why": "均为 openai/skills 与 free-claude-code 等 Codex 相关开源资源"
+    },
     {
       "kept": "2026-12-14 AI 日报 · OpenAI公开12篇数学手稿，AI芯片融资今年达2320亿美元",
       "merged": [
         "OpenAI Posts New Math Solutions, Including Approach to Riema"
       ],
-      "why": "都是 OpenAI 公开数学研究成果"
+      "why": "均报道 OpenAI 公开 12 篇数学手稿"
     },
     {
-      "kept": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon 北京 - InfoQ.cn",
+      "kept": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
       "merged": [
-        "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京"
+        "AI系列之模型速评：GPT-6.3 Astra新增原生音视频与持久模式，AA-Robotics真机评测刷新记录_行业研究"
       ],
-      "why": "都是 AICon 北京 Agent 实践分享"
+      "why": "均涉及 GPT-6.3 Astra 新增原生音视频理解与 24 小时持续模式"
     },
     {
-      "kept": "英伟达AI芯片销售改为只租模式 华为昇腾年内发货量突破百万 - 观点网",
+      "kept": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
       "merged": [
-        "防止英伟达AI芯片流入中国，美国议员提出“一毫秒测试” - 华尔街日报中文网"
+        "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高"
       ],
-      "why": "都是英伟达 AI 芯片销售模式"
+      "why": "均为 Anthropic CEO 回应 AI 失控风险及灭绝概率"
     },
     {
-      "kept": "OpenAI 员工确认 GPT-6.3 Astra 三倍用量政策将长期生效",
+      "kept": "People worry they'll forget how to think for themselves, Anthropic survey finds",
       "merged": [
-        "GPT-6.3 Astra震撼发布！心动公司涨超15%，AI降低游戏制作门槛！恒生科技ETF汇添富(513260)指数大"
+        "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险"
       ],
-      "why": "都是 GPT-6.3 Astra 发布"
-    },
-    {
-      "kept": "Google Fi adds Verizon as a second 5G network",
-      "merged": [
-        "Google Fi adds Verizon as a second 5G network"
-      ],
-      "why": "同一事件"
+      "why": "均为 Anthropic 调研/回应 AI 对人类思维/生存的影响"
     }
   ]
 }
