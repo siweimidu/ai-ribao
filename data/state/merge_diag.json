@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-15T12:30:34.828539+00:00",
+  "generated_at": "2026-12-15T13:21:11.548269+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 347,
-  "batches": 9,
-  "calls": 9,
-  "merged_groups": 20,
-  "merged_events": 49,
-  "rejected_groups": 4,
+  "input_events": 360,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 17,
+  "merged_events": 24,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
+    {
+      "kept": "Fujifilm 警告：AI 辅助修改的相机固件可能损坏设备并致保修失效",
+      "merged": [
+        "Fujifilm issues warning as vibe-coded firmware goes viral"
+      ],
+      "why": "都是 Fujifilm 警告 AI 固件风险"
+    },
     {
       "kept": "Western leaders harangue Russia at G20 summit in Miami",
       "merged": [
         "G20 leaders take aim at Russia"
       ],
-      "why": "均报道迈阿密G20峰会上西方领导人对俄罗斯的施压"
+      "why": "均报道G20峰会上西方领导人对俄罗斯的施压"
+    },
+    {
+      "kept": "微言 | 正视AI“温差”：让慢行者跟上技术脚步 - 上观新闻",
+      "merged": [
+        "G20峰会首日上演“AI交锋”：欧洲喊建安全“护栏”，美国泼冷水 - 上观新闻"
+      ],
+      "why": "均关注G20峰会上的AI安全与治理议题"
     },
     {
       "kept": "赋能政务产业民生！“泰有AI”城市智慧平台在泰州启用 - 紫牛新闻",
       "merged": [
         "泰州上线城市级AI公共底座 “泰有AI”赋能数字城市建设 - 央广网"
       ],
-      "why": "均报道泰州启用“泰有AI”城市智慧平台"
+      "why": "均报道泰州“泰有AI”城市智慧平台上线"
     },
     {
-      "kept": "AI《我爱我家》续集，被要求即刻下架 - 观察者网",
+      "kept": "The deputy UN ambassador giving Trump a \"headache\"",
       "merged": [
-        "AI续写《我爱我家》爆火版权方维权，创作者发文致歉：已下架未来绝不再制作 - 紫牛新闻"
+        "Trump: Putin agrees to extend holiday ceasefire with Ukraine"
       ],
-      "why": "均报道AI续写《我爱我家》被版权方维权下架"
-    },
-    {
-      "kept": "AI“基建狂魔”时代近尾声？-36氪 - 36kr",
-      "merged": [
-        "AI“基建狂魔”时代近尾声？小摩：明年增速见顶后 这些赛道将接棒！ - 财联社"
-      ],
-      "why": "均报道AI基建投资增速见顶/尾声的预测"
-    },
-    {
-      "kept": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-      "merged": [
-        "Democrats to push back on Trump’s probe of Fed’s Cook"
-      ],
-      "why": "均报道针对美联储库克调查的国会动态"
+      "why": "均涉及特朗普与俄罗斯/乌克兰冲突相关的声明"
     }
   ]
 }
