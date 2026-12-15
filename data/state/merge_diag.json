@@ -1,13 +1,49 @@
 {
-  "generated_at": "2026-12-14T20:34:07.031737+00:00",
+  "generated_at": "2026-12-15T04:33:05.237700+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 99,
-  "batches": 4,
-  "calls": 4,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
+  "input_events": 260,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 10,
+  "merged_events": 10,
+  "rejected_groups": 3,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作",
+      "merged": [
+        "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界"
+      ],
+      "why": "均为商汤发布 SenseNova 6.9 Flash 模型"
+    },
+    {
+      "kept": "深度求索发布并开源 DeepSeek-V4.1-Flash-1214",
+      "merged": [
+        "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换"
+      ],
+      "why": "均为 DeepSeek 上线 V4.1-Flash-1214 模型"
+    },
+    {
+      "kept": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "merged": [
+        "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切 - 爱范儿"
+      ],
+      "why": "均为苹果 CEO 特努斯谈 AI 使用现状"
+    },
+    {
+      "kept": "韩国发布“全民 AI”免费服务，3 项智能体将于 12 月 15 日上线",
+      "merged": [
+        "韩国推出“全民AI”免费服务 三大科技公司联手挑战海外巨头 - 财联社"
+      ],
+      "why": "报道同一件事：韩国12月15日上线“全民AI”免费服务及3项智能体"
+    },
+    {
+      "kept": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "merged": [
+        "DeepSeek's V4.1-Flash-1214 update speeds up agents with para"
+      ],
+      "why": "报道同一模型更新：DeepSeek-V4.1-Flash-1214新增并行工具调用与计算机控制"
+    }
+  ]
 }
