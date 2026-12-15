@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-15T04:33:05.237700+00:00",
+  "generated_at": "2026-12-15T12:30:34.828539+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 260,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 10,
-  "merged_events": 10,
-  "rejected_groups": 3,
+  "input_events": 347,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 20,
+  "merged_events": 49,
+  "rejected_groups": 4,
   "failed": false,
   "examples": [
     {
-      "kept": "商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作",
+      "kept": "Western leaders harangue Russia at G20 summit in Miami",
       "merged": [
-        "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界"
+        "G20 leaders take aim at Russia"
       ],
-      "why": "均为商汤发布 SenseNova 6.9 Flash 模型"
+      "why": "均报道迈阿密G20峰会上西方领导人对俄罗斯的施压"
     },
     {
-      "kept": "深度求索发布并开源 DeepSeek-V4.1-Flash-1214",
+      "kept": "赋能政务产业民生！“泰有AI”城市智慧平台在泰州启用 - 紫牛新闻",
       "merged": [
-        "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换"
+        "泰州上线城市级AI公共底座 “泰有AI”赋能数字城市建设 - 央广网"
       ],
-      "why": "均为 DeepSeek 上线 V4.1-Flash-1214 模型"
+      "why": "均报道泰州启用“泰有AI”城市智慧平台"
     },
     {
-      "kept": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "kept": "AI《我爱我家》续集，被要求即刻下架 - 观察者网",
       "merged": [
-        "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切 - 爱范儿"
+        "AI续写《我爱我家》爆火版权方维权，创作者发文致歉：已下架未来绝不再制作 - 紫牛新闻"
       ],
-      "why": "均为苹果 CEO 特努斯谈 AI 使用现状"
+      "why": "均报道AI续写《我爱我家》被版权方维权下架"
     },
     {
-      "kept": "韩国发布“全民 AI”免费服务，3 项智能体将于 12 月 15 日上线",
+      "kept": "AI“基建狂魔”时代近尾声？-36氪 - 36kr",
       "merged": [
-        "韩国推出“全民AI”免费服务 三大科技公司联手挑战海外巨头 - 财联社"
+        "AI“基建狂魔”时代近尾声？小摩：明年增速见顶后 这些赛道将接棒！ - 财联社"
       ],
-      "why": "报道同一件事：韩国12月15日上线“全民AI”免费服务及3项智能体"
+      "why": "均报道AI基建投资增速见顶/尾声的预测"
     },
     {
-      "kept": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "kept": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
       "merged": [
-        "DeepSeek's V4.1-Flash-1214 update speeds up agents with para"
+        "Democrats to push back on Trump’s probe of Fed’s Cook"
       ],
-      "why": "报道同一模型更新：DeepSeek-V4.1-Flash-1214新增并行工具调用与计算机控制"
+      "why": "均报道针对美联储库克调查的国会动态"
     }
   ]
 }
