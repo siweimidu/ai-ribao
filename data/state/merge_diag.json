@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T05:49:14.819911+00:00",
+  "generated_at": "2026-12-16T06:10:01.744721+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 306,
-  "batches": 10,
-  "calls": 10,
-  "merged_groups": 7,
-  "merged_events": 8,
-  "rejected_groups": 1,
+  "input_events": 312,
+  "batches": 11,
+  "calls": 11,
+  "merged_groups": 13,
+  "merged_events": 13,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
@@ -15,36 +15,35 @@
       "merged": [
         "对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？"
       ],
-      "why": "标题完全相同，均为快手AI研发实践报道"
+      "why": "同一篇关于快手AI研发提效报道"
     },
     {
-      "kept": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "kept": "DeepSeek V4.1 Flash 1214 评测成绩公布",
       "merged": [
-        "OpenRouter 上线 Lyria 4"
+        "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
       ],
-      "why": "均报道Google Lyria 4音乐AI上线"
+      "why": "都提及 DeepSeek V4.1 Flash-1214 发布"
     },
     {
-      "kept": "实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音",
+      "kept": "百度文心智能体平台宣布 12 月 31 日停运",
       "merged": [
-        "卡兹克分享 GPT-6.3 Astra 的5种多模态实测玩法",
-        "GPT-6.3 Astra 实测约 20 分钟还原 P-4 级碎纸文件"
+        "百度文心智能体平台宣布12月31日停止运营，相关服务将全面下线"
       ],
-      "why": "均实测GPT-6.3 Astra多模态能力与功能"
+      "why": "均报道百度文心智能体平台12月31日停运"
+    },
+    {
+      "kept": "fal 上线 Seed3D 3.0 图生3D",
+      "merged": [
+        "火山引擎发布 Seed3D 3.0：3D 生成更精细，制作更灵活"
+      ],
+      "why": "均关于 fal/火山引擎上线 Seed3D 3.0"
     },
     {
       "kept": "彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番",
       "merged": [
         "Microsoft Copilot Surpasses 80 Million Weekly Users"
       ],
-      "why": "均报道微软Copilot周活突破8000万"
-    },
-    {
-      "kept": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
-      "merged": [
-        "OpenAI消费级AI设备将于明年二季度量产 端侧AI进入增长快车道 - 财联社"
-      ],
-      "why": "均为OpenAI Skydive/消费级AI设备发布"
+      "why": "都是微软Copilot周活突破8000万的报道"
     }
   ]
 }
