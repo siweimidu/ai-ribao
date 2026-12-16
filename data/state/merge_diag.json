@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-16T06:10:01.744721+00:00",
+  "generated_at": "2026-12-16T12:28:04.098879+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 312,
+  "input_events": 361,
   "batches": 11,
   "calls": 11,
-  "merged_groups": 13,
-  "merged_events": 13,
-  "rejected_groups": 0,
+  "merged_groups": 9,
+  "merged_events": 11,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
-    {
-      "kept": "对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？ - InfoQ.cn",
-      "merged": [
-        "对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？"
-      ],
-      "why": "同一篇关于快手AI研发提效报道"
-    },
-    {
-      "kept": "DeepSeek V4.1 Flash 1214 评测成绩公布",
-      "merged": [
-        "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
-      ],
-      "why": "都提及 DeepSeek V4.1 Flash-1214 发布"
-    },
     {
       "kept": "百度文心智能体平台宣布 12 月 31 日停运",
       "merged": [
         "百度文心智能体平台宣布12月31日停止运营，相关服务将全面下线"
       ],
-      "why": "均报道百度文心智能体平台12月31日停运"
+      "why": "都是百度文心智能体平台12月31日停运"
     },
     {
       "kept": "fal 上线 Seed3D 3.0 图生3D",
       "merged": [
         "火山引擎发布 Seed3D 3.0：3D 生成更精细，制作更灵活"
       ],
-      "why": "均关于 fal/火山引擎上线 Seed3D 3.0"
+      "why": "都是Seed3D 3.0发布"
     },
     {
-      "kept": "彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番",
+      "kept": "Microsoft Copilot Surpasses 80 Million Weekly Users",
       "merged": [
-        "Microsoft Copilot Surpasses 80 Million Weekly Users"
+        "微软 Copilot 每周活跃商业用户突破8000万，同比实现翻番"
       ],
-      "why": "都是微软Copilot周活突破8000万的报道"
+      "why": "都是微软Copilot周活用户破8000万"
+    },
+    {
+      "kept": "Historic majority of Americans back government-run health care",
+      "merged": [
+        "Americans increasingly favor government-run healthcare, poll"
+      ],
+      "why": "都是美国民众支持政府医疗的民调"
+    },
+    {
+      "kept": "劲牌公司拟用 AI 缩短员工工作时长，承诺不减员不降薪",
+      "merged": [
+        "不降薪不减员，一公司拟用AI缩短员工工作时长，你怎么看？丨V观话题 - 四川新闻"
+      ],
+      "why": "均为劲牌公司拟用AI缩短工时且不裁员降薪的报道"
     }
   ]
 }
