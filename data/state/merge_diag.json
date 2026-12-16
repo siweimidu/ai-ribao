@@ -1,13 +1,50 @@
 {
-  "generated_at": "2026-12-15T20:13:26.067416+00:00",
+  "generated_at": "2026-12-16T05:49:14.819911+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 116,
-  "batches": 3,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
-  "failed": true,
-  "examples": []
+  "input_events": 306,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 7,
+  "merged_events": 8,
+  "rejected_groups": 1,
+  "failed": false,
+  "examples": [
+    {
+      "kept": "对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？ - InfoQ.cn",
+      "merged": [
+        "对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？"
+      ],
+      "why": "标题完全相同，均为快手AI研发实践报道"
+    },
+    {
+      "kept": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "merged": [
+        "OpenRouter 上线 Lyria 4"
+      ],
+      "why": "均报道Google Lyria 4音乐AI上线"
+    },
+    {
+      "kept": "实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音",
+      "merged": [
+        "卡兹克分享 GPT-6.3 Astra 的5种多模态实测玩法",
+        "GPT-6.3 Astra 实测约 20 分钟还原 P-4 级碎纸文件"
+      ],
+      "why": "均实测GPT-6.3 Astra多模态能力与功能"
+    },
+    {
+      "kept": "彭博社：微软 Copilot 周活商业用户突破 8000 万，较去年同期翻番",
+      "merged": [
+        "Microsoft Copilot Surpasses 80 Million Weekly Users"
+      ],
+      "why": "均报道微软Copilot周活突破8000万"
+    },
+    {
+      "kept": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "merged": [
+        "OpenAI消费级AI设备将于明年二季度量产 端侧AI进入增长快车道 - 财联社"
+      ],
+      "why": "均为OpenAI Skydive/消费级AI设备发布"
+    }
+  ]
 }
