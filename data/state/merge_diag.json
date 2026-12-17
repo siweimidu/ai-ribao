@@ -1,50 +1,49 @@
 {
-  "generated_at": "2026-12-17T10:55:35.243093+00:00",
+  "generated_at": "2026-12-17T12:14:01.815270+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 325,
-  "batches": 9,
-  "calls": 7,
-  "merged_groups": 10,
-  "merged_events": 13,
-  "rejected_groups": 1,
-  "failed": true,
+  "input_events": 279,
+  "batches": 8,
+  "calls": 8,
+  "merged_groups": 15,
+  "merged_events": 18,
+  "rejected_groups": 2,
+  "failed": false,
   "examples": [
     {
       "kept": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "merged": [
         "Cyera closes $1B investment to enhance its AI cybersecurity "
       ],
-      "why": "Cyera 获得 10 亿美元融资"
+      "why": "均为 Cyera 完成 10 亿美元融资/投资"
     },
     {
-      "kept": "Google scraps plan to force schools to allow AI summaries to use search",
+      "kept": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
       "merged": [
-        "Google’s hard stance on AI search in schools just cost it $1"
+        "Adobe Photoshop now has an AI killswitch for those who just "
       ],
-      "why": "谷歌因校园搜索AI摘要罚款10亿美元"
+      "why": "均为 Adobe 推出全局 AI 关闭开关"
     },
     {
-      "kept": "Gemini Titanium",
+      "kept": "Lutnick faces a hostile Congress",
       "merged": [
-        "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-",
-        "[AINews] Gemini Titanium: frontier blue/red team cybersecuri"
+        "White House tells Lutnick to control ‘chaos’"
       ],
-      "why": "Google DeepMind 发布 Gemini Titanium 模型"
+      "why": "均涉及 Lutnick 面临国会审查与混乱指控"
     },
     {
-      "kept": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+      "kept": "Senate Republicans sharpen their knives for Lutnick",
       "merged": [
-        "Former AI researchers allege OpenAI and Anthropic bent safet"
+        "Lutnick faces a hostile Congress"
       ],
-      "why": "前研究员指控OpenAI与Anthropic放宽安全标准"
+      "why": "均报道 Senate Republicans 施压 Lutnick"
     },
     {
-      "kept": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "kept": "Replit 约 1.1 亿美元收购开源 AI 编程智能体 Cline",
       "merged": [
-        "States sue OpenAI, Anthropic, other labs to halt frontier AI"
+        "Replit 收购开源 AI 编程智能体 Cline：约 1.1 亿美元买下 17 人团队"
       ],
-      "why": "四州总检察长起诉AI公司要求冻结高风险AI训练"
+      "why": "都是 Replit 收购 Cline"
     }
   ]
 }
