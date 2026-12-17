@@ -1,51 +1,49 @@
 {
-  "generated_at": "2026-12-17T05:13:06.846258+00:00",
+  "generated_at": "2026-12-17T10:18:37.298982+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 285,
-  "batches": 9,
-  "calls": 9,
-  "merged_groups": 7,
-  "merged_events": 9,
-  "rejected_groups": 4,
+  "input_events": 317,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 9,
+  "merged_events": 11,
+  "rejected_groups": 5,
   "failed": false,
   "examples": [
     {
-      "kept": "《我爱我家》续集翻车，AI二创不是侵权避风港 - 京报网",
+      "kept": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
       "merged": [
-        "AI《我爱我家》续集下架，不妨探讨正规授权机制 - 新蓝网",
-        "AI续写《我爱我家》《爱情公寓》都来了，播放破百万却遭下架的背后|哔哩哔哩|播放量|侵权|律师|续集 - 新浪财经"
+        "Adobe Photoshop now has an AI killswitch for those who just "
       ],
-      "why": "均报道AI二创《我爱我家》等作品被下架及版权争议"
+      "why": "均报道Adobe为Photoshop和Lightroom推出关闭生成式AI的全局开关"
+    },
+    {
+      "kept": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+      "merged": [
+        "Apple Commits $8.5 Billion to U.S.-Made Micron Memory"
+      ],
+      "why": "均报道苹果与美光签订85亿美元采购美国制造存储芯片协议"
+    },
+    {
+      "kept": "Databricks Valued at $236 Billion, Passes $8 Billion Revenue Pace",
+      "merged": [
+        "Databricks raises $4B following latest revenue growth milest"
+      ],
+      "why": "均报道Databricks最新估值及融资动态"
     },
     {
       "kept": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "merged": [
         "Cyera closes $1B investment to enhance its AI cybersecurity "
       ],
-      "why": "报道 Cyera 完成 10 亿美元融资"
+      "why": "Cyera 获得 10 亿美元融资"
     },
     {
-      "kept": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "kept": "杨丽萍：AI代替不了舞蹈，AI是理性的，而舞蹈是情感的需要 - 中国新闻网",
       "merged": [
-        "States sue OpenAI, Anthropic, other labs to halt frontier AI"
+        "杨丽萍谈舞蹈与AI：AI替代不了一棵树的生长 - 中国新闻网"
       ],
-      "why": "均报道美国多州起诉OpenAI等公司"
-    },
-    {
-      "kept": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
-      "merged": [
-        "Lydia Hallie 称 Claude 封禁误伤部分正常账号"
-      ],
-      "why": "均关于Claude账号封禁争议"
-    },
-    {
-      "kept": "Meta 推出 Muse Image 2 与 Muse Video 2 并开放 API",
-      "merged": [
-        "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-        "You can talk to Muse on Meta’s AI smart glasses now"
-      ],
-      "why": "均涉及Meta Muse眼镜功能"
+      "why": "均为杨丽萍谈舞蹈与AI替代性的言论报道"
     }
   ]
 }
