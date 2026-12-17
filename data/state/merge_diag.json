@@ -1,49 +1,51 @@
 {
-  "generated_at": "2026-12-17T12:14:01.815270+00:00",
+  "generated_at": "2026-12-17T21:30:11.751793+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 279,
-  "batches": 8,
-  "calls": 8,
-  "merged_groups": 15,
-  "merged_events": 18,
-  "rejected_groups": 2,
+  "input_events": 123,
+  "batches": 5,
+  "calls": 5,
+  "merged_groups": 5,
+  "merged_events": 7,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "kept": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
       "merged": [
-        "Cyera closes $1B investment to enhance its AI cybersecurity "
+        "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+        "Anthropic reveals trove of biological targets identified by "
       ],
-      "why": "均为 Cyera 完成 10 亿美元融资/投资"
+      "why": "均报道 Anthropic 发布 AI 生物学猜想并资助科学家验证"
     },
     {
-      "kept": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+      "kept": "Meta Muse Realtime Voice 语音榜第5",
       "merged": [
-        "Adobe Photoshop now has an AI killswitch for those who just "
+        "Muse Realtime Voice 语音竞技场排第 8"
       ],
-      "why": "均为 Adobe 推出全局 AI 关闭开关"
+      "why": "均报道 Meta Muse Realtime Voice 在语音榜单上的排名"
     },
     {
-      "kept": "Lutnick faces a hostile Congress",
+      "kept": "You can use Claude to dictate text in other apps and websites now",
       "merged": [
-        "White House tells Lutnick to control ‘chaos’"
+        "Claude will now let you trigger tasks and write emails by vo",
+        "Claude’s new ‘quick write’ feature lets you dictate text in "
       ],
-      "why": "均涉及 Lutnick 面临国会审查与混乱指控"
+      "why": "均报道 Claude 新增语音输入触发任务及文本速写功能"
     },
     {
-      "kept": "Senate Republicans sharpen their knives for Lutnick",
+      "kept": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
       "merged": [
-        "Lutnick faces a hostile Congress"
+        "Nvidia’s board told to testify publicly about chip smuggling"
       ],
-      "why": "均报道 Senate Republicans 施压 Lutnick"
+      "why": "同一事件，Nvidia董事会公开作证芯片走私指控"
     },
     {
-      "kept": "Replit 约 1.1 亿美元收购开源 AI 编程智能体 Cline",
+      "kept": "How operations teams use AWS Quick to achieve operational excellence",
       "merged": [
-        "Replit 收购开源 AI 编程智能体 Cline：约 1.1 亿美元买下 17 人团队"
+        "Build and refine dashboards through conversation in AWS Quic"
       ],
-      "why": "都是 Replit 收购 Cline"
+      "why": "都是关于 AWS Quick 的操作与功能介绍"
     }
   ]
 }
