@@ -1,29 +1,49 @@
 {
-  "generated_at": "2026-12-17T01:27:00.853281+00:00",
+  "generated_at": "2026-12-17T04:23:25.859024+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 201,
-  "batches": 6,
-  "calls": 6,
-  "merged_groups": 2,
-  "merged_events": 3,
+  "input_events": 280,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 12,
+  "merged_events": 12,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "AI互动游戏《星之低语》宣布永久停服；河洛工作室宣布暂停《河洛群侠传2》开发｜游戏早参 - www.mrjjxw.com",
+      "kept": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "merged": [
-        "AI互动游戏《星之低语》宣布永久停服；河洛工作室宣布暂停《河洛群侠传2》开发｜游戏早参 - 21财经"
+        "Cyera closes $1B investment to enhance its AI cybersecurity "
       ],
-      "why": "均报道AI游戏停服与河洛暂停开发同一则游戏早参"
+      "why": "都是 Cyera 完成 10 亿美元融资"
     },
     {
-      "kept": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 1",
+      "kept": "《我爱我家》续集翻车，AI二创不是侵权避风港 - 京报网",
       "merged": [
-        "Gemini Titanium",
-        "Google launches new Gemini Titanium cyber model – and a ‘str"
+        "AI续写《我爱我家》《爱情公寓》都来了，播放破百万却遭下架的背后|哔哩哔哩|播放量|侵权|律师|续集 - 新浪财经"
       ],
-      "why": "都是关于 Google DeepMind 推出 Gemini Titanium 网络安全模型"
+      "why": "均报道AI二创续写《我爱我家》引发的版权下架事件"
+    },
+    {
+      "kept": "UK vows to prioritize AI safety at G20 summit in 2027",
+      "merged": [
+        "G20 leaders head to Saudi in 2030"
+      ],
+      "why": "均涉及G20峰会相关议程与地点安排"
+    },
+    {
+      "kept": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+      "merged": [
+        "OpenAI 部分高管据称讨论春季上市"
+      ],
+      "why": "均为 OpenAI 讨论春季上市/IPO 的消息"
+    },
+    {
+      "kept": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "merged": [
+        "States sue OpenAI, Anthropic, other labs to halt frontier AI"
+      ],
+      "why": "均为多州起诉 OpenAI 等公司暂停 AI 训练"
     }
   ]
 }
