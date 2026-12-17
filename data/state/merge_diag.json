@@ -1,36 +1,15 @@
 {
-  "generated_at": "2026-12-17T10:18:37.298982+00:00",
+  "generated_at": "2026-12-17T10:55:35.243093+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 317,
-  "batches": 10,
-  "calls": 10,
-  "merged_groups": 9,
-  "merged_events": 11,
-  "rejected_groups": 5,
-  "failed": false,
+  "input_events": 325,
+  "batches": 9,
+  "calls": 7,
+  "merged_groups": 10,
+  "merged_events": 13,
+  "rejected_groups": 1,
+  "failed": true,
   "examples": [
-    {
-      "kept": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-      "merged": [
-        "Adobe Photoshop now has an AI killswitch for those who just "
-      ],
-      "why": "均报道Adobe为Photoshop和Lightroom推出关闭生成式AI的全局开关"
-    },
-    {
-      "kept": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
-      "merged": [
-        "Apple Commits $8.5 Billion to U.S.-Made Micron Memory"
-      ],
-      "why": "均报道苹果与美光签订85亿美元采购美国制造存储芯片协议"
-    },
-    {
-      "kept": "Databricks Valued at $236 Billion, Passes $8 Billion Revenue Pace",
-      "merged": [
-        "Databricks raises $4B following latest revenue growth milest"
-      ],
-      "why": "均报道Databricks最新估值及融资动态"
-    },
     {
       "kept": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "merged": [
@@ -39,11 +18,33 @@
       "why": "Cyera 获得 10 亿美元融资"
     },
     {
-      "kept": "杨丽萍：AI代替不了舞蹈，AI是理性的，而舞蹈是情感的需要 - 中国新闻网",
+      "kept": "Google scraps plan to force schools to allow AI summaries to use search",
       "merged": [
-        "杨丽萍谈舞蹈与AI：AI替代不了一棵树的生长 - 中国新闻网"
+        "Google’s hard stance on AI search in schools just cost it $1"
       ],
-      "why": "均为杨丽萍谈舞蹈与AI替代性的言论报道"
+      "why": "谷歌因校园搜索AI摘要罚款10亿美元"
+    },
+    {
+      "kept": "Gemini Titanium",
+      "merged": [
+        "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-",
+        "[AINews] Gemini Titanium: frontier blue/red team cybersecuri"
+      ],
+      "why": "Google DeepMind 发布 Gemini Titanium 模型"
+    },
+    {
+      "kept": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+      "merged": [
+        "Former AI researchers allege OpenAI and Anthropic bent safet"
+      ],
+      "why": "前研究员指控OpenAI与Anthropic放宽安全标准"
+    },
+    {
+      "kept": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "merged": [
+        "States sue OpenAI, Anthropic, other labs to halt frontier AI"
+      ],
+      "why": "四州总检察长起诉AI公司要求冻结高风险AI训练"
     }
   ]
 }
