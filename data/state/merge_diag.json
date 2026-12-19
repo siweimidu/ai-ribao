@@ -1,35 +1,24 @@
 {
-  "generated_at": "2026-12-18T23:04:43.945631+00:00",
+  "generated_at": "2026-12-19T03:10:58.243907+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 142,
-  "batches": 5,
-  "calls": 5,
-  "merged_groups": 3,
-  "merged_events": 3,
-  "rejected_groups": 3,
+  "input_events": 203,
+  "batches": 6,
+  "calls": 6,
+  "merged_groups": 1,
+  "merged_events": 4,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "既要AI跑得快，又要饭碗端得稳，如何来平衡？ - 新浪网",
+      "kept": "AIHOT 日报 · 2026-12-19 — Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
       "merged": [
-        "点“经”之笔丨既要AI跑得快，又要饭碗端得稳，如何来平衡？ - 新浪网"
+        "Gemini Helium",
+        "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 A",
+        "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+        "Grok Build 上线 Gemini Helium"
       ],
-      "why": "标题核心内容相同，均为AI发展与就业平衡"
-    },
-    {
-      "kept": "Introducing GLM 5.4 on Amazon Bedrock",
-      "merged": [
-        "Understanding AI agent costs: Agent-level cost visibility wi"
-      ],
-      "why": "均涉及Amazon Bedrock新功能发布与功能详解"
-    },
-    {
-      "kept": "Lutnick survived US Senate hearing, but his chips deals might not",
-      "merged": [
-        "Prediction market odds of Lutnick leaving Commerce fall afte"
-      ],
-      "why": "均关于Lut尼克参议员听证会及去职概率"
+      "why": "均报道Google发布Gemini Helium模型及其特性"
     }
   ]
 }
