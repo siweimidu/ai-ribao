@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="claude-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inworld AI 发布实时语音转写模型 Realtime STT-1.5 · AI 日报</title>
+<meta name="description" content="Inworld AI 发布了面向语音智能体的流式语音转文本模型 Realtime STT-1.5">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0065fd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1530 1530'%3E%3Cstyle%3E:root{color-scheme:light dark}rect{fill:%23FEFEFE}g{fill:%23231A15}@media(prefers-color-scheme:dark){rect{fill:%230B0D10}g{fill:%23F2F4F7}}%3C/style%3E%3Crect width='1530' height='1530' rx='765'/%3E%3Cg transform='translate(765 765) scale(2.65) translate(-765 -765)'%3E%3Cpath fill-rule='evenodd' d='M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z'/%3E%3Cpath d='M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://siweimidu.github.io/ai-ribao/2026-12-20.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Inworld AI 发布实时语音转写模型 Realtime STT-1.5">
+<meta property="og:description" content="Inworld AI 发布了面向语音智能体的流式语音转文本模型 Realtime STT-1.5">
+<link rel="image_src" href="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/ee2b69d0bd3a80e-m001-c4fe278c.webp">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/ee2b69d0bd3a80e-m001-c4fe278c.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="AI 日报" href="feed/zh.xml">
+<link rel="alternate" type="application/feed+json" title="AI 日报" href="feed/zh.json">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
+  <!-- Theme read before first paint.
+       `motion.js` is deferred, so it runs after the document parses -- which means the
+       browser has already painted the default light theme and then repaints with the saved
+       one. That repaint is the flash seen on every navigation. This inline block runs while
+       the head is still parsing, so the attribute is set before anything is drawn. It is
+       intentionally duplicated by motion.js (which owns the UI); here it only needs to be
+       fast and to survive JS being disabled afterwards. -->
+  <script>(function(){try{var t=localStorage.getItem('aidaily-theme');if(t&&t!=='auto'&&t!=='default'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<div class="shell">
+      <aside class="rail" aria-label="站点导航">
+        <button class="rail__grip" type="button" data-resize="rail"
+                aria-label="拖动调整左栏宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <div class="rail__head">
+          <a class="rail__brand" href="index.html">
+            <span class="rail__mark" aria-hidden="true"><svg viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(9 9) scale(0.0314) translate(-765 -765)" fill="currentColor"><path fill-rule="evenodd" d="M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z"/><path d="M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z"/></g></svg></span>
+            <span>AI 日报</span>
+          </a>
+          <button class="rail__toggle rail__item" type="button" aria-expanded="false"
+                  aria-controls="rail-body" style="width:auto">
+            <span class="sr">展开导航</span>
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+
+        <div class="rail__body" id="rail-body">
+          <!-- 1. 搜索往期内容 -->
+          <div class="rail__group">
+            <button class="rail__item" type="button" data-open-search>
+              <span>搜索往期内容</span>
+            </button>
+          </div>
+
+          <!-- 2. 首页 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <a class="rail__item" href="index.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 9 3l6 5.5V15H3z"/><path d="M7.5 15v-4h3v4"/></svg><span>首页</span></a>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 3. 日历 -->
+          <div class="cal" aria-label="按日期浏览">
+            <div class="cal__head">
+              <span class="cal__month">—</span>
+              <span class="cal__nav">
+                <button type="button" data-nav="prev" aria-label="上个月">‹</button>
+                <button type="button" data-nav="next" aria-label="下个月">›</button>
+              </span>
+            </div>
+            <div class="cal__grid" role="grid">
+              <span class="cal__dow">日</span><span class="cal__dow">一</span>
+              <span class="cal__dow">二</span><span class="cal__dow">三</span>
+              <span class="cal__dow">四</span><span class="cal__dow">五</span>
+              <span class="cal__dow">六</span>
+            </div>
+            <div class="cal__legend">
+              <span><i data-k="today"></i>今天</span>
+              <span><i data-k="has"></i>有日报</span>
+            </div>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 4. Tibo 重置监控 -->
+          <div class="rail__group">
+            <a class="rail__item" href="tibo.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5V9l2.5 1.5"/></svg><span>Tibo 重置监控</span></a>
+            <a class="rail__item" href="leaderboard.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15V9"/><path d="M7.5 15V5"/><path d="M12 15V7.5"/><path d="M16 15H2"/></svg><span>模型榜</span></a>
+          </div>
+
+          <!-- 微信公众号：暂无账号，先不放入口。留一个不能用的按钮比没有更糟。 -->
+
+          <!-- 6. 订阅 RSS -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>订阅 RSS</span></summary>
+              <div class="rail__sub rail__sub--rss" role="menu">
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.xml">
+                  <span class="rail__btn-k">RSS</span>复制订阅地址
+                </button>
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.json">
+                  <span class="rail__btn-k">JSON</span>复制订阅地址
+                </button>
+                <p class="rail__fine">
+                  或在浏览器中查看
+                  <a href="feed/zh.xml">RSS</a>
+                  <a href="feed/zh.json">JSON</a>
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- 7. 主题 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item">
+                <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M9 3v12"/><path d="M9 3a6 6 0 0 1 0 12"/></svg><span>主题</span>
+                <span class="rail__hint" data-theme-summary>自动</span>
+              </summary>
+              <div class="rail__sub" role="menu"><button type="button" data-theme-choice="claude-light" aria-checked="false">Claude 亮色</button><button type="button" data-theme-choice="claude-dark" aria-checked="false">Claude 暗色</button><button type="button" data-theme-choice="light" aria-checked="false">标准亮色</button><button type="button" data-theme-choice="dark" aria-checked="false">标准暗色</button><button type="button" data-theme-choice="cinnabar" aria-checked="false">宣纸朱砂</button><button type="button" data-theme-choice="indigo" aria-checked="false">冷白靛紫</button><button type="button" data-theme-choice="midnight" aria-checked="false">深蓝冷青</button></div>
+            </details>
+          </div>
+
+          <!-- 8. 下载 markdown（仅在有具体日期的页面上显示）
+               首页的 rail 用的是最新一期，在这里放下载按钮等于让读者先猜自己要看哪一天。
+               先把日期选出来，日期页再给出那一天的 markdown。 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)"><a class="rail__item" href="2026-12-20.md" download><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8"/><path d="M5.5 8 9 11.5 12.5 8"/><path d="M3.5 13.5h11"/></svg><span>下载 Markdown</span></a></div>
+
+          <hr class="rail__sep">
+
+          <div class="rail__group">
+            <a class="rail__item" href="sources.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>信息源</span></a>
+            <a class="rail__item" href="https://github.com/siweimidu/ai-ribao" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5a6.5 6.5 0 0 0-2 12.7c-.1-.5-.1-1.2 0-1.7.2-.8 1.4-5 1.4-5s-.3-.7-.3-1.7c0-1.6.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.8-.3 1 .5 1.9 1.6 1.9 1.9 0 3.3-2.5 3.3-5.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.1 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4C5.3 3.4 7.5 2.5 9 2.5z"/></svg><span>源码与说明</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+  <main class="content" id="main">
+    <header class="issue__head">
+      <p class="issue__date enter">2026-12-20　第 68 期</p>
+      <h1 class="issue__title enter">Inworld AI 发布实时语音转写模型 Realtime STT-1.5</h1>
+      <p class="issue__lead enter">Inworld AI 发布了面向语音智能体的流式语音转文本模型 Realtime STT-1.5</p>
+      <div class="stats enter"><div><b class="count-up" data-to="13">13</b><span>事件</span></div><div><b class="count-up" data-to="15">15</b><span>有内容的源</span></div><div><b class="count-up" data-to="5">5</b><span>多源验证</span></div><div><b class="count-up" data-to="6">6</b><span>头条覆盖来源</span></div></div>
+    </header>
+
+    
+
+          <section class="section overview" id="overview">
+        <h2 class="section__title">概览<span class="section__count">今日要闻</span></h2>
+        <ol class="ov"><li><a href="#e-ee2b69d0bd3a80e"><span class="ov__no">01</span><span><b>Inworld AI 发布实时语音转写模型 Realtime STT-1.5</b><span class="ov__detail">Inworld AI 发布了面向语音智能体的流式语音转文本模型 Realtime STT-1.5</span></span></a></li><li><a href="#e-edcbce8ac1262ff"><span class="ov__no">02</span><span><b>生物医学博士后称 Opus 5.5 因安全机制拒绝处理代码</b><span class="ov__detail">一名生物医学博士后发帖称 Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码</span></span></a></li><li><a href="#e-ee8ee2e883e4510"><span class="ov__no">03</span><span><b>FAA 吹哨人称 SMART 系统让管制员困惑</b><span class="ov__detail">一名 FAA 空中交通管制员向国会提交吹哨人披露。</span></span></a></li><li><a href="#e-e44ec842ebac9ce"><span class="ov__no">04</span><span><b>详解 Amazon Ergo 采用 MoE 架构降低计算量原理</b><span class="ov__detail">Amazon Ergo 模型总参数量约为 1.1T。</span></span></a></li><li><a href="#e-eee129418fd6bba"><span class="ov__no">05</span><span><b>LangChain 介绍六种 LangSmith 持久化 Agent 构建模式</b><span class="ov__detail">LangChain 介绍了使用 LangSmith Managed Agents 构建持久化 Agent 的六种模式</span></span></a></li><li><a href="#e-e1950815fd864af"><span class="ov__no">06</span><span><b>福建师范大学发布大千新文科大模型</b></span></a></li><li><a href="#e-e27d540f1fa34f3"><span class="ov__no">07</span><span><b>AI客服乱象引发智能服务新规落地讨论</b><span class="ov__detail">AI客服存在难转人工、承诺不实以及误导用户至地铁口的问题</span></span></a></li><li><a href="#e-e4a09b65efa378c"><span class="ov__no">08</span><span><b>延边首个AI文旅短剧《老里克秘境之约》本月上线</b><span class="ov__detail">延边首个AI文旅短剧《老里克秘境之约》本月上线。</span></span></a></li></ol>
+        <p class="ov__foot">今日共 13 条事件，
+        其中 5 条经多个独立来源交叉验证。下面是完整列表。</p>
+      </section>
+
+    
+
+      <section class="section" id="all">
+        <h2 class="section__title">全部消息<span class="section__count">13 条</span></h2>
+        <ol class="stream">
+        <li class="item" id="e-ee2b69d0bd3a80e">
+          <div class="item__head"><span class="item__no">01</span><h3 class="item__title"><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/" target="_blank" rel="noopener noreferrer">Inworld AI 发布实时语音转写模型 Realtime STT-1.5</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/ee2b69d0bd3a80e-m001-c4fe278c.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/ee2b69d0bd3a80e-m001-c4fe278c.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-20 02:34</span>
+            <a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/" target="_blank" rel="noopener noreferrer">marktechpost.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Inworld AI 发布了面向语音智能体的流式语音转文本模型 Realtime STT-1.5</li><li data-kind="fact">该模型内置开源 SAVA 轮次检测器</li><li data-kind="fact">官方称对话英语词错误率较 STT-1 降低 34% 至 2.53%</li><li data-kind="fact">Coval 独立基准测得该模型约 58 ms 出最终转写</li><li data-kind="fact">模型支持 30 种语言</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该模型针对低延迟场景进行了优化，因为约 58 ms 的延迟对于实时对话应用至关重要</li><li data-kind="inference">Inworld AI 可能希望降低用户的使用门槛，因为不支持自托管且通过统一云端 API 提供</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未说明 2.53% 的绝对词错误率是在何种特定测试集或对话场景下测得</li><li data-kind="uncertain">材料中未明确 Coval 基准测试的具体环境配置和样本量</li><li data-kind="uncertain">材料中未说明 30 种语言的具体列表</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-edcbce8ac1262ff">
+          <div class="item__head"><span class="item__no">02</span><h3 class="item__title"><a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener noreferrer">生物医学博士后称 Opus 5.5 因安全机制拒绝处理代码</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-20 02:29</span>
+            <a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener noreferrer">news.ycombinator.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">一名生物医学博士后发帖称 Opus 5.5 近日拒绝处理其“机器学习用于生物学”的代码</li><li data-kind="fact">该用户的会话被安全机制标记为 [bio]</li><li data-kind="fact">该用户表示其工作只是分析健康供体的稳态数据</li><li data-kind="fact">该用户称 Fable 5.2 目前仍可正常使用</li><li data-kind="fact">该用户称其团队使用 Claude For Science 套餐</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Opus 5.5 对“生物相关”代码的拒绝可能源于其安全机制对特定敏感领域的过度敏感</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">Claude 官方尚未对此行为作出解释或确认是否为有意变更</li><li data-kind="uncertain">不确定该安全机制是否会区分正常的生物学研究与生物危害相关代码</li><li data-kind="uncertain">不确定 Fable 5.2 与 Opus 5.5 在安全策略上的具体差异</li><li data-kind="uncertain">不确定该行为是否会影响所有使用该套餐的用户</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee8ee2e883e4510">
+          <div class="item__head"><span class="item__no">03</span><h3 class="item__title"><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener noreferrer">FAA 吹哨人称 SMART 系统让管制员困惑</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/ee8ee2e883e4510-m001-d9f181ca.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/ee8ee2e883e4510-m001-d9f181ca.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-20 04:43</span>
+            <a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener noreferrer">techcrunch.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">一名 FAA 空中交通管制员向国会提交吹哨人披露。</li><li data-kind="fact">披露称 AI 工具 SMART 系统被仓促整合。</li><li data-kind="fact">披露称 SMART 系统导致同事感到困惑且沮丧。</li><li data-kind="fact">披露提到今秋多次 SMART 建议与本地专家建议相矛盾。</li><li data-kind="fact">披露称这种情况增加了现场管制员的工作量和飞行公众的风险。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">基于吹哨人披露提及的矛盾与建议不一致，推断 SMART 系统在实际运行中可能存在可靠性或逻辑缺陷。</li><li data-kind="inference">基于局长推动 AI 承担高空监管职责的背景，推断此次吹哨人披露可能对 FAA 的 AI 部署计划产生阻力。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供 SMART 系统具体的技术架构或出错的具体案例细节。</li><li data-kind="uncertain">材料未说明 FAA 官方对该吹哨人披露的具体回应或后续处理措施。</li><li data-kind="uncertain">材料未提及除 SMART 外是否还有其他 AI 工具在 FAA 内部运行。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e44ec842ebac9ce">
+          <div class="item__head"><span class="item__no">04</span><h3 class="item__title"><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/" target="_blank" rel="noopener noreferrer">详解 Amazon Ergo 采用 MoE 架构降低计算量原理</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/e44ec842ebac9ce-m001-6940f195.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-20/e44ec842ebac9ce-m001-6940f195.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-20 03:11</span>
+            <a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/" target="_blank" rel="noopener noreferrer">marktechpost.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Amazon Ergo 模型总参数量约为 1.1T。</li><li data-kind="fact">Amazon Ergo 的 MoE 架构中，每层包含 256 个路由专家。</li><li data-kind="fact">Amazon Ergo 处理每个 token 时仅激活 8 个路由专家和 1 个共享专家。</li><li data-kind="fact">Amazon Ergo 每个 token 的活跃参数总量约为 55B，占模型总参数量的 5%。</li><li data-kind="fact">Amazon Ergo 的 MXFP4 checkpoint 文件大小为 626 GB。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">MoE 架构通过稀疏激活机制降低了单 token 的计算开销，但模型推理时的显存占用仍需加载所有专家参数。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明 Amazon Ergo 具体的注意力机制参数规模。</li><li data-kind="uncertain">材料未提供除 MXFP4 外其他精度格式的 checkpoint 大小数据。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eee129418fd6bba">
+          <div class="item__head"><span class="item__no">05</span><h3 class="item__title"><a href="https://aihot.news/items/zzl012nqltsrc1algrl8mw9j5" target="_blank" rel="noopener noreferrer">LangChain 介绍六种 LangSmith 持久化 Agent 构建模式</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 00:00</span>
+            <a href="https://aihot.news/items/zzl012nqltsrc1algrl8mw9j5" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">LangChain 介绍了使用 LangSmith Managed Agents 构建持久化 Agent 的六种模式</li><li data-kind="fact">Watch mode 模式允许 Agent 在 Slack 中自主判断何时介入</li><li data-kind="fact">Goals 模式使用用户记忆跟踪长周期任务</li><li data-kind="fact">Playbooks 模式用于复用定时技能</li><li data-kind="fact">Heartbeat 模式用于定期唤醒 Agent</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">这些模式旨在解决持久化 Agent 在长周期任务、自动化响应和记忆管理方面的具体需求</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供这些模式的实际性能基准或具体技术实现细节</li><li data-kind="uncertain">未说明 LangSmith Managed Agents 是否支持除 Slack 之外的其他即时通讯平台</li><li data-kind="uncertain">两种来源内容完全一致，无法从材料中判断哪一份包含更多原始上下文或官方指南细节</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e1950815fd864af">
+          <div class="item__head"><span class="item__no">06</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc195V3hnZFRkdEtYRjlrQ3BQVTJvWnE3SDB2VUwyQUhER0RRODRGQWxyM2tmVEtqWUtmQmUzWFZjSC02RS14eXpEZzJ3czZ2aHRpUGl0bXhOV3ZOWHhWanVqbUVBdk5DYTFDajFsWUJKdEFsbGd1aDRNNndocFhEdllHUFpoZXJ1aDlIcDI0LUlIbG5VbF9qYVo1TnpreFBEaUc3aVJNZFV4ckRBQWN0QThwQ2lIa3ljMkM3X3RfTjRJTmhSZDQ5QzhzeHFidHRVVWFDajFQT1E?oc=5" target="_blank" rel="noopener noreferrer">福建师范大学发布大千新文科大模型</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 05:07</span>
+            <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc195V3hnZFRkdEtYRjlrQ3BQVTJvWnE3SDB2VUwyQUhER0RRODRGQWxyM2tmVEtqWUtmQmUzWFZjSC02RS14eXpEZzJ3czZ2aHRpUGl0bXhOV3ZOWHhWanVqbUVBdk5DYTFDajFsWUJKdEFsbGd1aDRNNndocFhEdllHUFpoZXJ1aDlIcDI0LUlIbG5VbF9qYVo1TnpreFBEaUc3aVJNZFV4ckRBQWN0QThwQ2lIa3ljMkM3X3RfTjRJTmhSZDQ5QzhzeHFidHRVVWFDajFQT1E?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">福建师范大学发布大千新文科大模型</li><li data-kind="fact">该发布旨在探索地方高校自主知识体系构建特色路径</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">福建师范大学尝试通过自主大模型建设提升地方高校在文科领域的知识体系构建能力</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">大千新文科大模型的具体技术参数、训练数据规模及性能指标未知</li><li data-kind="uncertain">该大模型是否已公开开放或仅限校内使用未明确</li><li data-kind="uncertain">地方高校自主知识体系构建的具体成果及影响范围未详细说明</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e27d540f1fa34f3">
+          <div class="item__head"><span class="item__no">07</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1VUEk5QmdDSy0xZmtLdTU1aXFRRkNpTU45VzRCQlRodlFPd3RQZlljNklMWjV3c0NjQWkzbXlzeWR0cGdBd2FsakhXUTJBSVgyM3RTNVRpZEZPNF8xNTdLVU5vU1Znc1BRWDFUQ0ZOMA?oc=5" target="_blank" rel="noopener noreferrer">AI客服乱象引发智能服务新规落地讨论</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 04:51</span>
+            <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1VUEk5QmdDSy0xZmtLdTU1aXFRRkNpTU45VzRCQlRodlFPd3RQZlljNklMWjV3c0NjQWkzbXlzeWR0cGdBd2FsakhXUTJBSVgyM3RTNVRpZEZPNF8xNTdLVU5vU1Znc1BRWDFUQ0ZOMA?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">AI客服存在难转人工、承诺不实以及误导用户至地铁口的问题</li><li data-kind="fact">媒体对智能服务新规落地情况展开了讨论</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">AI客服的上述乱象可能反映了智能服务新规在具体执行层面缺乏有效监管</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">目前缺乏关于新规具体落地阻碍细节的官方说明</li><li data-kind="uncertain">材料未提供相关监管部门的具体反馈或整改措施</li><li data-kind="uncertain">被误导至地铁口的用户规模及后续处理结果未知</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e4a09b65efa378c">
+          <div class="item__head"><span class="item__no">08</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wOFFxMkowYzB6Zi1uMlFNemZBX1B5RDZwX3VCdDZlMHJpT1MtWXAxZzRxSW1HV3pzRnR4OHVqOFdLdW5PZHR1a242QkV0d2VvNC1DaXl4TWw0WkloRmNrTlZkSmxaLWZk?oc=5" target="_blank" rel="noopener noreferrer">延边首个AI文旅短剧《老里克秘境之约》本月上线</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 00:11</span>
+            <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wOFFxMkowYzB6Zi1uMlFNemZBX1B5RDZwX3VCdDZlMHJpT1MtWXAxZzRxSW1HV3pzRnR4OHVqOFdLdW5PZHR1a242QkV0d2VvNC1DaXl4TWw0WkloRmNrTlZkSmxaLWZk?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">延边首个AI文旅短剧《老里克秘境之约》本月上线。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该剧上线时间可能在2026年12月，因为材料发布时间为2026年12月且提到‘本月’。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">短剧《老里克秘境之约》的具体上线日期未明确。</li><li data-kind="uncertain">除了标题提及的信息外，关于该剧的剧情、制作团队或平台等详细背景信息缺失。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e2856873d2fee96">
+          <div class="item__head"><span class="item__no">09</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qWk5abnJkMnV2aDdoeVZ5WU9rWlRiSWlQanIyRUc1WklXNDBkcDZadWlsVGtfSDRDb3FZTTZMd0JBb21WeE9nOA?oc=5" target="_blank" rel="noopener noreferrer">美光财季业绩超预期 长期合同锁定至2031年</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 02:42</span>
+            <a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qWk5abnJkMnV2aDdoeVZ5WU9rWlRiSWlQanIyRUc1WklXNDBkcDZadWlsVGtfSDRDb3FZTTZMd0JBb21WeE9nOA?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">美光财季业绩超预期</li><li data-kind="fact">美光长期合同已锁定至2031年</li><li data-kind="fact">AI存储市场持续火热</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">美光强劲的业绩和长期合同可能反映了AI存储需求在可预见的未来保持高位</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">具体超预期的财务数据未提及</li><li data-kind="uncertain">未说明AI存储火热的具体驱动因素</li><li data-kind="uncertain">未说明长期合同的客户是谁</li><li data-kind="uncertain">美光业绩是否会在长期合同期内持续保持不确定</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e0e3a073c83d77f">
+          <div class="item__head"><span class="item__no">10</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE4wbTdQYkktRDhsTFJrQ0M0OEhQRTNzbG10bnlUSlpoZXRVQXEwVTZULXJtdDdXeE9ETlgyX0k1MWpkY2J3M0hmbEpKanpRYjNXSmxjemp0WjFZUFZPV3V2eVA3ZjFoQXlheTZnVFVEWS0?oc=5" target="_blank" rel="noopener noreferrer">联合早报报道AI时代大专教育面临洗牌</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 05:00</span>
+            <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE4wbTdQYkktRDhsTFJrQ0M0OEhQRTNzbG10bnlUSlpoZXRVQXEwVTZULXJtdDdXeE9ETlgyX0k1MWpkY2J3M0hmbEpKanpRYjNXSmxjemp0WjFZUFZPV3V2eVA3ZjFoQXlheTZnVFVEWS0?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">联合早报发布了一篇题为「AI时代颠覆传统 课堂求变职场求新 大专教育迎大洗牌」的实况报道</li><li data-kind="fact">该报道于北京时间2026年12月20日05:00由来源api:news-google-com-search获取</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">报道内容涉及人工智能对传统教育和职场的影响</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未提供具体的课堂变革措施或职场新趋势的细节</li><li data-kind="uncertain">材料中未说明「大专教育迎大洗牌」具体指代哪些机构或层面的调整</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee439a7c4d20436">
+          <div class="item__head"><span class="item__no">11</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ycjdRNm5Bdk1tZHlyV1BTbXFSRGpHOHlwb3NlTE94cjFWM1FzLThvMlo5R2J5aUtIV3dmSzk2MWJEcWstdGhnOQ?oc=5" target="_blank" rel="noopener noreferrer">领英联合创始人批评美国高校反AI倾向</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 02:27</span>
+            <a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ycjdRNm5Bdk1tZHlyV1BTbXFSRGpHOHlwb3NlTE94cjFWM1FzLThvMlo5R2J5aUtIV3dmSzk2MWJEcWstdGhnOQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">财联社发布了一则关于美国高校&#x27;反AI&#x27;现象的报道</li><li data-kind="fact">领英联合创始人发表了意见</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">领英联合创始人认为美国高校中流行的&#x27;反AI&#x27;观点是错误的</li><li data-kind="inference">该事件反映了部分美国高校对AI持负面或抵触态度</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">具体是哪几位领英联合创始人发表了该言论</li><li data-kind="uncertain">&#x27;反AI&#x27;在美国高校中具体表现为何种行为或思潮</li><li data-kind="uncertain">领英联合创始人的完整言论内容及其具体论证逻辑</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ee787d292702577">
+          <div class="item__head"><span class="item__no">12</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBvWndpOVVWMml0Qjhna0pTenZSRFZxVlhFMmpXcXhWSllxc2hHQmRMd3ZHbmEtaEloekFIU0trWjZqLTltcFZiOENMZWJTVUJJbk9KYnMzSkFid2hLQTBrRDNZcS1HU2E4Zk5aZFlCSE15THR6ODNETnJ0TVVydjQ?oc=5" target="_blank" rel="noopener noreferrer">AI就业影响：不是踩刹车是系安全带</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 04:53</span>
+            <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBvWndpOVVWMml0Qjhna0pTenZSRFZxVlhFMmpXcXhWSllxc2hHQmRMd3ZHbmEtaEloekFIU0trWjZqLTltcFZiOENMZWJTVUJJbk9KYnMzSkFid2hLQTBrRDNZcS1HU2E4Zk5aZFlCSE15THR6ODNETnJ0TVVydjQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">新浪网发布了一篇标题为《AI就业影响：不是踩刹车是系安全带》的文章</li><li data-kind="fact">该文章发布于2026年12月20日</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该文章将AI对就业的影响比喻为系安全带，而非踩刹车</li><li data-kind="inference">文章暗示AI对就业的影响可能并非单纯的负面冲击</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">“系安全带”在AI就业影响中的具体含义和对应措施在材料中未展开</li><li data-kind="uncertain">该文章是否包含数据、案例或专家观点无法确认</li><li data-kind="uncertain">标题是作者的观点还是文章对某种既有讨论的转述无法确认</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e544c57451fc0ca">
+          <div class="item__head"><span class="item__no">13</span><h3 class="item__title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZczIzS1NVaWI3bkpYMzhjblJUU1hIaUR5bU5KLUJJNXU4MU1HVGRDMGZ6Q3hRcHpudzJvbnlGSnBsdDJOalJSejlOVDkwa1hoT1hpX0pVZDBETkdYc1QtY0lMVFdfUkhKVDh2aEpIbE5lY3JwelFjR0c2NXlGT0U?oc=5" target="_blank" rel="noopener noreferrer">深圳前海以OPC模式集聚AI创业人才</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-20 00:04</span>
+            <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZczIzS1NVaWI3bkpYMzhjblJUU1hIaUR5bU5KLUJJNXU4MU1HVGRDMGZ6Q3hRcHpudzJvbnlGSnBsdDJOalJSejlOVDkwa1hoT1hpX0pVZDBETkdYc1QtY0lMVFdfUkhKVDh2aEpIbE5lY3JwelFjR0c2NXlGT0U?oc=5" target="_blank" rel="noopener noreferrer">news.google.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">深圳前海使用OPC模式</li><li data-kind="fact">该模式用于集聚AI创业人才</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">OPC模式的具体定义和运作机制未说明</li><li data-kind="uncertain">“集聚”的规模、具体区域或时间节点未提供</li><li data-kind="uncertain">目前已有多少AI创业人才通过该模式集聚到深圳前海未知</li></ul></div></div>
+          
+        </li>
+        </ol>
+      </section>
+
+    
+
+    
+
+    <nav class="pager"><a href="2026-12-19.html"><span>上一期</span>2026-12-19</a><span></span></nav>
+
+    <footer class="foot">
+      <p>本期从 193 个已注册信息源采集，
+      15 个源提供了窗口内的内容，
+      0 个失败，0 个跳过。
+      共 99 条条目进入分析，
+      10 条被判定为重复。</p>
+      <p>大模型：83 次调用 / 412,150 token。
+      摘要由 AI 从原始来源整理，事实、推断与不确定项已分列；
+      <strong>每个条目的链接都来自采集记录，未经模型生成</strong>。请以原始来源为准。</p>
+<p>生成于 2026-12-20 06:27 北京时间</p>
+    </footer>
+  </main>
+
+      <nav class="toc" aria-label="目录">
+        <button class="toc__grip" type="button" data-resize="toc"
+                aria-label="拖动调整目录宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <p class="toc__title">今日目录</p>
+        <div class="toc__nav">
+          <a href="#overview" class="toc__overview">概览</a>
+          <a href="#e-ee2b69d0bd3a80e"><span class="toc__no">01</span>Inworld AI 发布实时语音转写模型 Realtime STT-1.5</a>
+          <a href="#e-edcbce8ac1262ff"><span class="toc__no">02</span>生物医学博士后称 Opus 5.5 因安全机制拒绝处理代码</a>
+          <a href="#e-ee8ee2e883e4510"><span class="toc__no">03</span>FAA 吹哨人称 SMART 系统让管制员困惑</a>
+          <a href="#e-e44ec842ebac9ce"><span class="toc__no">04</span>详解 Amazon Ergo 采用 MoE 架构降低计算量原理</a>
+          <a href="#e-eee129418fd6bba"><span class="toc__no">05</span>LangChain 介绍六种 LangSmith 持久化 Agent 构建模式</a>
+          <a href="#e-e1950815fd864af"><span class="toc__no">06</span>福建师范大学发布大千新文科大模型</a>
+          <a href="#e-e27d540f1fa34f3"><span class="toc__no">07</span>AI客服乱象引发智能服务新规落地讨论</a>
+          <a href="#e-e4a09b65efa378c"><span class="toc__no">08</span>延边首个AI文旅短剧《老里克秘境之约》本月上线</a>
+          <a href="#e-e2856873d2fee96"><span class="toc__no">09</span>美光财季业绩超预期 长期合同锁定至2031年</a>
+          <a href="#e-e0e3a073c83d77f"><span class="toc__no">10</span>联合早报报道AI时代大专教育面临洗牌</a>
+          <a href="#e-ee439a7c4d20436"><span class="toc__no">11</span>领英联合创始人批评美国高校反AI倾向</a>
+          <a href="#e-ee787d292702577"><span class="toc__no">12</span>AI就业影响：不是踩刹车是系安全带</a>
+          <a href="#e-e544c57451fc0ca"><span class="toc__no">13</span>深圳前海以OPC模式集聚AI创业人才</a>
+        </div>
+      </nav>
+</div>
+
+<dialog class="search" id="search-dialog" aria-label="搜索往期内容">
+  <div class="search__form">
+    <input type="search" placeholder="搜索往期内容…" aria-label="搜索关键词" autocomplete="off">
+    <kbd>Esc</kbd>
+  </div>
+  <ul class="search__results"></ul>
+</dialog>
+
+<script type="application/json" id="calendar-data">{"dates": ["2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-15", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24", "2026-10-23", "2026-10-22", "2026-10-21", "2026-10-20", "2026-10-19", "2026-10-18", "2026-10-17", "2026-10-16", "2026-10-15", "2026-10-14"], "current": "2026-12-20", "today": "2026-12-20"}</script>
+<script type="application/json" id="search-index">[{"date": "2026-12-20", "items": [{"t": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "用户称 Opus 5.5 拒绝处理任何“生物相关”代码", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "FAA 吹哨人称 AI 空管系统 SMART 让管制员困惑不满", "s": "rss:aihot-demo-techcrunch-ai, rss:aihot-news"}, {"t": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "构建持久化 Agent 的六种模式：LangSmith Managed Agents 实践指南", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "福建师范大学发布“大千新文科大模型” 探索地方高校自主知识体系构建特色路径 - 新浪财经", "s": "api:news-google-com-search"}, {"t": "AI客服难转人工、承诺不实，甚至把人骗到地铁口，智能服务新规该如何落地？｜“新消费领域”乱象调查⑫ - 新浪网", "s": "api:news-google-com-search"}, {"t": "延边首个AI文旅短剧《老里克秘境之约》本月上线 - 央广网", "s": "api:news-google-com-search"}, {"t": "AI存储持续火热！美光财季业绩超预期 长期合同已锁定至2031年 - 财联社", "s": "api:news-google-com-search"}, {"t": "实况报道：AI时代颠覆传统 课堂求变职场求新 大专教育迎大洗牌 - 联合早报", "s": "api:news-google-com-search"}, {"t": "“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错 - 财联社", "s": "api:news-google-com-search"}, {"t": "AI就业影响：不是踩刹车是系安全带 - 新浪网", "s": "api:news-google-com-search"}, {"t": "深圳前海以OPC模式集聚AI创业人才 - 新浪网", "s": "api:news-google-com-search"}]}]</script>
+<script src="assets/motion.js" defer></script>
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" class="lightbox__close" aria-label="关闭">×</button>
+  <img class="lightbox__img" alt="">
+</div>
+<script>
+// Click a picture and it opens in place. No new tab, no scroll jump, no history entry.
+// Escape, the close button, or a click on the backdrop dismisses it.
+(function () {
+  var box = document.getElementById("lightbox");
+  if (!box) return;
+  var img = box.querySelector(".lightbox__img");
+  function open(src) {
+    img.src = src;
+    box.hidden = false;
+    document.body.classList.add("is-lightbox");
+  }
+  function close() {
+    box.hidden = true;
+    img.removeAttribute("src");
+    document.body.classList.remove("is-lightbox");
+  }
+  document.addEventListener("click", function (e) {
+    var thumb = e.target.closest(".item__thumb");
+    if (thumb) { e.preventDefault(); open(thumb.dataset.full); return; }
+    if (e.target === box || e.target.closest(".lightbox__close")) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !box.hidden) close();
+  });
+})();
+</script>
+</body>
+</html>
