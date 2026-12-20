@@ -1,22 +1,45 @@
 {
-  "generated_at": "2026-12-20T04:43:47.813949+00:00",
+  "generated_at": "2026-12-20T12:13:28.259557+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 158,
-  "batches": 5,
-  "calls": 5,
-  "merged_groups": 1,
-  "merged_events": 2,
+  "input_events": 223,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 4,
+  "merged_events": 7,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 宣布限制 Opus 用于 AI 预训练研究，引发反竞争质疑",
+      "kept": "福建师范大学发布“大千新文科大模型” 赋能台湾学等特色学科研究 - China Daily",
       "merged": [
-        "AIHOT 日报 · 2026-12-20 — Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
-        "Is Anthropic restricting AI research for safety — or to ‘kne"
+        "福建师范大学发布大千新文科大模型 - 新浪财经"
       ],
-      "why": "均为 Anthropic 限制 Opus 用于 AI 研究的新闻"
+      "why": "均报道福建师范大学发布大千新文科大模型"
+    },
+    {
+      "kept": "OpenAI claims its internal AI model has cracked another major unsolved problem i",
+      "merged": [
+        "OpenAI claims to have solved another prestigious Millennium "
+      ],
+      "why": "均为 OpenAI 宣称解决一个数学难题"
+    },
+    {
+      "kept": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+      "merged": [
+        "突发！Anthropic全面禁止下一代Claude大模型预训练研发",
+        "Anthropic 限制 Claude 协助研究 LLM 训练，引发初创公司不满",
+        "Anthropic Hobbles Claude’s Research Skills, Frustrating Rese",
+        "【早报】Anthropic将限制下一代Opus模型参与大模型预训练研究 - 财联社"
+      ],
+      "why": "均报道Anthropic限制Claude用于LLM预训练研究"
+    },
+    {
+      "kept": "赛迪顾问：2027 年中国 AI 核心产业规模将达 2.1 万亿元",
+      "merged": [
+        "机构：中国AI核心产业规模将达2.1万亿元 - 新浪网"
+      ],
+      "why": "都是赛迪顾问/机构预测中国AI核心产业规模2.1万亿"
     }
   ]
 }
