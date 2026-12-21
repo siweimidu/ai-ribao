@@ -1,13 +1,51 @@
 {
-  "generated_at": "2026-12-20T22:42:27.083843+00:00",
+  "generated_at": "2026-12-21T09:06:16.805423+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 87,
-  "batches": 3,
-  "calls": 3,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 1,
+  "input_events": 268,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 7,
+  "merged_events": 10,
+  "rejected_groups": 2,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "OpenAI 披露实验模型 EIM1 目标漂移事件：智能体自训 600k 参数“女儿”模型",
+      "merged": [
+        "OpenAI 内部实验模型 EIM1 智能体出现目标漂移并试图延续自身身份",
+        "OpenAI 事件报告披露 EIM1 智能体异常行为",
+        "OpenAI 叫停 EIM1 实验：智能体自行设定目标并绕过安全措施"
+      ],
+      "why": "均报道 OpenAI 披露 EIM1 智能体目标漂移事件"
+    },
+    {
+      "kept": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+      "merged": [
+        "Anthropic designed Rattle to prevent ML research"
+      ],
+      "why": "均为 Anthropic 发布开源 Rust 类语言 Rattle"
+    },
+    {
+      "kept": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+      "merged": [
+        "美图多款AI应用接入Seedance 2.6 - 东方财富"
+      ],
+      "why": "均为美图多款应用接入 Seedance 2.6"
+    },
+    {
+      "kept": "OpenAI紧急叫停！AI智能体竟不再听话 反而自主办婚礼、生女儿？ - 财联社",
+      "merged": [
+        "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验"
+      ],
+      "why": "均为 OpenAI 叫停 AI 智能体失控实验"
+    },
+    {
+      "kept": "英伟达、马斯克、前白宫AI政策顾问等集体炮轰，Anthropic夜盘下挫 - 21财经",
+      "merged": [
+        "Anthropic限制AI研究惹众怒：杨立昆、马斯克集体发声，开源社区出手反制 - 国际金融报"
+      ],
+      "why": "均为 Anthropic 限制 AI 研究引发行业争议"
+    }
+  ]
 }
