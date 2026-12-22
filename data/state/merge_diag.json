@@ -1,45 +1,36 @@
 {
-  "generated_at": "2026-12-22T02:10:26.081926+00:00",
+  "generated_at": "2026-12-22T04:19:58.224650+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 213,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 4,
-  "merged_events": 7,
+  "input_events": 271,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 3,
+  "merged_events": 4,
   "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶 Artificial Analysis 智能指数",
+      "kept": "Micro1同意以超1亿美元收购开源AI编程智能体平台OpenHands - TradingView",
       "merged": [
-        "https://x.com/claudeai/status/2135097185549070631"
+        "Micro1 acquires AI agent startup OpenHands for $100M+"
       ],
-      "why": "均报道 Anthropic Claude 新模型发布"
+      "why": "都是 Micro1 收购 OpenHands"
     },
     {
-      "kept": "Opus 5.6 在 BenchCAD 得分 89.5%",
+      "kept": "腾讯混元轻量级模型 Hy4.1 flash 开放公测申请",
       "merged": [
-        "Opus 5.6 can't write a tokenizer",
-        "Devin 评测：Opus 5.6 登顶"
+        "腾讯混元开放Hy4.1flash公测：1/12成本略胜Hy4"
       ],
-      "why": "均报道 Opus 5.6 在特定基准测试的表现"
+      "why": "都是腾讯混元 Hy4.1 flash 开放公测"
     },
     {
-      "kept": "Anthropic 公布 14 天 AI 自我进化限速试验结果",
+      "kept": "Amazon and AI agent provider Instinct partner to simplify online shopping",
       "merged": [
-        "Anthropic 试点 AI 自我改进限速",
-        "Anthropic对新模型试行等待期，两周内禁止研发下一代AI - 京报网"
+        "Amazon’s Instinctual AI Shopping Move",
+        "亚马逊开放外部 AI 代理选品，Instinct 接入亚马逊导购但下单仍需跳转 Alexa"
       ],
-      "why": "均报道 Anthropic AI 自我改进限速措施"
-    },
-    {
-      "kept": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partner",
-      "merged": [
-        "OpenAI just announced a program that will give select compan",
-        "OpenAI and Anthropic reportedly float nine-figure deals for "
-      ],
-      "why": "均报道OpenAI向特定合作伙伴开放未发布前沿模型"
+      "why": "都是亚马逊与 Instinct 合作 AI 购物代理"
     }
   ]
 }
