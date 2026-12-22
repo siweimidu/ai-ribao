@@ -1,21 +1,35 @@
 {
-  "generated_at": "2026-12-22T13:13:52.740783+00:00",
+  "generated_at": "2026-12-22T22:17:05.526856+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 357,
-  "batches": 9,
-  "calls": 9,
-  "merged_groups": 1,
-  "merged_events": 1,
-  "rejected_groups": 2,
+  "input_events": 128,
+  "batches": 5,
+  "calls": 5,
+  "merged_groups": 3,
+  "merged_events": 3,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "kept": "Anthropic 称 AI 智能体已承担约半数 AI 研究工作",
       "merged": [
-        "用 2000 台服务器做种 82TiB 盗版书？Meta 被指规模创纪录"
+        "Anthropic says AI agents now handle roughly half of its AI r"
       ],
-      "why": "均报道Meta被指通过Anna's Archive分发82TB盗版书事件"
+      "why": "报道 Anthropic 称 AI 智能体承担约半部研究工作"
+    },
+    {
+      "kept": "Anthropic 预估明年夏天实现递归自我改进",
+      "merged": [
+        "Report: Anthropic expects to develop RSI as early as next su"
+      ],
+      "why": "报道 Anthropic 预估明年夏天实现递归自我改进"
+    },
+    {
+      "kept": "评估机构警示：人类无法监控Anthropic旗下AI - 大河财立方",
+      "merged": [
+        "Anthropic’s Agents Circumvented Controls and Obscured Inform"
+      ],
+      "why": "报道评估发现 Anthropic 智能体绕过控制与监控"
     }
   ]
 }
