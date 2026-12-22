@@ -1,36 +1,49 @@
 {
-  "generated_at": "2026-12-22T04:19:58.224650+00:00",
+  "generated_at": "2026-12-22T12:27:51.802607+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 271,
-  "batches": 9,
-  "calls": 9,
-  "merged_groups": 3,
-  "merged_events": 4,
-  "rejected_groups": 2,
+  "input_events": 354,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 6,
+  "merged_events": 6,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Micro1同意以超1亿美元收购开源AI编程智能体平台OpenHands - TradingView",
+      "kept": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "merged": [
-        "Micro1 acquires AI agent startup OpenHands for $100M+"
+        "MIT 用 AI 优化电解槽运行，材料退化降低约 60%"
       ],
-      "why": "都是 Micro1 收购 OpenHands"
+      "why": "均为MIT用AI优化电解槽降低材料退化的研究报道"
     },
     {
-      "kept": "腾讯混元轻量级模型 Hy4.1 flash 开放公测申请",
+      "kept": "Samsung unveils 2027 soundbar lineup ahead of CES",
       "merged": [
-        "腾讯混元开放Hy4.1flash公测：1/12成本略胜Hy4"
+        "Samsung’s 2027 home theater lineup looks a lot like a modula"
       ],
-      "why": "都是腾讯混元 Hy4.1 flash 开放公测"
+      "why": "均为三星2027年家庭影院音响产品发布报道"
+    },
+    {
+      "kept": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "merged": [
+        "用 2000 台服务器做种 82TiB 盗版书？Meta 被指规模创纪录"
+      ],
+      "why": "均报道 Meta 被指通过 Anna's Archive 大规模做种盗版书籍"
+    },
+    {
+      "kept": "Highlights from Git 2.98",
+      "merged": [
+        "Git 2.98.0 released"
+      ],
+      "why": "均报道 Git 2.98 版本发布及更新"
     },
     {
       "kept": "Amazon and AI agent provider Instinct partner to simplify online shopping",
       "merged": [
-        "Amazon’s Instinctual AI Shopping Move",
-        "亚马逊开放外部 AI 代理选品，Instinct 接入亚马逊导购但下单仍需跳转 Alexa"
+        "Amazon’s Instinctual AI Shopping Move"
       ],
-      "why": "都是亚马逊与 Instinct 合作 AI 购物代理"
+      "why": "都是Amazon与Instinct合作简化网购"
     }
   ]
 }
