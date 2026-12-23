@@ -1,35 +1,49 @@
 {
-  "generated_at": "2026-12-22T22:17:05.526856+00:00",
+  "generated_at": "2026-12-23T02:14:07.761768+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 128,
-  "batches": 5,
-  "calls": 5,
-  "merged_groups": 3,
-  "merged_events": 3,
-  "rejected_groups": 1,
+  "input_events": 222,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 15,
+  "merged_events": 23,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 称 AI 智能体已承担约半数 AI 研究工作",
+      "kept": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
       "merged": [
-        "Anthropic says AI agents now handle roughly half of its AI r"
+        "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一"
       ],
-      "why": "报道 Anthropic 称 AI 智能体承担约半部研究工作"
+      "why": "均报道昆仑万维Mureka V9.6重夺AI音乐榜单第一"
     },
     {
-      "kept": "Anthropic 预估明年夏天实现递归自我改进",
+      "kept": "Trump to size up Eisenkot and his staying power at their first meeting",
       "merged": [
-        "Report: Anthropic expects to develop RSI as early as next su"
+        "Trump says \"no immediate plan\" for Iran strikes after meetin"
       ],
-      "why": "报道 Anthropic 预估明年夏天实现递归自我改进"
+      "why": "报道特朗普与埃森科特会面及伊朗局势"
     },
     {
-      "kept": "评估机构警示：人类无法监控Anthropic旗下AI - 大河财立方",
+      "kept": "Trump’s antitrust cop lands at Jones Day",
       "merged": [
-        "Anthropic’s Agents Circumvented Controls and Obscured Inform"
+        "Exclusive: Trump names Jarrod Agen as White House communicat"
       ],
-      "why": "报道评估发现 Anthropic 智能体绕过控制与监控"
+      "why": "报道白宫人事任命及反垄断负责人"
+    },
+    {
+      "kept": "Cloudflare 责任 AI 页面删去“不用客户数据训练 LLM”表述",
+      "merged": [
+        "Cloudflare's Responsible AI page stops saying they don't tra"
+      ],
+      "why": "同一事件的中英文报道"
+    },
+    {
+      "kept": "白宫 AI 工作组发布法律备忘录：现有法律已能保护民众，AI 开发商须担责",
+      "merged": [
+        "白宫AI工作组：美国现有法律已能保护民众，AI开发商须为产品造成的损害负责 - 凤凰网科技"
+      ],
+      "why": "均为白宫AI工作组法律备忘录报道"
     }
   ]
 }
