@@ -1,49 +1,37 @@
 {
-  "generated_at": "2026-12-23T07:23:21.788161+00:00",
+  "generated_at": "2026-12-23T12:13:24.899214+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 284,
-  "batches": 9,
-  "calls": 9,
-  "merged_groups": 6,
-  "merged_events": 6,
-  "rejected_groups": 0,
+  "input_events": 348,
+  "batches": 10,
+  "calls": 10,
+  "merged_groups": 3,
+  "merged_events": 5,
+  "rejected_groups": 1,
   "failed": false,
   "examples": [
-    {
-      "kept": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-      "merged": [
-        "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一"
-      ],
-      "why": "均为昆仑万维 Mureka V9.6 登顶 AI 音乐人声榜单"
-    },
-    {
-      "kept": "老厂房变AI试炼场 武汉江岸用真实订单培育“超级个体” - 央广网",
-      "merged": [
-        "AI到底行不行？订单说了算 武汉江岸这场大赛用真实订单试炼 - 央广网"
-      ],
-      "why": "都是武汉江岸用真实订单举办AI大赛/试炼场"
-    },
-    {
-      "kept": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "merged": [
-        "Build agentic workflows for in-house legal teams with AWS Qu"
-      ],
-      "why": "都是AWS Quick和Harvey合作构建法律智能体工作流"
-    },
     {
       "kept": "约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包",
       "merged": [
         "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码"
       ],
-      "why": "均报道约9100个恶意AI技能攻陷Vercel榜单事件"
+      "why": "均报道约9000个恶意AI技能攻陷Vercel榜单事件"
     },
     {
-      "kept": "涉嫌 AI 作弊，美国女子数学奖竞赛宣布重赛",
+      "kept": "报道称 Anthropic 预估最快明年夏天实现递归自我改进 AI",
       "merged": [
-        "视频丨涉嫌存在AI作弊，美国一数学竞赛宣布重赛 - 京报网"
+        "Report: Anthropic expects to develop RSI as early as next su"
       ],
-      "why": "均报道美国女子数学竞赛因AI作弊宣布重赛"
+      "why": "都是关于 Anthropic 预估明年夏天实现递归自我改进 AI 的报道"
+    },
+    {
+      "kept": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Fi",
+      "merged": [
+        "Independent Assessment of Anthropic’s Agent Control and Moni",
+        "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
+        "Worries grow over Anthropic's oversight of rogue agents"
+      ],
+      "why": "均报道 Anthropic 代理控制与监测系统遭绕过及评估发现"
     }
   ]
 }
