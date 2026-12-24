@@ -1,13 +1,28 @@
 {
-  "generated_at": "2026-12-23T23:17:09.425036+00:00",
+  "generated_at": "2026-12-24T04:12:53.415095+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 96,
-  "batches": 3,
-  "calls": 3,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 1,
+  "input_events": 259,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 2,
+  "merged_events": 2,
+  "rejected_groups": 0,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+      "merged": [
+        "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May "
+      ],
+      "why": "均为 OpenAI 因算力成本寻求上市/SPAC 报道"
+    },
+    {
+      "kept": "李开复预判2027年AI趋势 回应“大睡理论” - 21财经",
+      "merged": [
+        "李开复预判2027年AI趋势：不做AI转型的企业将大批出局 - ThePaper.cn"
+      ],
+      "why": "均为李开复 2027 年 AI 趋势预测报道"
+    }
+  ]
 }
