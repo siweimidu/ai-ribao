@@ -1,13 +1,35 @@
 {
-  "generated_at": "2026-12-24T20:17:02.786533+00:00",
+  "generated_at": "2026-12-25T04:13:39.040158+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 69,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
+  "input_events": 214,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 3,
+  "merged_events": 3,
+  "rejected_groups": 2,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷",
+      "merged": [
+        "据报道，字节跳动前 AI 负责人吴永辉将离职"
+      ],
+      "why": "均报道字节跳动吴永辉离职"
+    },
+    {
+      "kept": "OpenAI 筹建 AI 转型学院，年薪超 40 万美元招全球负责人",
+      "merged": [
+        "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院"
+      ],
+      "why": "均报道OpenAI筹建AI转型学院及高薪招聘负责人"
+    },
+    {
+      "kept": "OpenAI正在筹建AI转型学院，公开招聘全球负责人 - 多知网",
+      "merged": [
+        "OpenAI要办AI转型学院：40.5万美元年薪招负责人培养“AI整合者” - 经济观察网"
+      ],
+      "why": "均为 OpenAI 筹建 AI 转型学院及招聘负责人"
+    }
+  ]
 }
