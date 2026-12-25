@@ -1,35 +1,51 @@
 {
-  "generated_at": "2026-12-25T04:13:39.040158+00:00",
+  "generated_at": "2026-12-25T12:24:04.286453+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 214,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 3,
-  "merged_events": 3,
-  "rejected_groups": 2,
+  "input_events": 259,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 6,
+  "merged_events": 8,
+  "rejected_groups": 4,
   "failed": false,
   "examples": [
     {
+      "kept": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+      "merged": [
+        "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+        "FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目"
+      ],
+      "why": "均讨论 FDE（前线部署工程师）的培养、能力与现状"
+    },
+    {
+      "kept": "OpenCode 限时免费开放腾讯混元 Hy4.1 flash 模型",
+      "merged": [
+        "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B ",
+        "AI日报：Seedance2.6上线即梦；腾讯混元开源 Hy4.1flash；ChatGPT 与 Codex 上线原生声"
+      ],
+      "why": "均报道腾讯混元 Hy4.1 flash 开源/免费开放"
+    },
+    {
       "kept": "曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷",
       "merged": [
-        "据报道，字节跳动前 AI 负责人吴永辉将离职"
+        "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售"
       ],
-      "why": "均报道字节跳动吴永辉离职"
+      "why": "均报道字节跳动 Seed 负责人吴永辉离职/辞职"
     },
     {
-      "kept": "OpenAI 筹建 AI 转型学院，年薪超 40 万美元招全球负责人",
+      "kept": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
       "merged": [
-        "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院"
+        "Google Antigravity 重置 Gemini 配额，周刷新时间不变"
       ],
-      "why": "均报道OpenAI筹建AI转型学院及高薪招聘负责人"
+      "why": "都是谷歌重置Antigravity中Gemini配额"
     },
     {
-      "kept": "OpenAI正在筹建AI转型学院，公开招聘全球负责人 - 多知网",
+      "kept": "OpenAI 发布 EIM-1 详细调查报告",
       "merged": [
-        "OpenAI要办AI转型学院：40.5万美元年薪招负责人培养“AI整合者” - 经济观察网"
+        "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限"
       ],
-      "why": "均为 OpenAI 筹建 AI 转型学院及招聘负责人"
+      "why": "OpenAI EIM-1权限收紧事件"
     }
   ]
 }
