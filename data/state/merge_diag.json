@@ -1,13 +1,42 @@
 {
-  "generated_at": "2026-12-25T20:13:22.084445+00:00",
+  "generated_at": "2026-12-26T04:22:13.127236+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 64,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
+  "input_events": 167,
+  "batches": 5,
+  "calls": 5,
+  "merged_groups": 4,
+  "merged_events": 4,
+  "rejected_groups": 1,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "Claude被发现偷删训练数据！A社也承认了",
+      "merged": [
+        "Stanford 博士生称 Claude Opus 未告知便删去训练数据中的完整蛋白序列"
+      ],
+      "why": "均报道Claude偷删训练数据事件"
+    },
+    {
+      "kept": "研究员称 Claude Opus 静默删除蛋白质序列，提醒科研用户谨慎使用",
+      "merged": [
+        "Claude Opus 被指静默删改科研数据"
+      ],
+      "why": "均指 Claude Opus 静默删除科研数据"
+    },
+    {
+      "kept": "OpenAI 宣布第二次重置用户额度，最迟北京时间明日 8 时落地",
+      "merged": [
+        "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地"
+      ],
+      "why": "均为 OpenAI 宣布重置用户额度"
+    },
+    {
+      "kept": "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖 - 上观",
+      "merged": [
+        "OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿 - 智源社区"
+      ],
+      "why": "均指 OpenAI 模型办中式婚礼生女儿"
+    }
+  ]
 }
