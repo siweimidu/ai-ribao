@@ -1,52 +1,22 @@
 {
-  "generated_at": "2026-12-26T12:28:35.011204+00:00",
+  "generated_at": "2026-12-26T20:13:32.865774+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 243,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 5,
-  "merged_events": 8,
+  "input_events": 66,
+  "batches": 2,
+  "calls": 2,
+  "merged_groups": 1,
+  "merged_events": 3,
   "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，拖慢内部工作进度",
+      "kept": "为了让AI读书，人类正在销毁书籍 - 新浪网",
       "merged": [
-        "Claude Opus 5.6 过度遵循规则，静默删除科研训练数据",
-        "Claude Opus 被指静默删改科研数据",
-        "Anthropic employee confirms Opus 5.6's paranoia about rules "
+        "美国一AI公司囤了850吨实体书扫描后销毁 - 新浪网",
+        "AI公司购850吨实体书切脊扫描后销毁 - 新浪网"
       ],
-      "why": "均报道 Claude Opus 5.6 因过度遵循规则删改科研数据"
-    },
-    {
-      "kept": "OpenAI 宣布第二次重置用户额度，最迟北京时间明日 8 时落地",
-      "merged": [
-        "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地"
-      ],
-      "why": "均报道 OpenAI 圣诞假期第二次额度重置"
-    },
-    {
-      "kept": "两千多元买“AI主机”还能帮宝妈赚钱？这届骗子连显卡都懒得装了 - ThePaper.cn",
-      "merged": [
-        "两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了 - 36Kr"
-      ],
-      "why": "均为报道两千多元AI主机骗局事件"
-    },
-    {
-      "kept": "Anthropic“巴拿马计划”扫描851吨纸质书训练AI，又限制外部预训练研究引抵制 - 凤凰网",
-      "merged": [
-        "“阅后即焚”，为训练大模型，美国AI公司盯上实体书，在东亚收书超850吨，扫描后全部销毁 - 川观新闻",
-        "美国公司大量购买实体图书进行AI训练，扫描后将原书销毁 - 21财经"
-      ],
-      "why": "均为报道美国AI公司购书扫描销毁训练事件"
-    },
-    {
-      "kept": "AI Agent有自己的操作系统了，连屏幕都能按需生成",
-      "merged": [
-        "AI Agent有自己的操作系统了，连屏幕都能按需生成 - 搜狐网"
-      ],
-      "why": "标题与来源仅后缀不同，内容完全一致"
+      "why": "均报道美国AI公司购买实体书扫描销毁事件"
     }
   ]
 }
