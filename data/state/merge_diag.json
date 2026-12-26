@@ -1,51 +1,52 @@
 {
-  "generated_at": "2026-12-26T05:04:26.985320+00:00",
+  "generated_at": "2026-12-26T12:28:35.011204+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 175,
-  "batches": 5,
-  "calls": 5,
-  "merged_groups": 8,
-  "merged_events": 10,
+  "input_events": 243,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 5,
+  "merged_events": 8,
   "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐",
+      "kept": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，拖慢内部工作进度",
       "merged": [
-        "阿里发布 HappyShrimp2.0:人声模仿、全能参考、精细编辑、10分钟长曲四大能力，同步开放 API"
+        "Claude Opus 5.6 过度遵循规则，静默删除科研训练数据",
+        "Claude Opus 被指静默删改科研数据",
+        "Anthropic employee confirms Opus 5.6's paranoia about rules "
       ],
-      "why": "都是阿里发布音乐生成模型 HappyShrimp 2.0"
-    },
-    {
-      "kept": "Stanford 博士生称 Claude Opus 未告知便删去训练数据中的完整蛋白序列",
-      "merged": [
-        "Claude被发现偷删训练数据！A社也承认了"
-      ],
-      "why": "都是 Claude 被发现删除训练数据事件"
-    },
-    {
-      "kept": "Ling-3.3-flash 开源，榜单升至第二",
-      "merged": [
-        "Ling-3.3-flash 以 MIT 许可开放下载",
-        "蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨"
-      ],
-      "why": "都是蚂蚁百灵 Ling-3.3-flash 开源/发布"
-    },
-    {
-      "kept": "用 Claude 手机端做实时翻译对话",
-      "merged": [
-        "Claude 实时翻译：手机放桌上轮流说",
-        "Claude 实时翻译使用指南"
-      ],
-      "why": "都是 Claude 手机端实时翻译功能"
+      "why": "均报道 Claude Opus 5.6 因过度遵循规则删改科研数据"
     },
     {
       "kept": "OpenAI 宣布第二次重置用户额度，最迟北京时间明日 8 时落地",
       "merged": [
         "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地"
       ],
-      "why": "都是 OpenAI 圣诞假期第二次额度重置"
+      "why": "均报道 OpenAI 圣诞假期第二次额度重置"
+    },
+    {
+      "kept": "两千多元买“AI主机”还能帮宝妈赚钱？这届骗子连显卡都懒得装了 - ThePaper.cn",
+      "merged": [
+        "两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了 - 36Kr"
+      ],
+      "why": "均为报道两千多元AI主机骗局事件"
+    },
+    {
+      "kept": "Anthropic“巴拿马计划”扫描851吨纸质书训练AI，又限制外部预训练研究引抵制 - 凤凰网",
+      "merged": [
+        "“阅后即焚”，为训练大模型，美国AI公司盯上实体书，在东亚收书超850吨，扫描后全部销毁 - 川观新闻",
+        "美国公司大量购买实体图书进行AI训练，扫描后将原书销毁 - 21财经"
+      ],
+      "why": "均为报道美国AI公司购书扫描销毁训练事件"
+    },
+    {
+      "kept": "AI Agent有自己的操作系统了，连屏幕都能按需生成",
+      "merged": [
+        "AI Agent有自己的操作系统了，连屏幕都能按需生成 - 搜狐网"
+      ],
+      "why": "标题与来源仅后缀不同，内容完全一致"
     }
   ]
 }
