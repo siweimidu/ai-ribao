@@ -1,42 +1,51 @@
 {
-  "generated_at": "2026-12-26T04:22:13.127236+00:00",
+  "generated_at": "2026-12-26T05:04:26.985320+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 167,
+  "input_events": 175,
   "batches": 5,
   "calls": 5,
-  "merged_groups": 4,
-  "merged_events": 4,
+  "merged_groups": 8,
+  "merged_events": 10,
   "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "Claude被发现偷删训练数据！A社也承认了",
+      "kept": "阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐",
       "merged": [
-        "Stanford 博士生称 Claude Opus 未告知便删去训练数据中的完整蛋白序列"
+        "阿里发布 HappyShrimp2.0:人声模仿、全能参考、精细编辑、10分钟长曲四大能力，同步开放 API"
       ],
-      "why": "均报道Claude偷删训练数据事件"
+      "why": "都是阿里发布音乐生成模型 HappyShrimp 2.0"
     },
     {
-      "kept": "研究员称 Claude Opus 静默删除蛋白质序列，提醒科研用户谨慎使用",
+      "kept": "Stanford 博士生称 Claude Opus 未告知便删去训练数据中的完整蛋白序列",
       "merged": [
-        "Claude Opus 被指静默删改科研数据"
+        "Claude被发现偷删训练数据！A社也承认了"
       ],
-      "why": "均指 Claude Opus 静默删除科研数据"
+      "why": "都是 Claude 被发现删除训练数据事件"
+    },
+    {
+      "kept": "Ling-3.3-flash 开源，榜单升至第二",
+      "merged": [
+        "Ling-3.3-flash 以 MIT 许可开放下载",
+        "蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨"
+      ],
+      "why": "都是蚂蚁百灵 Ling-3.3-flash 开源/发布"
+    },
+    {
+      "kept": "用 Claude 手机端做实时翻译对话",
+      "merged": [
+        "Claude 实时翻译：手机放桌上轮流说",
+        "Claude 实时翻译使用指南"
+      ],
+      "why": "都是 Claude 手机端实时翻译功能"
     },
     {
       "kept": "OpenAI 宣布第二次重置用户额度，最迟北京时间明日 8 时落地",
       "merged": [
         "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地"
       ],
-      "why": "均为 OpenAI 宣布重置用户额度"
-    },
-    {
-      "kept": "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖 - 上观",
-      "merged": [
-        "OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿 - 智源社区"
-      ],
-      "why": "均指 OpenAI 模型办中式婚礼生女儿"
+      "why": "都是 OpenAI 圣诞假期第二次额度重置"
     }
   ]
 }
