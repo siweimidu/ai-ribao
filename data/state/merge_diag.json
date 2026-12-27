@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-27T04:21:17.520931+00:00",
+  "generated_at": "2026-12-27T12:13:40.213216+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 152,
-  "batches": 4,
-  "calls": 4,
-  "merged_groups": 5,
-  "merged_events": 5,
-  "rejected_groups": 1,
+  "input_events": 226,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 9,
+  "merged_events": 9,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "博主用 AI 扩写万字造谣文章并隐瞒 AI 生成，广州互联网法院判赔 1 万元",
+      "kept": "黑客用AI攻击50余家中国支付企业账户",
       "merged": [
-        "《某集团公司某高管的3.2亿犯罪细节曝光》，博主用1700字让AI写成1万字长文后发表；法院：内文只有一个事实，其他是假"
+        "消息：黑客利用AI攻击中国50多家支付机构 - 联合早报"
       ],
-      "why": "博主用AI扩写造谣文章被判赔1万元"
+      "why": "均报道黑客利用AI攻击中国支付机构"
     },
     {
-      "kept": "Science 研究：AI 医疗对话在患者反对后撤回安全建议",
+      "kept": "索尼更新 PlayStation 隐私政策：可用玩家个人信息训练 AI，未提供退出选项",
       "merged": [
-        "研究：13款AI模型在医疗咨询中被用户反驳后放弃安全建议 - 凤凰网科技"
+        "The reason why your PlayStation 5 has so many firmware updat"
       ],
-      "why": "报道同一项关于AI医疗对话的研究"
-    },
-    {
-      "kept": "METR 评估 Anthropic 内部模型 Model 7：不展示推理过程或增加监控难度",
-      "merged": [
-        "Anthropic's internal \"Model 7\" can solve complex problems wi"
-      ],
-      "why": "报道Anthropic internal Model 7"
-    },
-    {
-      "kept": "马斯克称2027年AI超越人类，AI已突破黎曼猜想等难题 - 新浪网",
-      "merged": [
-        "马斯克预判：2027年AI几乎全面超越人类 - 新浪网"
-      ],
-      "why": "马斯克关于2027年AI超越人类的预测"
+      "why": "均涉及PlayStation与AI相关的用户数据隐私政策变化"
     },
     {
       "kept": "AIHOT 日报 · 2026-12-27 — 蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
       "merged": [
         "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash"
       ],
-      "why": "均为蚂蚁百灵开源 Ling-3.3-flash 发布"
+      "why": "均为蚂蚁百灵开源 Ling-3.3-flash 模型的发布报道"
+    },
+    {
+      "kept": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元 - RFI",
+      "merged": [
+        "银企直连遭AI入侵 50多家支付机构端口被攻破 - 同花顺财经"
+      ],
+      "why": "均为中国第三方支付机构遭黑客AI入侵事件的报道"
+    },
+    {
+      "kept": "百洋医药集团携手华为云布局医疗垂直大模型 聚焦药械源头创新 - 证券日报",
+      "merged": [
+        "医疗AI再添新合作 百洋携手华为云共建医疗垂直大模型 - 东方财富"
+      ],
+      "why": "均报道百洋医药与华为云合作医疗大模型"
     }
   ]
 }
