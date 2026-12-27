@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="claude-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google 更新政策禁止 Gemini 削弱广泛密码学 · AI 日报</title>
+<meta name="description" content="Google DeepMind 为 Gemini 的 Carbon 和 Neon 模型推出了防护措施">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0065fd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1530 1530'%3E%3Cstyle%3E:root{color-scheme:light dark}rect{fill:%23FEFEFE}g{fill:%23231A15}@media(prefers-color-scheme:dark){rect{fill:%230B0D10}g{fill:%23F2F4F7}}%3C/style%3E%3Crect width='1530' height='1530' rx='765'/%3E%3Cg transform='translate(765 765) scale(2.65) translate(-765 -765)'%3E%3Cpath fill-rule='evenodd' d='M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z'/%3E%3Cpath d='M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://siweimidu.github.io/ai-ribao/2026-12-28.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google 更新政策禁止 Gemini 削弱广泛密码学">
+<meta property="og:description" content="Google DeepMind 为 Gemini 的 Carbon 和 Neon 模型推出了防护措施">
+<link rel="image_src" href="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eb66c4415988009-m001-ed828eeb.webp">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eb66c4415988009-m001-ed828eeb.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="AI 日报" href="feed/zh.xml">
+<link rel="alternate" type="application/feed+json" title="AI 日报" href="feed/zh.json">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.0.0/lib/Normal/MiSans-Regular.min.css">
+  <!-- Theme read before first paint.
+       `motion.js` is deferred, so it runs after the document parses -- which means the
+       browser has already painted the default light theme and then repaints with the saved
+       one. That repaint is the flash seen on every navigation. This inline block runs while
+       the head is still parsing, so the attribute is set before anything is drawn. It is
+       intentionally duplicated by motion.js (which owns the UI); here it only needs to be
+       fast and to survive JS being disabled afterwards. -->
+  <script>(function(){try{var t=localStorage.getItem('aidaily-theme');if(t&&t!=='auto'&&t!=='default'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<div class="shell">
+      <aside class="rail" aria-label="站点导航">
+        <button class="rail__grip" type="button" data-resize="rail"
+                aria-label="拖动调整左栏宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <div class="rail__head">
+          <a class="rail__brand" href="index.html">
+            <span class="rail__mark" aria-hidden="true"><svg viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(9 9) scale(0.0314) translate(-765 -765)" fill="currentColor"><path fill-rule="evenodd" d="M 494,818 L 626,504 L 711,503 L 800,711 L 803,711 L 1018,546 L 1032,538 L 1027,544 L 745,795 L 740,795 L 726,765 L 610,765 L 586,820 Z M 669,614 L 701,694 L 636,694 Z"/><path d="M 871,713 L 867,712 L 560,989 L 587,971 L 781,825 L 783,1025 L 871,1024 Z"/></g></svg></span>
+            <span>AI 日报</span>
+          </a>
+          <button class="rail__toggle rail__item" type="button" aria-expanded="false"
+                  aria-controls="rail-body" style="width:auto">
+            <span class="sr">展开导航</span>
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+
+        <div class="rail__body" id="rail-body">
+          <!-- 1. 搜索往期内容 -->
+          <div class="rail__group">
+            <button class="rail__item" type="button" data-open-search>
+              <span>搜索往期内容</span>
+            </button>
+          </div>
+
+          <!-- 2. 首页 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <a class="rail__item" href="index.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 9 3l6 5.5V15H3z"/><path d="M7.5 15v-4h3v4"/></svg><span>首页</span></a>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 3. 日历 -->
+          <div class="cal" aria-label="按日期浏览">
+            <div class="cal__head">
+              <span class="cal__month">—</span>
+              <span class="cal__nav">
+                <button type="button" data-nav="prev" aria-label="上个月">‹</button>
+                <button type="button" data-nav="next" aria-label="下个月">›</button>
+              </span>
+            </div>
+            <div class="cal__grid" role="grid">
+              <span class="cal__dow">日</span><span class="cal__dow">一</span>
+              <span class="cal__dow">二</span><span class="cal__dow">三</span>
+              <span class="cal__dow">四</span><span class="cal__dow">五</span>
+              <span class="cal__dow">六</span>
+            </div>
+            <div class="cal__legend">
+              <span><i data-k="today"></i>今天</span>
+              <span><i data-k="has"></i>有日报</span>
+            </div>
+          </div>
+
+          <hr class="rail__sep">
+
+          <!-- 4. Tibo 重置监控 -->
+          <div class="rail__group">
+            <a class="rail__item" href="tibo.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5V9l2.5 1.5"/></svg><span>Tibo 重置监控</span></a>
+            <a class="rail__item" href="leaderboard.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15V9"/><path d="M7.5 15V5"/><path d="M12 15V7.5"/><path d="M16 15H2"/></svg><span>模型榜</span></a>
+          </div>
+
+          <!-- 微信公众号：暂无账号，先不放入口。留一个不能用的按钮比没有更糟。 -->
+
+          <!-- 6. 订阅 RSS -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>订阅 RSS</span></summary>
+              <div class="rail__sub rail__sub--rss" role="menu">
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.xml">
+                  <span class="rail__btn-k">RSS</span>复制订阅地址
+                </button>
+                <button type="button" class="rail__btn" data-copy="https://siweimidu.github.io/ai-ribao/feed/zh.json">
+                  <span class="rail__btn-k">JSON</span>复制订阅地址
+                </button>
+                <p class="rail__fine">
+                  或在浏览器中查看
+                  <a href="feed/zh.xml">RSS</a>
+                  <a href="feed/zh.json">JSON</a>
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- 7. 主题 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)">
+            <details class="rail__fold">
+              <summary class="rail__item">
+                <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M9 3v12"/><path d="M9 3a6 6 0 0 1 0 12"/></svg><span>主题</span>
+                <span class="rail__hint" data-theme-summary>自动</span>
+              </summary>
+              <div class="rail__sub" role="menu"><button type="button" data-theme-choice="claude-light" aria-checked="false">Claude 亮色</button><button type="button" data-theme-choice="claude-dark" aria-checked="false">Claude 暗色</button><button type="button" data-theme-choice="light" aria-checked="false">标准亮色</button><button type="button" data-theme-choice="dark" aria-checked="false">标准暗色</button><button type="button" data-theme-choice="cinnabar" aria-checked="false">宣纸朱砂</button><button type="button" data-theme-choice="indigo" aria-checked="false">冷白靛紫</button><button type="button" data-theme-choice="midnight" aria-checked="false">深蓝冷青</button></div>
+            </details>
+          </div>
+
+          <!-- 8. 下载 markdown（仅在有具体日期的页面上显示）
+               首页的 rail 用的是最新一期，在这里放下载按钮等于让读者先猜自己要看哪一天。
+               先把日期选出来，日期页再给出那一天的 markdown。 -->
+          <div class="rail__group" style="margin-top:calc(var(--unit) * 2)"><a class="rail__item" href="2026-12-28.md" download><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v8"/><path d="M5.5 8 9 11.5 12.5 8"/><path d="M3.5 13.5h11"/></svg><span>下载 Markdown</span></a></div>
+
+          <hr class="rail__sep">
+
+          <div class="rail__group">
+            <a class="rail__item" href="sources.html"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M3 4.5A8.5 8.5 0 0 1 11.5 13"/><path d="M3 8A5 5 0 0 1 8 13"/></svg><span>信息源</span></a>
+            <a class="rail__item" href="https://github.com/siweimidu/ai-ribao" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5a6.5 6.5 0 0 0-2 12.7c-.1-.5-.1-1.2 0-1.7.2-.8 1.4-5 1.4-5s-.3-.7-.3-1.7c0-1.6.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.8-.3 1 .5 1.9 1.6 1.9 1.9 0 3.3-2.5 3.3-5.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.1 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4C5.3 3.4 7.5 2.5 9 2.5z"/></svg><span>源码与说明</span>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+  <main class="content" id="main">
+    <header class="issue__head">
+      <p class="issue__date enter">2026-12-28　第 76 期</p>
+      <h1 class="issue__title enter">Google 更新政策禁止 Gemini 削弱广泛密码学</h1>
+      <p class="issue__lead enter">Google DeepMind 为 Gemini 的 Carbon 和 Neon 模型推出了防护措施</p>
+      <div class="stats enter"><div><b class="count-up" data-to="10">10</b><span>事件</span></div><div><b class="count-up" data-to="11">11</b><span>有内容的源</span></div><div><b class="count-up" data-to="5">5</b><span>多源验证</span></div><div><b class="count-up" data-to="7">7</b><span>头条覆盖来源</span></div></div>
+    </header>
+
+    
+
+          <section class="section overview" id="overview">
+        <h2 class="section__title">概览<span class="section__count">今日要闻</span></h2>
+        <ol class="ov"><li><a href="#e-eb66c4415988009"><span class="ov__no">01</span><span><b>Google 更新政策禁止 Gemini 削弱广泛密码学</b><span class="ov__detail">Google DeepMind 为 Gemini 的 Carbon 和 Neon 模型推出了防护措施</span></span></a></li><li><a href="#e-ef1f2b8e24ba563"><span class="ov__no">02</span><span><b>研究显示通用编码 Agent 在多数非编码任务上不输专用 Agent</b><span class="ov__detail">斯坦福、IBM 与杜克大学的研究人员进行了对比研究</span></span></a></li><li><a href="#e-eeaf779370ac73e"><span class="ov__no">03</span><span><b>Grok Bot 支持使用 Grok Build</b><span class="ov__detail">Grok @Bot 可以使用 Grok Build</span></span></a></li><li><a href="#e-ed610c410a90f59"><span class="ov__no">04</span><span><b>中国超50家支付机构遭AI辅助攻击</b><span class="ov__detail">圣诞周期间，中国有超过50家第三方支付公司遭到AI辅助网络攻击</span></span></a></li><li><a href="#e-e6a51dcdae68ec1"><span class="ov__no">05</span><span><b>AI 债务保险成本升至创纪录水平</b><span class="ov__detail">该新闻条目出现在 HNRSS 组织的首页上。</span></span></a></li><li><a href="#e-eda005393392ee1"><span class="ov__no">06</span><span><b>ChatGPT 关键隐私设置调整指南</b><span class="ov__detail">Engadget 发布了一篇文章，指导用户关闭 ChatGPT 的 memory、个性化广告、位置追踪和应用连接。</span></span></a></li><li><a href="#e-eec24d441c8a30b"><span class="ov__no">07</span><span><b>Engadget 称 Claude 显得比 ChatGPT 更刻薄是为用户好</b><span class="ov__detail">Engadget 发布了关于 Claude 和 ChatGPT 对比的文章</span></span></a></li><li><a href="#e-eee21f573e4683d"><span class="ov__no">08</span><span><b>Signal 总裁预警 AI 智能体风险并预判操作系统变革</b><span class="ov__detail">Meredith Whittaker 称 AI 智能体是危险的技术架构</span></span></a></li></ol>
+        <p class="ov__foot">今日共 10 条事件，
+        其中 5 条经多个独立来源交叉验证。下面是完整列表。</p>
+      </section>
+
+    
+
+      <section class="section" id="all">
+        <h2 class="section__title">全部消息<span class="section__count">10 条</span></h2>
+        <ol class="stream">
+        <li class="item" id="e-eb66c4415988009">
+          <div class="item__head"><span class="item__no">01</span><h3 class="item__title"><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">Google 更新政策禁止 Gemini 削弱广泛密码学</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eb66c4415988009-m001-ed828eeb.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eb66c4415988009-m001-ed828eeb.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="multi_source">多源交叉验证</span>
+            <span>2 个独立来源</span>
+            <span>12-28 02:35</span>
+            <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">techcrunch.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Google DeepMind 为 Gemini 的 Carbon 和 Neon 模型推出了防护措施</li><li data-kind="fact">新防护措施旨在阻止模型被用于破解广泛使用的加密方案</li><li data-kind="fact">Google 宣布更新生成式 AI 政策，明确禁止降低广泛使用密码学的安全性</li><li data-kind="fact">Google 称新限制预计仅影响极少数非常具体的请求</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">Google 通过限制 Gemini 的能力，试图降低 AI 被用于攻击现有密码体系的风险</li><li data-kind="inference">新政策实施后，开发者在使用 Gemini 处理特定密码学问题时可能会遭遇不必要的拒绝</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">新政策的具体使用政策细节及更新范围尚未完全明确</li><li data-kind="uncertain">防护措施在技术层面如何具体识别并拦截破坏性请求</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ef1f2b8e24ba563">
+          <div class="item__head"><span class="item__no">02</span><h3 class="item__title"><a href="https://aihot.news/items/gwg87uw16qq5cki46uk1kpbqe" target="_blank" rel="noopener noreferrer">研究显示通用编码 Agent 在多数非编码任务上不输专用 Agent</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 00:59</span>
+            <a href="https://aihot.news/items/gwg87uw16qq5cki46uk1kpbqe" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">斯坦福、IBM 与杜克大学的研究人员进行了对比研究</li><li data-kind="fact">研究人员使用同一模型和同一批问题</li><li data-kind="fact">研究人员将 Codex 与 17 个专用 Agent 在 20 个非编码基准上进行对比</li><li data-kind="fact">Codex 在 5 项基准上表现明显更好</li><li data-kind="fact">Codex 在 3 项基准上表现明显更差</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">通用编码 Agent 在非编码任务上的综合表现可能优于或部分持平于专用 Agent</li><li data-kind="inference">相比专用 Agent，使用通用编码 Agent 可能降低多数场景下的运行成本</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供具体使用的模型名称</li><li data-kind="uncertain">材料未列出具体的 20 个非编码基准名称</li><li data-kind="uncertain">材料未说明「明显更好/更差」的具体判定阈值</li><li data-kind="uncertain">材料未提供运行成本的具体数值或比例</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eeaf779370ac73e">
+          <div class="item__head"><span class="item__no">03</span><h3 class="item__title"><a href="https://aihot.news/items/vn7ult6pvm68kg3tzgf1krrv2" target="_blank" rel="noopener noreferrer">Grok Bot 支持使用 Grok Build</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 01:57</span>
+            <a href="https://aihot.news/items/vn7ult6pvm68kg3tzgf1krrv2" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Grok @Bot 可以使用 Grok Build</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明 Grok Bot 使用 Grok Build 的具体方式或限制条件</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ed610c410a90f59">
+          <div class="item__head"><span class="item__no">04</span><h3 class="item__title"><a href="https://aihot.news/items/bxqk3edvw2sfyoovyjth7sh2q" target="_blank" rel="noopener noreferrer">中国超50家支付机构遭AI辅助攻击</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 01:00</span>
+            <a href="https://aihot.news/items/bxqk3edvw2sfyoovyjth7sh2q" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">圣诞周期间，中国有超过50家第三方支付公司遭到AI辅助网络攻击</li><li data-kind="fact">至少一家受损机构损失数十万美元</li><li data-kind="fact">攻击涉及金蝶、用友等ERP软件及银企直连服务</li><li data-kind="fact">日本、韩国、新加坡和澳大利亚近期披露多起数据泄露事件</li><li data-kind="fact">上述数据泄露涉及政府服务、银行、海关和医疗系统</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">由于多个亚太经济体同期发生安全事件，区域网络安全警报水平可能上升</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中使用“reportedly”表明中国50家机构受攻击的具体数字未经官方独立证实</li><li data-kind="uncertain">材料未提供攻击的具体技术细节或归属方</li><li data-kind="uncertain">材料未说明各事件之间是否存在直接关联或同一攻击源</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e6a51dcdae68ec1">
+          <div class="item__head"><span class="item__no">05</span><h3 class="item__title"><a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" target="_blank" rel="noopener noreferrer">AI 债务保险成本升至创纪录水平</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 03:28</span>
+            <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" target="_blank" rel="noopener noreferrer">ft.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">该新闻条目出现在 HNRSS 组织的首页上。</li><li data-kind="fact">新闻条目的时间点为 2026-12-28 03:28 北京时间。</li><li data-kind="fact">该条目获得了 7 个积分。</li><li data-kind="fact">该条目目前拥有 0 条评论。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">由于评论数为零，目前无法从材料中获取关于该事件的具体细节或公众讨论内容。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明具体是哪一家保险公司的 AI 债务保险成本上升。</li><li data-kind="uncertain">材料未提供成本具体上升的数值或百分比。</li><li data-kind="uncertain">材料未解释导致 AI 债务保险成本升至创纪录水平的具体原因。</li><li data-kind="uncertain">材料未说明「AI debt insurance」的具体定义和范围。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eda005393392ee1">
+          <div class="item__head"><span class="item__no">06</span><h3 class="item__title"><a href="https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/" target="_blank" rel="noopener noreferrer">ChatGPT 关键隐私设置调整指南</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eda005393392ee1-m001-50e258ee.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eda005393392ee1-m001-50e258ee.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 02:15</span>
+            <a href="https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/" target="_blank" rel="noopener noreferrer">engadget.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Engadget 发布了一篇文章，指导用户关闭 ChatGPT 的 memory、个性化广告、位置追踪和应用连接。</li><li data-kind="fact">该文章提供了一份关于重要隐私设置的分步指南。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">调整这些设置可能有助于增强用户的隐私保护。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未说明关闭这些功能对 ChatGPT 具体服务体验产生的影响。</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eec24d441c8a30b">
+          <div class="item__head"><span class="item__no">07</span><h3 class="item__title"><a href="https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/" target="_blank" rel="noopener noreferrer">Engadget 称 Claude 显得比 ChatGPT 更刻薄是为用户好</a></h3></div>
+          <div class="item__images"><button type="button" class="item__thumb" data-full="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eec24d441c8a30b-m001-acfbd1ee.webp" aria-label="放大图片"><img src="https://cdn.jsdelivr.net/gh/siweimidu/ai-daily-media@main/2026-12-28/eec24d441c8a30b-m001-acfbd1ee.webp" alt="" loading="lazy" decoding="async" onerror="this.closest(.item__thumb).remove()"></button></div>
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 00:15</span>
+            <a href="https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/" target="_blank" rel="noopener noreferrer">engadget.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Engadget 发布了关于 Claude 和 ChatGPT 对比的文章</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">根据标题和正文，Engadget 认为 Claude 显得更刻薄的动机是为了提供准确性</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料未提供具体支持该观点的论据或数据</li><li data-kind="uncertain">材料未说明用户偏好准确还是友好的比例</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-eee21f573e4683d">
+          <div class="item__head"><span class="item__no">08</span><h3 class="item__title"><a href="https://aihot.news/items/odndedqwwrmbq9ebsesnl5m4n" target="_blank" rel="noopener noreferrer">Signal 总裁预警 AI 智能体风险并预判操作系统变革</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 02:44</span>
+            <a href="https://aihot.news/items/odndedqwwrmbq9ebsesnl5m4n" target="_blank" rel="noopener noreferrer">aihot.news</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Meredith Whittaker 称 AI 智能体是危险的技术架构</li><li data-kind="fact">Meredith Whittaker 指出 AI 智能体读取聊天数据后，后量子加密将不再保护数据</li><li data-kind="fact">Meredith Whittaker 认为未来用户将主要通过 AI 与 Signal、Spotify 等应用交互</li><li data-kind="fact">Meredith Whittaker 认为操作系统厂商正在将系统变为集中中介</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">在 AI 智能体架构下，传统独立应用形态可能被整合进操作系统生态而消失</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">用户是否真的会完全放弃直接打开 App 的习惯尚无定论</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-e19c6e5168878f7">
+          <div class="item__head item__head--card"><span class="item__no">09</span><div class="item__cardwrap"><a class="ghm" href="https://github.com/agegr/pi-web" target="_blank" rel="noopener noreferrer"><div class="ghm__kicker">Open source · MIT</div><div class="ghm__title">pi-web<span class="ghm__owner"> / agegr</span></div><p class="ghm__desc">Web UI for the pi coding agent</p><div class="ghm__rule"></div><div class="ghm__stats"><div class="ghm__stat"><b>9.5k</b><i>Stars</i></div><div class="ghm__stat"><b>1.4k</b><i>Forks</i></div><div class="ghm__stat"><b>231</b><i>Contributors</i></div></div><div class="ghm__langs"><div class="ghm__bar"><span style="width:52.31%;background:#3178c6"></span><span style="width:45.41%;background:#f1e05a"></span><span style="width:2.28%;background:#563d7c"></span></div><div class="ghm__legend"><span><em style="background:#3178c6"></em>TypeScript 52%</span><span><em style="background:#f1e05a"></em>JavaScript 45%</span><span><em style="background:#563d7c"></em>CSS 2%</span></div></div></a></div></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>Trending，9 个月前创建</span>
+            <a href="https://github.com/agegr/pi-web" target="_blank" rel="noopener noreferrer">github.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">GitHub 趋势页面收录了 agegr/pi-web 项目</li><li data-kind="fact">该项目描述为 pi coding agent 的 Web UI</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该项目的用途可能是让开发者通过浏览器与 pi coding agent 进行交互</li><li data-kind="inference">该项目目前处于受关注或开发活跃阶段</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料的抓取时间未知</li><li data-kind="uncertain">agegr/pi-web 是否已正式发布或仍为开发中状态未说明</li><li data-kind="uncertain">该项目与 pi coding agent 的具体依赖关系或技术栈未提及</li><li data-kind="uncertain">是否提供免费下载或开源许可协议未提及</li></ul></div></div>
+          
+        </li>
+        <li class="item" id="e-ebd4c86e242c60f">
+          <div class="item__head"><span class="item__no">10</span><h3 class="item__title"><a href="https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027" target="_blank" rel="noopener noreferrer">Hacker News 讨论 2027 年 AI 不会做的事</a></h3></div>
+          
+          
+          <div class="item__meta">
+            <span class="badge" data-level="single_source">单一来源</span>
+            
+            <span>12-28 03:18</span>
+            <a href="https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027" target="_blank" rel="noopener noreferrer">arnoldkling.substack.com</a>
+          </div>
+          <div class="facts"><div class="factcard" data-kind="fact"><p class="facts__label" data-kind="fact">事实</p><ul><li data-kind="fact">Hacker News 上有一篇标题为「Things AI won&#x27;t do in 2027」的帖子。</li><li data-kind="fact">该帖子于 2026 年 12 月 28 日 03:18 北京时间发布。</li><li data-kind="fact">该帖子获得 26 个 Points 和 12 条评论。</li></ul></div><div class="factcard" data-kind="inference"><p class="facts__label" data-kind="inference">推断</p><ul><li data-kind="inference">该话题在 Hacker News 社区中引发了一定程度的关注，因为有用户给出了 12 条评论。</li></ul></div><div class="factcard" data-kind="uncertain"><p class="facts__label" data-kind="uncertain">不确定</p><ul><li data-kind="uncertain">材料中未包含该帖子的具体正文内容，无法确认 AI 在 2027 年具体不会做哪些事。</li><li data-kind="uncertain">材料中未列出 12 条评论的具体内容，无法确认用户对该话题的具体观点。</li></ul></div></div>
+          
+        </li>
+        </ol>
+      </section>
+
+    
+
+    
+
+    <nav class="pager"><a href="2026-12-27.html"><span>上一期</span>2026-12-27</a><span></span></nav>
+
+    <footer class="foot">
+      <p>本期从 193 个已注册信息源采集，
+      11 个源提供了窗口内的内容，
+      0 个失败，0 个跳过。
+      共 74 条条目进入分析，
+      15 条被判定为重复。</p>
+      <p>大模型：76 次调用 / 369,768 token。
+      摘要由 AI 从原始来源整理，事实、推断与不确定项已分列；
+      <strong>每个条目的链接都来自采集记录，未经模型生成</strong>。请以原始来源为准。</p>
+<p>生成于 2026-12-28 04:13 北京时间</p>
+    </footer>
+  </main>
+
+      <nav class="toc" aria-label="目录">
+        <button class="toc__grip" type="button" data-resize="toc"
+                aria-label="拖动调整目录宽度" title="拖动调整宽度（双击恢复默认）"></button>
+        <p class="toc__title">今日目录</p>
+        <div class="toc__nav">
+          <a href="#overview" class="toc__overview">概览</a>
+          <a href="#e-eb66c4415988009"><span class="toc__no">01</span>Google 更新政策禁止 Gemini 削弱广泛密码学</a>
+          <a href="#e-ef1f2b8e24ba563"><span class="toc__no">02</span>研究显示通用编码 Agent 在多数非编码任务上不输专用 Agent</a>
+          <a href="#e-eeaf779370ac73e"><span class="toc__no">03</span>Grok Bot 支持使用 Grok Build</a>
+          <a href="#e-ed610c410a90f59"><span class="toc__no">04</span>中国超50家支付机构遭AI辅助攻击</a>
+          <a href="#e-e6a51dcdae68ec1"><span class="toc__no">05</span>AI 债务保险成本升至创纪录水平</a>
+          <a href="#e-eda005393392ee1"><span class="toc__no">06</span>ChatGPT 关键隐私设置调整指南</a>
+          <a href="#e-eec24d441c8a30b"><span class="toc__no">07</span>Engadget 称 Claude 显得比 ChatGPT 更刻薄是为用户好</a>
+          <a href="#e-eee21f573e4683d"><span class="toc__no">08</span>Signal 总裁预警 AI 智能体风险并预判操作系统变革</a>
+          <a href="#e-e19c6e5168878f7"><span class="toc__no">09</span>agegr/pi-web — Web UI for the pi coding …</a>
+          <a href="#e-ebd4c86e242c60f"><span class="toc__no">10</span>Hacker News 讨论 2027 年 AI 不会做的事</a>
+        </div>
+      </nav>
+</div>
+
+<dialog class="search" id="search-dialog" aria-label="搜索往期内容">
+  <div class="search__form">
+    <input type="search" placeholder="搜索往期内容…" aria-label="搜索关键词" autocomplete="off">
+    <kbd>Esc</kbd>
+  </div>
+  <ul class="search__results"></ul>
+</dialog>
+
+<script type="application/json" id="calendar-data">{"dates": ["2026-12-28", "2026-12-27", "2026-12-26", "2026-12-25", "2026-12-24", "2026-12-23", "2026-12-22", "2026-12-21", "2026-12-20", "2026-12-19", "2026-12-18", "2026-12-17", "2026-12-16", "2026-12-15", "2026-12-14", "2026-12-13", "2026-12-12", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-06", "2026-12-05", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-22", "2026-11-21", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-15", "2026-11-14", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-08", "2026-11-07", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-11-01", "2026-10-31", "2026-10-30", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-25", "2026-10-24", "2026-10-23", "2026-10-22", "2026-10-21", "2026-10-20", "2026-10-19", "2026-10-18", "2026-10-17", "2026-10-16", "2026-10-15", "2026-10-14"], "current": "2026-12-28", "today": "2026-12-28"}</script>
+<script type="application/json" id="search-index">[{"date": "2026-12-28", "items": [{"t": "Google DeepMind 为 Gemini 推出防破解加密防护", "s": "rss:aihot-demo-techcrunch-ai, rss:aihot-news"}, {"t": "研究：通用编码 Agent 在多数非编码任务上不输专用 Agent", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "Grok Bot 可使用 Grok Build", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "亚太地区年末网络安全警报升级：中国超50家支付机构遭AI辅助攻击", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "AI debt insurance cost surges to record level", "s": "rss:hnrss-org-frontpage"}, {"t": "agegr/pi-web — Web UI for the pi coding agent", "s": "scrape:github-com-trending"}, {"t": "Claude may seem a little meaner than ChatGPT, but it's for your own good", "s": "rss:engadget"}, {"t": "Signal 总裁：操作系统将成 AI 超级应用", "s": "rss:aihot-news, rss:aihot-news-all"}, {"t": "The important ChatGPT security settings you should be using", "s": "rss:engadget"}, {"t": "Things AI won't do in 2027", "s": "rss:hnrss-org-frontpage"}]}]</script>
+<script src="assets/motion.js" defer></script>
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" class="lightbox__close" aria-label="关闭">×</button>
+  <img class="lightbox__img" alt="">
+</div>
+<script>
+// Click a picture and it opens in place. No new tab, no scroll jump, no history entry.
+// Escape, the close button, or a click on the backdrop dismisses it.
+(function () {
+  var box = document.getElementById("lightbox");
+  if (!box) return;
+  var img = box.querySelector(".lightbox__img");
+  function open(src) {
+    img.src = src;
+    box.hidden = false;
+    document.body.classList.add("is-lightbox");
+  }
+  function close() {
+    box.hidden = true;
+    img.removeAttribute("src");
+    document.body.classList.remove("is-lightbox");
+  }
+  document.addEventListener("click", function (e) {
+    var thumb = e.target.closest(".item__thumb");
+    if (thumb) { e.preventDefault(); open(thumb.dataset.full); return; }
+    if (e.target === box || e.target.closest(".lightbox__close")) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !box.hidden) close();
+  });
+})();
+</script>
+</body>
+</html>
