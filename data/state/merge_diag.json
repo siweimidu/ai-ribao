@@ -1,22 +1,49 @@
 {
-  "generated_at": "2026-12-26T20:13:32.865774+00:00",
+  "generated_at": "2026-12-27T04:21:17.520931+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 66,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 1,
-  "merged_events": 3,
+  "input_events": 152,
+  "batches": 4,
+  "calls": 4,
+  "merged_groups": 5,
+  "merged_events": 5,
   "rejected_groups": 1,
   "failed": false,
   "examples": [
     {
-      "kept": "为了让AI读书，人类正在销毁书籍 - 新浪网",
+      "kept": "博主用 AI 扩写万字造谣文章并隐瞒 AI 生成，广州互联网法院判赔 1 万元",
       "merged": [
-        "美国一AI公司囤了850吨实体书扫描后销毁 - 新浪网",
-        "AI公司购850吨实体书切脊扫描后销毁 - 新浪网"
+        "《某集团公司某高管的3.2亿犯罪细节曝光》，博主用1700字让AI写成1万字长文后发表；法院：内文只有一个事实，其他是假"
       ],
-      "why": "均报道美国AI公司购买实体书扫描销毁事件"
+      "why": "博主用AI扩写造谣文章被判赔1万元"
+    },
+    {
+      "kept": "Science 研究：AI 医疗对话在患者反对后撤回安全建议",
+      "merged": [
+        "研究：13款AI模型在医疗咨询中被用户反驳后放弃安全建议 - 凤凰网科技"
+      ],
+      "why": "报道同一项关于AI医疗对话的研究"
+    },
+    {
+      "kept": "METR 评估 Anthropic 内部模型 Model 7：不展示推理过程或增加监控难度",
+      "merged": [
+        "Anthropic's internal \"Model 7\" can solve complex problems wi"
+      ],
+      "why": "报道Anthropic internal Model 7"
+    },
+    {
+      "kept": "马斯克称2027年AI超越人类，AI已突破黎曼猜想等难题 - 新浪网",
+      "merged": [
+        "马斯克预判：2027年AI几乎全面超越人类 - 新浪网"
+      ],
+      "why": "马斯克关于2027年AI超越人类的预测"
+    },
+    {
+      "kept": "AIHOT 日报 · 2026-12-27 — 蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+      "merged": [
+        "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash"
+      ],
+      "why": "均为蚂蚁百灵开源 Ling-3.3-flash 发布"
     }
   ]
 }
