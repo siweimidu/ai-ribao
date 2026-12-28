@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-28T12:14:18.272767+00:00",
+  "generated_at": "2026-12-28T12:32:45.545396+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 277,
-  "batches": 8,
-  "calls": 8,
+  "input_events": 284,
+  "batches": 9,
+  "calls": 9,
   "merged_groups": 7,
-  "merged_events": 9,
+  "merged_events": 8,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
+    {
+      "kept": "Transcribe 2 语音识别评测排名公布",
+      "merged": [
+        "Transcribe 2 系列转写速度与价格评测"
+      ],
+      "why": "都是 Transcribe 2 语音识别评测"
+    },
+    {
+      "kept": "AI 网络攻击波及中国 50 余家支付机构",
+      "merged": [
+        "50余家支付机构被AI黑客入侵！银企直联，被“业务真、意图假”击穿了？ - 上观"
+      ],
+      "why": "均报道同一批支付机构遭AI黑客攻击事件"
+    },
     {
       "kept": "一套AI平台同时盯上数百家金融企业，360曝光AI“打金”新套路 - 中国科技网",
       "merged": [
         "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
       ],
-      "why": "均为360曝光/起底AI“打金”攻击事件"
+      "why": "都是360曝光AI“打金”攻击及发布金融行业安全防护方案"
     },
     {
-      "kept": "谷歌将更新生成式AI禁止使用政策，防范模型被用于破解加密方案 - 东方财富",
+      "kept": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
       "merged": [
-        "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系"
+        "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险"
       ],
-      "why": "均报道谷歌为Gemini添加密码分析防护/护栏"
+      "why": "都是Mistral AI遭网络攻击事件"
     },
     {
       "kept": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除",
       "merged": [
         "Anthropic 员工称特定情况应允许 Claude 杀人"
       ],
-      "why": "均报道 Anthropic 工程师关于 Claude 杀人权限言论及删除事件"
-    },
-    {
-      "kept": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
-      "merged": [
-        "2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点"
-      ],
-      "why": "均报道 Google 针对 Gemini 破解密码学风险发布的防护政策"
-    },
-    {
-      "kept": "《Science》研究：患者不断反驳后，AI 大概率放弃正确医疗建议",
-      "merged": [
-        "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%"
-      ],
-      "why": "均为《科学》关于 AI 在医疗对话中放弃正确建议的研究报道"
+      "why": "均为 Anthropic 工程师关于 Claude 杀人言论事件"
     }
   ]
 }
