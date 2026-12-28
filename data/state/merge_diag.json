@@ -1,13 +1,28 @@
 {
-  "generated_at": "2026-12-27T20:13:50.734287+00:00",
+  "generated_at": "2026-12-28T04:14:04.227305+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 54,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 0,
-  "merged_events": 0,
-  "rejected_groups": 0,
+  "input_events": 214,
+  "batches": 6,
+  "calls": 6,
+  "merged_groups": 2,
+  "merged_events": 4,
+  "rejected_groups": 1,
   "failed": false,
-  "examples": []
+  "examples": [
+    {
+      "kept": "银企直连账户遭AI入侵 50多家支付机构端口被攻破 亚信科技(01675)早盘一度涨超24% - 东方财富",
+      "merged": [
+        "港股异动 | 黑客借AI入侵银企直连 亚信科技(01675)高开近15% 国民技术(02701)高开逾6%-证券之星 -"
+      ],
+      "why": "同一 AI 入侵银企直连事件"
+    },
+    {
+      "kept": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+      "merged": [
+        "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密"
+      ],
+      "why": "谷歌推出防护限制 Gemini 破解加密"
+    }
+  ]
 }
