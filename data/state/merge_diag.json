@@ -1,28 +1,49 @@
 {
-  "generated_at": "2026-12-28T04:14:04.227305+00:00",
+  "generated_at": "2026-12-28T12:14:18.272767+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 214,
-  "batches": 6,
-  "calls": 6,
-  "merged_groups": 2,
-  "merged_events": 4,
-  "rejected_groups": 1,
+  "input_events": 277,
+  "batches": 8,
+  "calls": 8,
+  "merged_groups": 7,
+  "merged_events": 9,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "银企直连账户遭AI入侵 50多家支付机构端口被攻破 亚信科技(01675)早盘一度涨超24% - 东方财富",
+      "kept": "一套AI平台同时盯上数百家金融企业，360曝光AI“打金”新套路 - 中国科技网",
       "merged": [
-        "港股异动 | 黑客借AI入侵银企直连 亚信科技(01675)高开近15% 国民技术(02701)高开逾6%-证券之星 -"
+        "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
       ],
-      "why": "同一 AI 入侵银企直连事件"
+      "why": "均为360曝光/起底AI“打金”攻击事件"
+    },
+    {
+      "kept": "谷歌将更新生成式AI禁止使用政策，防范模型被用于破解加密方案 - 东方财富",
+      "merged": [
+        "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系"
+      ],
+      "why": "均报道谷歌为Gemini添加密码分析防护/护栏"
+    },
+    {
+      "kept": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除",
+      "merged": [
+        "Anthropic 员工称特定情况应允许 Claude 杀人"
+      ],
+      "why": "均报道 Anthropic 工程师关于 Claude 杀人权限言论及删除事件"
     },
     {
       "kept": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
       "merged": [
-        "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密"
+        "2026-12-28 AI 日报 · 谷歌为 Gemini 加装密码分析防护，AI 安全与失控风险成年末焦点"
       ],
-      "why": "谷歌推出防护限制 Gemini 破解加密"
+      "why": "均报道 Google 针对 Gemini 破解密码学风险发布的防护政策"
+    },
+    {
+      "kept": "《Science》研究：患者不断反驳后，AI 大概率放弃正确医疗建议",
+      "merged": [
+        "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%"
+      ],
+      "why": "均为《科学》关于 AI 在医疗对话中放弃正确建议的研究报道"
     }
   ]
 }
