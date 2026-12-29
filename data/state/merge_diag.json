@@ -1,49 +1,36 @@
 {
-  "generated_at": "2026-12-29T04:14:18.579515+00:00",
+  "generated_at": "2026-12-29T13:15:02.069642+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 240,
-  "batches": 7,
-  "calls": 7,
-  "merged_groups": 5,
+  "input_events": 300,
+  "batches": 8,
+  "calls": 8,
+  "merged_groups": 3,
   "merged_events": 5,
   "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+      "kept": "Major breach of Ansible's official registry",
       "merged": [
-        "Stalled growth and soaring costs reportedly threaten OpenAI’"
+        "Hackers breach Ansible Galaxy automation workflow registry"
       ],
-      "why": "均报道OpenAI面临增长停滞与成本压力，冲击其1万亿美元IPO计划"
+      "why": "都是 Ansible 官方注册表遭入侵的安全事故"
     },
     {
-      "kept": "摩尔线程：拟发布MTTS6000等多款AI新产品 - 东方财富",
+      "kept": "三呆科技开源 MAGI-2 视频生成模型",
       "merged": [
-        "摩尔线程：拟发布多款AI新产品 - 36Kr"
+        "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2"
       ],
-      "why": "均为摩尔线程拟发布AI新产品的消息"
+      "why": "都是 Sand.ai/三呆科技开源 MAGI-2 模型"
     },
     {
-      "kept": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+      "kept": "公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险 - 中国经济网",
       "merged": [
-        "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭"
+        "银企直联遭AI攻击损失高达数千万元，公安部紧急预警 - 安全内参",
+        "多地紧急预警！银企直联如何遭遇AI攻击，资金怎么守？专家解读 - 京报网"
       ],
-      "why": "均为Claude被曝内置检测模块及官方回应"
-    },
-    {
-      "kept": "Kimi 正式开放 K3.2 Flash 模型 API",
-      "merged": [
-        "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元"
-      ],
-      "why": "均为Kimi K3.2 Flash模型API开放上线"
-    },
-    {
-      "kept": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
-      "merged": [
-        "三呆科技开源 MAGI-2 音视频生成基础模型"
-      ],
-      "why": "均涉及MAGI-2音视频生成模型的发布与支持"
+      "why": "报道同一银企直联遭AI攻击安全事件"
     }
   ]
 }
