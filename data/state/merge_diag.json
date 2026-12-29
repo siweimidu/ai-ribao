@@ -1,28 +1,21 @@
 {
-  "generated_at": "2026-12-28T20:14:01.455391+00:00",
+  "generated_at": "2026-12-29T02:56:31.983304+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 74,
-  "batches": 2,
-  "calls": 2,
-  "merged_groups": 2,
-  "merged_events": 2,
+  "input_events": 215,
+  "batches": 7,
+  "calls": 7,
+  "merged_groups": 1,
+  "merged_events": 1,
   "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+      "kept": "Anthropic removes Claude Desktop module that collected user device data",
       "merged": [
-        "Higgsfield 开放 MAGI-2 并独家提供 MAGI-2.5"
+        "Claude 桌面版被曝内置检测模块，官方称系反滥用测试"
       ],
-      "why": "都是 MAGI-2 发布"
-    },
-    {
-      "kept": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-      "merged": [
-        "Understanding OpenAI’s Skydive: It’s a copilot seat, not an "
-      ],
-      "why": "都是关于 OpenAI Skydive 的报道"
+      "why": "均报道Claude桌面版移除设备数据收集模块"
     }
   ]
 }
