@@ -1,21 +1,49 @@
 {
-  "generated_at": "2026-12-29T02:56:31.983304+00:00",
+  "generated_at": "2026-12-29T04:14:18.579515+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 215,
+  "input_events": 240,
   "batches": 7,
   "calls": 7,
-  "merged_groups": 1,
-  "merged_events": 1,
-  "rejected_groups": 0,
+  "merged_groups": 5,
+  "merged_events": 5,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "Anthropic removes Claude Desktop module that collected user device data",
+      "kept": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
       "merged": [
-        "Claude 桌面版被曝内置检测模块，官方称系反滥用测试"
+        "Stalled growth and soaring costs reportedly threaten OpenAI’"
       ],
-      "why": "均报道Claude桌面版移除设备数据收集模块"
+      "why": "均报道OpenAI面临增长停滞与成本压力，冲击其1万亿美元IPO计划"
+    },
+    {
+      "kept": "摩尔线程：拟发布MTTS6000等多款AI新产品 - 东方财富",
+      "merged": [
+        "摩尔线程：拟发布多款AI新产品 - 36Kr"
+      ],
+      "why": "均为摩尔线程拟发布AI新产品的消息"
+    },
+    {
+      "kept": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+      "merged": [
+        "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭"
+      ],
+      "why": "均为Claude被曝内置检测模块及官方回应"
+    },
+    {
+      "kept": "Kimi 正式开放 K3.2 Flash 模型 API",
+      "merged": [
+        "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元"
+      ],
+      "why": "均为Kimi K3.2 Flash模型API开放上线"
+    },
+    {
+      "kept": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "merged": [
+        "三呆科技开源 MAGI-2 音视频生成基础模型"
+      ],
+      "why": "均涉及MAGI-2音视频生成模型的发布与支持"
     }
   ]
 }
