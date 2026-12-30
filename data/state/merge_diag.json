@@ -1,28 +1,53 @@
 {
-  "generated_at": "2026-12-29T20:53:12.773225+00:00",
+  "generated_at": "2026-12-30T06:53:48.359639+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 85,
-  "batches": 3,
-  "calls": 3,
-  "merged_groups": 2,
-  "merged_events": 2,
-  "rejected_groups": 1,
+  "input_events": 246,
+  "batches": 8,
+  "calls": 8,
+  "merged_groups": 12,
+  "merged_events": 18,
+  "rejected_groups": 6,
   "failed": false,
   "examples": [
     {
-      "kept": "AI浪潮推动智驾进阶，大模型加持仍面临极端天气等难题 - 新浪网",
+      "kept": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
       "merged": [
-        "AI浪潮推动智能驾驶进阶，大模型提升感知推理能力 - 新浪网"
+        "Claude users are canceling in fury over Anthropic's hidden t",
+        "Anthropic removes device fingerprinting code from Claude app",
+        "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
+        "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区"
       ],
-      "why": "均报道AI浪潮推动智能驾驶进阶"
+      "why": "均报道Anthropic在Claude中植入追踪代码引发风波及后续道歉"
     },
     {
-      "kept": "AI浪潮推动智驾进阶，大模型加持仍面临极端天气等难题 - 新浪网",
+      "kept": "美国联邦调查局调查谷歌最先进AI模型失窃案 - 东方财富",
       "merged": [
-        "AI大模型驱动智驾进阶，高速城区泊车逐步落地 - 新浪网"
+        "谷歌两款Gemini 4模型代码被窃取 大模型哪些数据被偷最危险？ - 财新"
       ],
-      "why": "均报道AI大模型驱动智驾进阶及落地"
+      "why": "均报道谷歌Gemini 4模型代码被窃取事件"
+    },
+    {
+      "kept": "涉贬损言论风波 Meta AI主管公开致歉 - 联合早报",
+      "merged": [
+        "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误"
+      ],
+      "why": "均报道Meta AI主管因贬损言论录音风波公开道歉"
+    },
+    {
+      "kept": "Anthropic 招聘地缘政治政策分析师",
+      "merged": [
+        "美国AI公司Anthropic遭全球开发者社区抵制 - 中国新闻网"
+      ],
+      "why": "报道Anthropic遭开发者抵制的相关动态（存疑，建议不合并）"
+    },
+    {
+      "kept": "Hackers steal code of Google’s Carbon and Hydrogen models",
+      "merged": [
+        "Hacker steals code from two of Google's Gemini AI models",
+        "Google 披露测试环境遭入侵致两款 Gemini 4 代码被窃"
+      ],
+      "why": "均为谷歌 Gemini 模型代码被黑客窃取"
     }
   ]
 }
