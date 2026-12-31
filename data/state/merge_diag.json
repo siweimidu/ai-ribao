@@ -1,21 +1,49 @@
 {
-  "generated_at": "2026-12-30T21:41:06.969649+00:00",
+  "generated_at": "2026-12-31T11:26:58.200885+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 109,
-  "batches": 4,
-  "calls": 4,
-  "merged_groups": 1,
-  "merged_events": 1,
-  "rejected_groups": 0,
+  "input_events": 280,
+  "batches": 9,
+  "calls": 9,
+  "merged_groups": 10,
+  "merged_events": 13,
+  "rejected_groups": 3,
   "failed": false,
   "examples": [
     {
-      "kept": "SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation",
+      "kept": "OpenAI 员工为密集发布与限流重置致歉",
       "merged": [
-        "Elon Musk's SpaceXSI reportedly trained Grok on Claude's ans"
+        "OpenAI Tibo 就 Codex 限额反复重置道歉，并预告再重置一次"
       ],
-      "why": "SpaceX 蒸馏并切断 Claude 访问相关报道"
+      "why": "均报道OpenAI员工Tibo就Codex限流重置问题致歉"
+    },
+    {
+      "kept": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+      "merged": [
+        "报道称 Oracle 向 Broadcom 借款购买 OpenAI 芯片"
+      ],
+      "why": "均报道Oracle向Broadcom借款购买OpenAI芯片"
+    },
+    {
+      "kept": "OpenAI’s Jalapeño Chip Is Getting Real",
+      "merged": [
+        "OpenAI’s chip guru considers going ‘full vertical’"
+      ],
+      "why": "均报道OpenAI自研芯片Jalapeño及垂直整合进展"
+    },
+    {
+      "kept": "多地紧急预警！银企直联如何遭遇AI攻击，资金怎么守？专家解读 - 央视网",
+      "merged": [
+        "最快27秒，AI即可发动一场网络攻击！全球多国银行失守，你的钱还安全吗？ - 上观"
+      ],
+      "why": "均报道AI攻击导致银行银企直连系统资金安全问题"
+    },
+    {
+      "kept": "Russia reportedly threatened to target Starlink satellites over drone strikes",
+      "merged": [
+        "Russia threatened Starlink satellites, WSJ reports"
+      ],
+      "why": "均报道俄罗斯威胁打击Starlink卫星"
     }
   ]
 }
