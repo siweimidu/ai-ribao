@@ -1,35 +1,49 @@
 {
-  "generated_at": "2027-01-01T08:33:04.391939+00:00",
+  "generated_at": "2027-01-01T12:17:14.783872+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 215,
+  "input_events": 235,
   "batches": 7,
   "calls": 7,
-  "merged_groups": 3,
-  "merged_events": 3,
-  "rejected_groups": 1,
+  "merged_groups": 5,
+  "merged_events": 5,
+  "rejected_groups": 2,
   "failed": false,
   "examples": [
     {
-      "kept": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+      "kept": "AIHOT 日报 · 2027-01-01 — xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
       "merged": [
-        "阿里巴巴向北京大学捐赠 Qoder 万亿级 Token 资源"
+        "Grok 5 发布：1.8T 参数循环 Transformer"
       ],
-      "why": "都是阿里捐赠北大Qoder Token资源"
+      "why": "均报道 xAI 发布 Grok 5 模型"
     },
     {
-      "kept": "Meta AI主管“非法录音”说辞引发强烈反弹 - 搜狐网",
+      "kept": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
       "merged": [
-        "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked"
+        "马斯克回应 Grok 蒸馏 Claude 质疑，转发 SemiAnalysis 实测数据自证"
       ],
-      "why": "都是Meta AI主管言论道歉事件"
+      "why": "均报道 OpenAI 与 Anthropic 攻克黎曼假设"
     },
     {
-      "kept": "AIHOT 月报 · 2026-12 — Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "kept": "River AI 发布 2.66T 开源基座模型 River-1-Base",
       "merged": [
-        "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续"
+        "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek"
       ],
-      "why": "都是Anthropic岁末动态及Claude模型发布"
+      "why": "都是 River AI 发布 2.66T 开源基座模型 River-1-Base"
+    },
+    {
+      "kept": "84岁老太坚信AI短剧男演员“爱上”自己，听不进家人劝解，一度失联独自跑到外地寻找“大明星”；医生：系钟情妄想 - ThePaper.cn",
+      "merged": [
+        "84岁老太坚信AI男星爱上自己，跟家人吵翻，跑到外地“追爱”一度失联；专家：学界称此现象为“AI精神病”；医生提醒→ -"
+      ],
+      "why": "都是84岁老太坚信AI男星爱上自己并走失的新闻"
+    },
+    {
+      "kept": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+      "merged": [
+        "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+      ],
+      "why": "都涉及 Opus 5.6 模型在新年期间的活动或相关行为"
     }
   ]
 }

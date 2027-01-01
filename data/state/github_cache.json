@@ -6168,12 +6168,12 @@
   }
  },
  "NVIDIA/SkillEvaluator": {
-  "fetched_at": "2026-11-18T12:54:51.776021+00:00",
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
   "data": {
    "full_name": "NVIDIA/SkillEvaluator",
-   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
-   "stars": 3477,
-   "forks": 478,
+   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+   "stars": 5422,
+   "forks": 487,
    "language": "Python",
    "license": "Apache-2.0",
    "topics": [
@@ -6182,18 +6182,19 @@
     "agent-security",
     "agent-skills",
     "agentic-ai",
-    "benchmark"
+    "ai-agents"
    ],
    "created": "2026-06-24",
-   "pushed": "2026-11-18",
-   "contributors": 38,
+   "pushed": "2027-01-01",
+   "contributors": 92,
    "discussions": null,
    "languages": {
-    "Python": 98.21805190005753,
-    "Jinja": 1.7632096443947218,
-    "Shell": 0.014266109943705611,
-    "Dockerfile": 0.0033794791970357427,
-    "Makefile": 0.0010928664070016083
+    "Python": 98.48414335271276,
+    "Jinja": 1.4176423065229746,
+    "Shell": 0.05270431842073134,
+    "Standard ML": 0.023887568780619237,
+    "JavaScript": 0.017609869545519304,
+    "Dockerfile": 0.0031817120598064273
    }
   }
  },
@@ -8568,12 +8569,12 @@
   }
  },
  "unslothai/unsloth": {
-  "fetched_at": "2026-12-09T20:20:05.227785+00:00",
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
   "data": {
    "full_name": "unslothai/unsloth",
-   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "stars": 82807,
-   "forks": 7966,
+   "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "stars": 86350,
+   "forks": 8112,
    "language": "Python",
    "license": "Apache-2.0",
    "topics": [
@@ -8585,16 +8586,16 @@
     "gemma"
    ],
    "created": "2023-11-29",
-   "pushed": "2026-12-09",
-   "contributors": 552,
+   "pushed": "2027-01-01",
+   "contributors": 610,
    "discussions": null,
    "languages": {
-    "Python": 75.03014969769818,
-    "TypeScript": 21.416218515742507,
-    "PowerShell": 1.087217487999367,
-    "Shell": 0.9897324235335823,
-    "Rust": 0.9859183259128305,
-    "CSS": 0.2047846678048616
+    "Python": 73.76324884381935,
+    "TypeScript": 23.289251163920643,
+    "Rust": 0.8452472188139123,
+    "PowerShell": 0.8388122092020974,
+    "Shell": 0.7692720089890674,
+    "CSS": 0.2333928044560622
    }
   }
  },
@@ -10029,12 +10030,12 @@
   }
  },
  "AlexsJones/llmfit": {
-  "fetched_at": "2026-12-15T04:33:05.283921+00:00",
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
   "data": {
    "full_name": "AlexsJones/llmfit",
    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-   "stars": 40845,
-   "forks": 2939,
+   "stars": 42279,
+   "forks": 2802,
    "language": "Rust",
    "license": "MIT",
    "topics": [
@@ -10046,16 +10047,16 @@
     "unsloth"
    ],
    "created": "2026-02-15",
-   "pushed": "2026-12-14",
-   "contributors": 205,
+   "pushed": "2027-01-01",
+   "contributors": 253,
    "discussions": null,
    "languages": {
-    "Rust": 86.23833004918367,
-    "Python": 7.500362972617909,
-    "JavaScript": 4.575190686697282,
-    "CSS": 0.8363498957523877,
-    "Shell": 0.42311231369653424,
-    "Tape": 0.1643052141163159
+    "Rust": 87.16967893028965,
+    "Python": 7.399887529503167,
+    "JavaScript": 3.9683984343618723,
+    "CSS": 0.7252008147501091,
+    "Shell": 0.36688160802303105,
+    "Tape": 0.14246940873670005
    }
   }
  },
@@ -13803,6 +13804,175 @@
     "Python": 94.34755976995658,
     "HTML": 5.586087570747838,
     "CSS": 0.06635265929559042
+   }
+  }
+ },
+ "DavidHDev/react-bits": {
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
+  "data": {
+   "full_name": "DavidHDev/react-bits",
+   "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "stars": 56134,
+   "forks": 2932,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react"
+   ],
+   "created": "2024-08-06",
+   "pushed": "2027-01-01",
+   "contributors": 149,
+   "discussions": null,
+   "languages": {
+    "JavaScript": 57.17463126299417,
+    "TypeScript": 38.433378266995355,
+    "CSS": 4.364650133151032,
+    "HTML": 0.027340336859448443
+   }
+  }
+ },
+ "LadybirdBrowser/ladybird": {
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
+  "data": {
+   "full_name": "LadybirdBrowser/ladybird",
+   "description": "Truly independent web browser",
+   "stars": 73409,
+   "forks": 3552,
+   "language": "Rust",
+   "license": "BSD-2-Clause",
+   "topics": [
+    "browser",
+    "browser-engine"
+   ],
+   "created": "2024-05-30",
+   "pushed": "2027-01-01",
+   "contributors": 1547,
+   "discussions": null,
+   "languages": {
+    "Rust": 45.676492361380156,
+    "HTML": 27.805589877389377,
+    "C++": 14.683024619526387,
+    "JavaScript": 8.581845311148907,
+    "Python": 1.8480283010112928,
+    "Assembly": 0.5284912292649483
+   }
+  }
+ },
+ "google/osv-scanner": {
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
+  "data": {
+   "full_name": "google/osv-scanner",
+   "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "stars": 12397,
+   "forks": 968,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "topics": [
+    "osv",
+    "osv-scanner",
+    "osv-schema",
+    "scanner",
+    "security-audit",
+    "security-tools"
+   ],
+   "created": "2022-11-14",
+   "pushed": "2026-12-31",
+   "contributors": 141,
+   "discussions": null,
+   "languages": {
+    "Go": 89.00420269071678,
+    "Python": 3.0715654769634892,
+    "Go Template": 2.077582610089221,
+    "JavaScript": 1.643221676047426,
+    "CSS": 0.9928776227672917,
+    "Java": 0.8564720792312659
+   }
+  }
+ },
+ "huggingface/speech-to-speech": {
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
+  "data": {
+   "full_name": "huggingface/speech-to-speech",
+   "description": "Build voice agents with open-source models",
+   "stars": 14459,
+   "forks": 1791,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech"
+   ],
+   "created": "2024-08-07",
+   "pushed": "2026-12-26",
+   "contributors": 100,
+   "discussions": null,
+   "languages": {
+    "Python": 99.97348549676121,
+    "Dockerfile": 0.02124185548796194,
+    "Shell": 0.005272647750826768
+   }
+  }
+ },
+ "ianchitdas/Cadence": {
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
+  "data": {
+   "full_name": "ianchitdas/Cadence",
+   "description": "Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling.",
+   "stars": 9,
+   "forks": 2,
+   "language": "TypeScript",
+   "license": "MIT",
+   "topics": [],
+   "created": "2026-12-30",
+   "pushed": "2026-12-30",
+   "contributors": null,
+   "discussions": null,
+   "languages": {
+    "TypeScript": 63.88067528003146,
+    "Rust": 19.238780533989775,
+    "CSS": 16.223617321894164,
+    "HTML": 0.4369801756660306,
+    "JavaScript": 0.21994668841856874
+   }
+  }
+ },
+ "t8y2/motty": {
+  "fetched_at": "2027-01-01T12:17:14.842833+00:00",
+  "data": {
+   "full_name": "t8y2/motty",
+   "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "stars": 6588,
+   "forks": 603,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "topics": [
+    "ai-assistant",
+    "docker",
+    "golang",
+    "homelab",
+    "nas",
+    "native"
+   ],
+   "created": "2026-10-22",
+   "pushed": "2027-01-01",
+   "contributors": 186,
+   "discussions": null,
+   "languages": {
+    "Go": 97.53091063944072,
+    "MDX": 0.7647204361106538,
+    "TypeScript": 0.5117052518884854,
+    "Shell": 0.5026671339018027,
+    "Python": 0.3851654683802301,
+    "JavaScript": 0.10028999850080064
    }
   }
  }
