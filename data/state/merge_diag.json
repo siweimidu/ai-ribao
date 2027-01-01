@@ -1,53 +1,37 @@
 {
-  "generated_at": "2026-12-31T12:15:22.503849+00:00",
+  "generated_at": "2027-01-01T00:48:58.957771+00:00",
   "router_is_none": false,
   "ran": true,
-  "input_events": 283,
-  "batches": 9,
-  "calls": 9,
-  "merged_groups": 8,
-  "merged_events": 15,
-  "rejected_groups": 2,
+  "input_events": 129,
+  "batches": 5,
+  "calls": 5,
+  "merged_groups": 3,
+  "merged_events": 5,
+  "rejected_groups": 0,
   "failed": false,
   "examples": [
     {
-      "kept": "SpaceX accused of training AI model on Anthropic's Claude",
+      "kept": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data",
       "merged": [
-        "Elon Musk's SpaceXSI reportedly trained Grok on Claude's ans",
-        "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》"
+        "Datadog confirms leaked employee credentials gave hackers ac"
       ],
-      "why": "都是关于曝SpaceX的Grok蒸馏Claude模型一事"
+      "why": "Datadog系统被黑，泄露合作伙伴数据"
     },
     {
-      "kept": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "kept": "Meta首席AI官汪滔为贬低人类言论道歉：言论错误且不合时宜 - 凤凰网科技",
       "merged": [
-        "Claude 桌面端隐藏设备检测程序遭用户集体诉讼",
-        "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
-        "Claude Sift Beacon Evidence",
-        "Anthropic replaced the spyware Umber Finch with another: Gli"
+        "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked"
       ],
-      "why": "都是关于Claude桌面端隐藏设备检测程序被诉及工具更替"
+      "why": "Meta AI首席道歉事件"
     },
     {
-      "kept": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"to",
+      "kept": "Grok 5 发布：1.8T 参数循环 Transformer",
       "merged": [
-        "Anthropic 确认发现并抵御了近期的网络攻击"
+        "SpaceXSI 推出 Grok 5 测试版：首次回复提速约 60%",
+        "Grok 5 早期测试版上线",
+        "Grok 5 测试版开放申请"
       ],
-      "why": "都是Anthropic近期抵御网络攻击的安全事件"
-    },
-    {
-      "kept": "Meta 首席 AI 官贬低人类言论曝光",
-      "merged": [
-        "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC"
-      ],
-      "why": "都是Meta AI高管贬低人类言论及后续道歉"
-    },
-    {
-      "kept": "Google, Meta and TikTok fail to block California social media law intended to pr",
-      "merged": [
-        "California outlaws free AI tools that won't tag your picture"
-      ],
-      "why": "都是关于加州社交媒体及AI生成内容监管法案的执行"
+      "why": "都是 Grok 5 发布或测试版上线"
     }
   ]
 }
